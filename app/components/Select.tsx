@@ -5,6 +5,7 @@ import { FiChevronDown } from "react-icons/fi";
 
 type SelectProps = {
   ariaLabel: string;
+  className?: string;
   emptyOptionLabel: string;
   onChange: (value: string) => void;
   options: { value: string; label: string }[];
@@ -13,6 +14,7 @@ type SelectProps = {
 
 export const Select = ({
   ariaLabel,
+  className,
   emptyOptionLabel,
   onChange,
   options,
@@ -21,7 +23,7 @@ export const Select = ({
   <div className={styles.wrapper}>
     <select
       aria-label={ariaLabel}
-      className={styles.select}
+      className={[styles.select, className].filter(Boolean).join(" ")}
       value={value}
       onChange={(event) => onChange(event.target.value)}
     >

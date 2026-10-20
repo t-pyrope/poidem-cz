@@ -1,4 +1,10 @@
 /* ---------- CATEGORY PILLS ---------- */
+.organizationSelect {
+    box-sizing: border-box;
+    max-width: 250px;
+    text-overflow: ellipsis;
+}
+
 .cats {
     display: flex;
     gap: 10px;
