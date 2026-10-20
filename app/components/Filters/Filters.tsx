@@ -92,7 +92,6 @@ export const Filters = ({
 
       <Select
         ariaLabel="Организатор"
-        className={styles.organizationSelect}
         emptyOptionLabel="Все организаторы"
         value={activeOrganization ?? ""}
         options={organizations}
