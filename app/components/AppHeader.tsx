@@ -35,17 +35,19 @@ export const AppHeader = async () => {
               </Link>
             )}
 
-            <Link
-              className={`${styles.button} ${styles.primary}`}
-              href={session ? "/add-event" : "/login"}
-              aria-label="Добавить событие"
-            >
-              <span aria-hidden="true" className={styles.plus}>
-                +
-              </span>
-              <span className={styles.fullLabel}>Добавить событие</span>
-              <span className={styles.shortLabel}>Событие</span>
-            </Link>
+            {session && (
+              <Link
+                className={`${styles.button} ${styles.primary}`}
+                href="/add-event"
+                aria-label="Добавить событие"
+              >
+                <span aria-hidden="true" className={styles.plus}>
+                  +
+                </span>
+                <span className={styles.fullLabel}>Добавить событие</span>
+                <span className={styles.shortLabel}>Событие</span>
+              </Link>
+            )}
 
             {session && <LogoutButton />}
           </Stack>

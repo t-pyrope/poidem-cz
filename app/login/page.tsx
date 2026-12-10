@@ -33,8 +33,8 @@ export default async function LoginPage() {
             Войдите, чтобы добавлять события
           </Typography>
           <Stack direction="column" spacing={2} sx={{ alignItems: "center" }}>
-            <SocialButton social="github" />
             <SocialButton social="google" />
+            <SocialButton social="github" />
           </Stack>
 
           <Typography sx={{ textAlign: "center" }}>
