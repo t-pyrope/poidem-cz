@@ -5,11 +5,11 @@
   --night-deep: #121e2b;
   --lamp: #e8a94c;
   --lamp-darker: #dc9c3a;
-  --button-gold: oklch(0.8 0.11 75);
-  --button-gold-hover: oklch(0.86 0.12 80);
-  --button-gold-border: oklch(0.8 0.11 75 / 40%);
-  --button-gold-tint: oklch(0.8 0.11 75 / 10%);
-  --button-foreground: oklch(0.2 0.03 260);
+  --button-gold: var(--lamp);
+  --button-gold-hover: var(--lamp-darker);
+  --button-gold-border: rgba(232, 169, 76, 0.45);
+  --button-gold-tint: rgba(232, 169, 76, 0.1);
+  --button-foreground: var(--night-deep);
   --cream: #f2ede3;
   --rose: #c97b84;
   --sage: #8ca88f;

@@ -12,6 +12,7 @@ import { getEventPeriod, type EventPeriod } from "@/lib/event-period";
 
 import { AppHeader } from "@/app/components/AppHeader";
 import { AppFooter } from "@/app/components/AppFooter";
+import { QuickFilters } from "@/app/components/QuickFilters";
 
 dayjs.extend(utc);
 
@@ -21,6 +22,7 @@ export type EventSearchParams = {
   from?: string;
   to?: string;
   lang?: string;
+  free?: string;
 };
 
 export async function EventsPage({
@@ -34,7 +36,7 @@ export async function EventsPage({
 }) {
   const params = await searchParams;
 
-  const { category, organization, from, to, lang } = params;
+  const { category, organization, from, to, lang, free } = params;
 
   const now = new Date();
   const todayStart = getEventPeriod("today", now).start;
@@ -66,16 +68,22 @@ export async function EventsPage({
       (!category || !!tagPage || event.tags.includes(category)) &&
       (!organization || event.organization === organization) &&
       (!lang || event.lang === lang) &&
+      (free !== "1" ||
+        (event.prices.length > 0 &&
+          event.prices.every((price) => price.amount === 0))) &&
       afterFrom &&
       beforeTo
     );
   });
 
-  const emptyMessage = tagPage
-    ? organization || lang || from || to
-      ? "Нет мероприятий по выбранным фильтрам. Попробуйте изменить фильтры."
-      : "В этой категории нет мероприятий на сегодня и ближайшие дни. Прошедшие события не показываются."
-    : (range?.emptyMessage ?? "Нет событий");
+  const emptyMessage =
+    free === "1"
+      ? "Нет бесплатных мероприятий по выбранным фильтрам. Попробуйте изменить даты или отключить фильтр «Бесплатно»."
+      : tagPage
+        ? organization || lang || from || to
+          ? "Нет мероприятий по выбранным фильтрам. Попробуйте изменить фильтры."
+          : "В этой категории нет мероприятий на сегодня и ближайшие дни. Прошедшие события не показываются."
+        : (range?.emptyMessage ?? "Нет событий");
 
   return (
     <>
@@ -113,6 +121,12 @@ export async function EventsPage({
         </section>
 
         <div className={styles.wrap}>
+          <QuickFilters
+            params={params}
+            period={period}
+            basePath={tagPage?.path}
+            now={now}
+          />
           <Filters
             events={events}
             showDateFilter={!period}
