@@ -13,6 +13,7 @@ import { getEventPeriod, type EventPeriod } from "@/lib/event-period";
 import { AppHeader } from "@/app/components/AppHeader";
 import { AppFooter } from "@/app/components/AppFooter";
 import { QuickFilters } from "@/app/components/QuickFilters";
+import { LoadMoreEvents } from "@/app/components/LoadMoreEvents";
 
 dayjs.extend(utc);
 
@@ -23,6 +24,7 @@ export type EventSearchParams = {
   to?: string;
   lang?: string;
   free?: string;
+  limit?: string;
 };
 
 export async function EventsPage({
@@ -85,6 +87,13 @@ export async function EventsPage({
           : "В этой категории нет мероприятий на сегодня и ближайшие дни. Прошедшие события не показываются."
         : (range?.emptyMessage ?? "Нет событий");
 
+  const requestedLimit = Number(params.limit);
+  const limit =
+    Number.isSafeInteger(requestedLimit) && requestedLimit >= 15
+      ? requestedLimit
+      : 15;
+  const visibleEvents = eventsToDisplay.slice(0, limit);
+
   return (
     <>
       <AppHeader />
@@ -133,10 +142,20 @@ export async function EventsPage({
             showCategoryFilter={!tagPage}
           />
           <div className={styles.feed}>
-            {eventsToDisplay.map((ev, i) => (
-              <EventCard eventItem={ev} index={i} key={ev.id} />
+            {visibleEvents.map((ev, i) => (
+              <EventCard eventItem={ev} index={i % 15} key={ev.id} />
             ))}
             {eventsToDisplay.length === 0 && emptyMessage}
+            {eventsToDisplay.length > 0 && (
+              <div className={styles.pagination}>
+                {visibleEvents.length < eventsToDisplay.length && (
+                  <LoadMoreEvents
+                    shown={visibleEvents.length}
+                    total={eventsToDisplay.length}
+                  />
+                )}
+              </div>
+            )}
           </div>
         </div>
       </main>

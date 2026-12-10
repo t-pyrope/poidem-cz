@@ -12,6 +12,7 @@ export const useUpdateParams = () => {
     lang?: string;
   }) => {
     const params = new URLSearchParams(searchParams);
+    params.delete("limit");
 
     Object.entries(changes).forEach(([key, value]) => {
       if (value) {

@@ -40,6 +40,9 @@ const plexMono = IBM_Plex_Mono({
 
 export const metadata: Metadata = {
   metadataBase: siteUrl,
+  other: {
+    "google-adsense-account": "ca-pub-9833618723827775",
+  },
   title: "Афиша Праги — события, концерты, выставки и спектакли",
   description:
     "Куда сходить в Праге сегодня и на этой неделе? Концерты, выставки, спектакли, фестивали и другие мероприятия. Актуальная афиша Праги с датами и местами",
