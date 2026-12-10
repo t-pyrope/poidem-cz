@@ -49,7 +49,7 @@ export const EventCard = ({
   const dayOfWeek = date.format("dddd");
   const prices = [...eventItem.prices].sort((a, b) => a.amount - b.amount);
 
-  let priceMessage = "Неизвестно";
+  let priceMessage = "Стоимость уточняется";
 
   if (prices.length === 1) {
     priceMessage = !prices[0]?.amount
@@ -64,11 +64,12 @@ export const EventCard = ({
       " крон";
   }
 
-  const organizer = eventItem.organization || eventItem.organizer;
-  const isOrganization = !!eventItem.organization;
+  const organizer =
+    eventItem.organization?.trim() || eventItem.organizer?.trim();
+  const isOrganization = !!eventItem.organization?.trim();
 
   const time = date.format("HH:mm");
-  const timeMessage = time === "00:00" ? "Время неизвестно" : time;
+  const timeMessage = time === "00:00" ? "Время уточняется" : time;
 
   return (
     <article
@@ -105,19 +106,23 @@ export const EventCard = ({
           </Link>
         </h3>
         <span className={styles.meta}>
-          <span>
-            <FaMapMarkerAlt />
-            {eventItem.address}{" "}
-          </span>
-          <span>
-            (
-            {isOrganization ? (
-              <Business fontSize="inherit" sx={{ marginBottom: "3px" }} />
-            ) : (
-              <Person fontSize="inherit" sx={{ marginBottom: "3px" }} />
-            )}{" "}
-            {organizer})
-          </span>{" "}
+          {eventItem.address?.trim() && (
+            <span>
+              <FaMapMarkerAlt />
+              {eventItem.address}{" "}
+            </span>
+          )}
+          {organizer && (
+            <span>
+              (
+              {isOrganization ? (
+                <Business fontSize="inherit" sx={{ marginBottom: "3px" }} />
+              ) : (
+                <Person fontSize="inherit" sx={{ marginBottom: "3px" }} />
+              )}{" "}
+              {organizer})
+            </span>
+          )}{" "}
           <AccessTime sx={{ width: 16, height: 16 }} />
           <span>{timeMessage}</span>{" "}
           <LanguageIcon sx={{ width: 16, height: 16 }} />

@@ -85,7 +85,7 @@ export default async function EventPage({
 
   const date = dayjs.utc(event.date).locale("ru");
   const time = date.format("HH:mm");
-  const timeMessage = time === "00:00" ? "Время неизвестно" : time;
+  const timeMessage = time === "00:00" ? "Время уточняется" : time;
   const prices = [...event.prices].sort((a, b) => a.amount - b.amount);
 
   return (
@@ -138,17 +138,19 @@ export default async function EventPage({
           </section>
           <aside className={styles.panel}>
             <dl className={styles.details}>
-              <div>
-                <dt>Адрес</dt>
-                <dd>{event.address}</dd>
-              </div>
-              {event.organization && (
+              {event.address?.trim() && (
+                <div>
+                  <dt>Адрес</dt>
+                  <dd>{event.address}</dd>
+                </div>
+              )}
+              {event.organization?.trim() && (
                 <div>
                   <dt>Организация</dt>
                   <dd>{event.organization}</dd>
                 </div>
               )}
-              {event.organizer && (
+              {event.organizer?.trim() && (
                 <div>
                   <dt>Организатор</dt>
                   <dd>{event.organizer}</dd>
@@ -173,7 +175,7 @@ export default async function EventPage({
                       ))}
                     </ul>
                   ) : (
-                    "Неизвестно"
+                    "Стоимость уточняется"
                   )}
                 </dd>
               </div>
