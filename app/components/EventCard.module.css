@@ -84,6 +84,8 @@
 
 
 .details {
+    min-width: 0;
+    overflow-wrap: anywhere;
     padding: 20px 26px;
     flex: 1;
     display: flex;
@@ -140,6 +142,67 @@
     align-items: flex-start;
 }
 
+.priceRow {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px 16px;
+}
+
+.moreLink {
+    transition: opacity 150ms ease;
+    position: relative;
+    z-index: 1;
+    align-self: flex-start;
+    color: var(--lamp);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .moreLink {
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    .ticket:hover .moreLink,
+    .ticket:focus-within .moreLink {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .ticket:has(.linkSection a:hover) .moreLink {
+        opacity: 0;
+        pointer-events: none;
+    }
+}
+
+.moreLink:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.moreLink:focus-visible {
+    outline: 2px solid var(--lamp);
+    outline-offset: 4px;
+    border-radius: 2px;
+}
+
+@media (min-width: 561px) and (max-width: 900px) {
+    .ticket {
+        flex-wrap: wrap;
+    }
+
+    .details {
+        flex-basis: calc(100% - 110px);
+    }
+
+    .linkSection {
+        margin-left: 110px;
+        padding-top: 0;
+    }
+}
+
 .linkSection a {
     pointer-events: auto;
 }
@@ -171,6 +234,10 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+    .moreLink {
+        transition: none;
+    }
+
     .ticket {
         opacity: 1;
         transform: none;

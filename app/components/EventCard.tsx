@@ -123,10 +123,15 @@ export const EventCard = ({
           <LanguageIcon sx={{ width: 16, height: 16 }} />
           <span>{languageNames[eventItem.lang] ?? eventItem.lang}</span>
         </span>
-        <span className={styles.meta}>
-          <FaMoneyBillAlt />
-          {priceMessage}
-        </span>
+        <div className={styles.priceRow}>
+          <span className={styles.meta}>
+            <FaMoneyBillAlt />
+            {priceMessage}
+          </span>
+          <Link href={`/events/${eventItem.slug}`} className={styles.moreLink}>
+            Подробнее <span aria-hidden="true">→</span>
+          </Link>
+        </div>
       </div>
 
       <div className={styles.linkSection}>

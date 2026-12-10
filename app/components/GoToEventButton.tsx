@@ -20,7 +20,7 @@ export const GoToEventButton = ({ link }: { link: string }) => {
       rel="noopener noreferrer"
       endIcon={openIcon}
     >
-      Перейти
+      Анонс организатора
     </Button>
   );
 };
