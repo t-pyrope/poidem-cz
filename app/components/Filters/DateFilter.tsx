@@ -223,7 +223,11 @@ export const DateFilter = ({ events }: { events: EventItem[] }) => {
         </DialogContent>
         <DialogActions>
           <Button onClick={() => setDatePickerOpen(false)}>Отмена</Button>
-          <Button onClick={handleCustomDateAccept} disabled={!isRangeValid}>
+          <Button
+            variant="contained"
+            onClick={handleCustomDateAccept}
+            disabled={!isRangeValid}
+          >
             Применить
           </Button>
         </DialogActions>

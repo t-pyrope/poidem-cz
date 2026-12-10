@@ -1,8 +1,9 @@
-import { AppBar, Box, Button, Stack, Toolbar } from "@mui/material";
+import { AppBar, Box, Stack, Toolbar } from "@mui/material";
 import Link from "next/link";
 import Image from "next/image";
 import { getUser } from "@/lib/auth/user";
 import { LogoutButton } from "@/app/components/LogoutButton";
+import styles from "./AppHeader.module.css";
 
 export const AppHeader = async () => {
   const { session } = await getUser();
@@ -24,15 +25,27 @@ export const AppHeader = async () => {
           <Link href="/">
             <Image src="/icon.png" alt="App icon" width={50} height={50} />
           </Link>
-          <Stack direction="row" spacing={1}>
-            {!session && <Button href="/login">Войти</Button>}
+          <Stack direction="row" className={styles.actions}>
+            {!session && (
+              <Link
+                href="/login"
+                className={`${styles.button} ${styles.secondary}`}
+              >
+                Войти
+              </Link>
+            )}
 
-            <Button
-              variant="contained"
+            <Link
+              className={`${styles.button} ${styles.primary}`}
               href={session ? "/add-event" : "/login"}
+              aria-label="Добавить событие"
             >
-              Добавить событие
-            </Button>
+              <span aria-hidden="true" className={styles.plus}>
+                +
+              </span>
+              <span className={styles.fullLabel}>Добавить событие</span>
+              <span className={styles.shortLabel}>Событие</span>
+            </Link>
 
             {session && <LogoutButton />}
           </Stack>

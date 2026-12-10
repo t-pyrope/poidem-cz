@@ -110,38 +110,50 @@ export const theme = createTheme({
     MuiButton: {
       defaultProps: {
         color: "primary",
+        variant: "outlined",
         disableElevation: true,
         disableRipple: true,
       },
       styleOverrides: {
-        root: ({ theme }) => ({
-          minHeight: 46,
+        root: {
+          minHeight: 40,
           borderRadius: radius.pill,
-          padding: theme.spacing(1.5, 3.25),
-          gap: "1ch",
-          transition: `transform ${designTokens.transition}, box-shadow ${designTokens.transition}, background-color ${designTokens.transition}`,
-          "&:hover": {
-            transform: "translateY(-1px)",
+          padding: "0 16px",
+          gap: 8,
+          fontSize: 14,
+          fontWeight: 600,
+          lineHeight: 1.4,
+          transition: "background-color 150ms ease, border-color 150ms ease",
+          "@media (min-width: 640px)": {
+            minHeight: 44,
+            padding: "0 20px",
           },
-          "&.Mui-disabled": {
-            color: alpha(theme.palette.text.primary, 0.4),
-            backgroundColor: alpha(theme.palette.text.primary, 0.08),
+          "&:focus-visible": {
+            outline: "2px solid var(--button-gold)",
+            outlineOffset: 2,
           },
-          "&.MuiButton-containedPrimary:hover": {
-            backgroundColor: theme.palette.primary.dark,
-            boxShadow: theme.shadows[4],
+          "&.MuiButton-contained.MuiButton-colorPrimary": {
+            backgroundColor: "var(--button-gold)",
+            color: "var(--button-foreground)",
+            boxShadow: "0 1px 2px rgb(0 0 0 / 5%)",
+            "&:hover": { backgroundColor: "var(--button-gold-hover)" },
+            "&:active": { transform: "translateY(1px)" },
           },
-          "&.MuiButton-outlined": {
-            borderColor: theme.palette.divider,
-            color: theme.palette.text.primary,
+          "&.MuiButton-outlined.MuiButton-colorPrimary": {
+            borderColor: "var(--button-gold-border)",
+            color: "var(--button-gold)",
             "&:hover": {
-              borderColor: theme.palette.divider,
-              backgroundColor: alpha(theme.palette.common.white, 0.08),
-              boxShadow: theme.shadows[1],
-              transform: "translateY(-2px)",
+              borderColor: "var(--button-gold)",
+              backgroundColor: "var(--button-gold-tint)",
             },
           },
-        }),
+          "&.Mui-disabled": {
+            color: alpha(color.cream, 0.4),
+            borderColor: alpha(color.cream, 0.12),
+            backgroundColor: alpha(color.cream, 0.08),
+            boxShadow: "none",
+          },
+        },
       },
     },
     MuiTextField: {

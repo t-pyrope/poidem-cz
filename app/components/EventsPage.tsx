@@ -81,9 +81,7 @@ export async function EventsPage({
     <>
       <AppHeader />
       <main className={styles.page}>
-        <section
-          className={`${styles.hero}${!tagPage && !period ? ` ${styles.homeHero}` : ""}`}
-        >
+        <section className={styles.hero}>
           <span className={`${styles.lampDot} ${styles.dot1}`} />
           <span className={`${styles.lampDot} ${styles.dot2}`} />
           <span className={`${styles.lampDot} ${styles.dot3}`} />

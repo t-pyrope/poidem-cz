@@ -22,7 +22,7 @@
 /* ---------- HERO ---------- */
 .hero {
   position: relative;
-  padding: 88px 0 110px;
+  padding: 48px 0 36px;
   background: radial-gradient(
       circle at 18% 22%,
       rgba(232, 169, 76, 0.16),
@@ -34,10 +34,6 @@
   width: 100vw;
   display: flex;
   justify-content: center;
-}
-
-.homeHero {
-  padding: 48px 0 36px;
 }
 
 .lampDot {
@@ -218,10 +214,6 @@
 @media (max-width: 560px) {
   .hero {
     position: relative;
-    padding: 40px 0 20px;
-  }
-
-  .homeHero {
     padding: 28px 0 16px;
   }
 

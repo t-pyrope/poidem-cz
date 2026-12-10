@@ -1,9 +1,9 @@
-.hero {
-  padding: 40px 0 64px;
+.hero.hero {
+  padding: 48px 0 36px;
 }
 
 .back {
-  margin-bottom: 40px;
+  margin-bottom: 24px;
 }
 
 .title {
@@ -11,12 +11,11 @@
   overflow-wrap: anywhere;
 }
 
-.content {
+.content.content {
   display: grid;
   grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
   gap: 24px;
-  padding-bottom: 80px;
-  padding-top: 20px;
+  padding: 20px 24px 80px;
   align-items: start;
 }
 
@@ -26,7 +25,7 @@
   border-radius: 16px;
   padding: 28px;
   overflow-wrap: anywhere;
-  margin-left: 16px;
+  min-width: 0;
 }
 
 .heading {
@@ -61,11 +60,17 @@
 }
 
 @media (max-width: 760px) {
-  .content {
+  .content.content {
     grid-template-columns: minmax(0, 1fr);
   }
 
   .panel {
     padding: 22px;
+  }
+}
+
+@media (max-width: 560px) {
+  .hero.hero {
+    padding: 28px 0 16px;
   }
 }
