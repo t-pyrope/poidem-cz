@@ -11,6 +11,8 @@ const LANGUAGES = [
   { value: "uk", label: "Украинский" },
   { value: "cs", label: "Чешский" },
   { value: "en", label: "Английский" },
+  { value: "sk", label: "Словацкий" },
+  { value: "pl", label: "Польский" },
 ];
 
 export const LangSelect = ({

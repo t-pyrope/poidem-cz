@@ -1,8 +1,9 @@
-import { useRouter, useSearchParams } from "next/navigation";
+import { usePathname, useRouter, useSearchParams } from "next/navigation";
 
 export const useUpdateParams = () => {
   const searchParams = useSearchParams();
   const router = useRouter();
+  const pathname = usePathname();
 
   const updateParams = (changes: {
     category?: string;
@@ -24,7 +25,7 @@ export const useUpdateParams = () => {
 
     const query = params.toString();
 
-    router.push(query ? `/?${query}` : "/", {
+    router.push(query ? `${pathname}?${query}` : pathname, {
       scroll: false,
     });
   };

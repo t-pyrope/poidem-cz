@@ -109,6 +109,8 @@ export const Filters = ({
           { value: "uk", label: "Украинский" },
           { value: "cs", label: "Чешский" },
           { value: "en", label: "Английский" },
+          { value: "sk", label: "Словацкий" },
+          { value: "pl", label: "Польский" },
         ].map(({ value, label }) => ({
           value,
           label: `${label} (${events.filter((event) => event.lang === value).length})`,

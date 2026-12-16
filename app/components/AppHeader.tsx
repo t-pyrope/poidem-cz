@@ -1,3 +1,6 @@
+import { Suspense } from "react";
+import { getCity, type City } from "@/lib/cities";
+import { CitySwitcher } from "./CitySwitcher";
 import { AppBar, Box, Stack, Toolbar } from "@mui/material";
 import Link from "next/link";
 import Image from "next/image";
@@ -5,7 +8,11 @@ import { getUser } from "@/lib/auth/user";
 import { LogoutButton } from "@/app/components/LogoutButton";
 import styles from "./AppHeader.module.css";
 
-export const AppHeader = async () => {
+export const AppHeader = async ({
+  city = getCity("prague"),
+}: {
+  city?: City;
+}) => {
   const { session } = await getUser();
 
   return (
@@ -17,14 +24,22 @@ export const AppHeader = async () => {
         <Toolbar
           sx={{
             py: 1,
+            px: { xs: 1, sm: 2 },
+            flexWrap: "wrap",
+            rowGap: 1,
             justifyContent: "space-between",
             maxWidth: 1080,
             width: "100%",
           }}
         >
-          <Link href="/">
-            <Image src="/icon.png" alt="App icon" width={50} height={50} />
-          </Link>
+          <Stack direction="row" sx={{ alignItems: "center" }} spacing={1}>
+            <Link href={city.path} aria-label={`Пойдём — ${city.name}`}>
+              <Image src="/icon.png" alt="App icon" width={50} height={50} />
+            </Link>
+            <Suspense fallback={<span>{city.name}</span>}>
+              <CitySwitcher city={city} />
+            </Suspense>
+          </Stack>
           <Stack direction="row" className={styles.actions}>
             {!session && (
               <Link
@@ -38,7 +53,7 @@ export const AppHeader = async () => {
             {session && (
               <Link
                 className={`${styles.button} ${styles.primary}`}
-                href="/add-event"
+                href={`/add-event?city=${city.id}`}
                 aria-label="Добавить событие"
               >
                 <span aria-hidden="true" className={styles.plus}>

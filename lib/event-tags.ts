@@ -1,3 +1,4 @@
+import { getCity, cityPath, type City } from "@/lib/cities";
 import type { Tag } from "@/app/types";
 import { getTagName } from "@/app/utils";
 
@@ -43,7 +44,7 @@ export function getLegacyTagPath(slug: string) {
     : undefined;
 }
 
-export function getTagPage(slug: string) {
+export function getTagPage(slug: string, city: City = getCity("prague")) {
   const tag = (Object.keys(tagSlugs) as Tag[]).find(
     (tag) => tagSlugs[tag] === slug,
   );
@@ -51,15 +52,17 @@ export function getTagPage(slug: string) {
   const name = getTagName(tag);
   return {
     tag,
-    path: getTagPath(tag)!,
+    path: getTagPath(tag, city)!,
     name,
-    title: `${name} в Праге`,
-    description: `${name} в Праге: актуальные мероприятия с датами, адресами, временем и ценами. Выберите событие и спланируйте свой досуг с афишей «Пойдём».`,
+    title: `${name} ${city.inName}`,
+    description: `${name} ${city.inName}: актуальные мероприятия с датами, адресами, временем и ценами. Выберите событие и спланируйте свой досуг с афишей «Пойдём».`,
   };
 }
 
-export function getTagPath(tag: string) {
+export function getTagPath(tag: string, city: City = getCity("prague")) {
   return Object.prototype.hasOwnProperty.call(tagSlugs, tag)
-    ? `/events/${encodeURIComponent(tagSlugs[tag as Tag])}`
+    ? city.id === "prague"
+      ? `/events/${encodeURIComponent(tagSlugs[tag as Tag])}`
+      : cityPath(city, encodeURIComponent(tagSlugs[tag as Tag]))
     : undefined;
 }

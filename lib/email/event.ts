@@ -1,3 +1,4 @@
+import { getCity } from "@/lib/cities";
 import { FROM_EMAIL, getResendClient } from "@/lib/email/client";
 import { User } from "@/app/types";
 import { EventFormValues } from "@/lib/validation";
@@ -24,10 +25,12 @@ export async function sendNewEventEmail(event: EventFormValues, user: User) {
       <p>Тэги: ${event.tags.join(", ")}</p>
       <p>Организация: ${event.organization}</p>
       <p>Организатор: ${event.organizer}</p>
+      <p>Город: ${getCity(event.city).name}</p>
+      <p>Валюта: ${getCity(event.city).currency}</p>
       <p>Адрес: ${event.address}</p>
       <p>Язык: ${event.lang}</p>
-      <p>Минимальная цена: ${event.minPrice}</p>
-      <p>Максимальная цена: ${event.maxPrice}</p>
+      <p>Минимальная цена: ${event.minPrice ?? "Неизвестна"}</p>
+      <p>Максимальная цена: ${event.maxPrice ?? "Неизвестна"}</p>
   </div>
 `,
   });

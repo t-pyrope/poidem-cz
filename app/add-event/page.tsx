@@ -1,3 +1,4 @@
+import { getCity } from "@/lib/cities";
 import { getUser } from "@/lib/auth/user";
 import styles from "@/app/page.module.css";
 import { Box, Paper, Stack, Typography } from "@mui/material";
@@ -6,7 +7,12 @@ import { AppHeader } from "@/app/components/AppHeader";
 import { AppFooter } from "@/app/components/AppFooter";
 import { redirect } from "next/navigation";
 
-export default async function Page() {
+export default async function Page({
+  searchParams,
+}: {
+  searchParams: Promise<{ city?: string }>;
+}) {
+  const city = getCity((await searchParams).city ?? "prague");
   const user = await getUser();
 
   if (!user.session) {
@@ -15,7 +21,7 @@ export default async function Page() {
 
   return (
     <Stack spacing={{ xs: 1, lg: 3 }}>
-      <AppHeader />
+      <AppHeader city={city} />
 
       <Box
         component="main"
@@ -35,12 +41,12 @@ export default async function Page() {
               Добавить событие
             </Typography>
 
-            <NewEventForm />
+            <NewEventForm city={city.id} />
           </Stack>
         </Paper>
       </Box>
 
-      <AppFooter />
+      <AppFooter city={city} />
     </Stack>
   );
 }

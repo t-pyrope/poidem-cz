@@ -27,9 +27,13 @@ const copy = {
   },
 };
 
-export function getEventPeriod(period: EventPeriod, now = new Date()) {
+export function getEventPeriod(
+  period: EventPeriod,
+  now = new Date(),
+  timeZone = "Europe/Prague",
+) {
   const parts = new Intl.DateTimeFormat("en", {
-    timeZone: "Europe/Prague",
+    timeZone,
     year: "numeric",
     month: "2-digit",
     day: "2-digit",

@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "events:cleanup": "node --env-file=.env scripts/delete-past-events.mjs",
+    "db:migrate:cities": "node scripts/migrate-event-cities.mjs",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit push",
     "db:studio": "drizzle-kit studio"

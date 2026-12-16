@@ -1,3 +1,4 @@
+import { getCity, formatPrice, formatPriceRange } from "@/lib/cities";
 import { getTagPath } from "@/lib/event-tags";
 import { EventWithPrices, Tag } from "@/app/types";
 import dayjs from "dayjs";
@@ -20,6 +21,8 @@ const languageNames: Record<string, string> = {
   uk: "Українська",
   cs: "Čeština",
   en: "English",
+  sk: "Slovenčina",
+  pl: "Polski",
 };
 
 const monthsDative = [
@@ -45,6 +48,7 @@ export const EventCard = ({
   index: number;
 }) => {
   // Preserve the database timestamp without applying the server's timezone.
+  const city = getCity(eventItem.city);
   const date = dayjs.utc(eventItem.date).locale("ru");
   const dayOfWeek = date.format("dddd");
   const prices = [...eventItem.prices].sort((a, b) => a.amount - b.amount);
@@ -54,14 +58,13 @@ export const EventCard = ({
   if (prices.length === 1) {
     priceMessage = !prices[0]?.amount
       ? "Бесплатно"
-      : `${prices[0]?.amount} крон`;
+      : `${["От", "До"].includes(prices[0].label) ? `${prices[0].label} ` : ""}${formatPrice(prices[0].amount, city)}`;
   } else if (prices.length > 1) {
-    priceMessage =
-      "От " +
-      (prices[0]?.amount || 0) +
-      " до " +
-      (prices.at(-1)?.amount || 0) +
-      " крон";
+    priceMessage = formatPriceRange(
+      prices[0].amount,
+      prices.at(-1)!.amount,
+      city,
+    );
   }
 
   const organizer =
@@ -88,8 +91,12 @@ export const EventCard = ({
       <div className={styles.details}>
         <div className={styles.tags}>
           {eventItem.tags.map((tag) =>
-            getTagPath(tag) ? (
-              <Link href={getTagPath(tag)!} className={styles.tag} key={tag}>
+            getTagPath(tag, city) ? (
+              <Link
+                href={getTagPath(tag, city)!}
+                className={styles.tag}
+                key={tag}
+              >
                 {getTagName(tag as Tag)}
               </Link>
             ) : (

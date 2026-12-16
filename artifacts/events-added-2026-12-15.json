@@ -1,0 +1,140 @@
+{
+  "before": [
+    {
+      "id": "0ea8fd52-4d2c-4429-ad68-dd90aa6aad1f",
+      "title": "Вечер с психотерапевтом в Blossom Sweets",
+      "link": "https://www.threads.com/@aliinprag/post/Dg2VbF3iPcU",
+      "date": "2026-12-15T23:00:00.000Z",
+      "created_at": "2026-12-13T14:08:24.489Z",
+      "tags": [
+        "meetup",
+        "diskuze"
+      ],
+      "organization": null,
+      "address": "Blossom Sweets, Kodaňská 549/21, Vršovice, Praha 10",
+      "lang": "uk",
+      "organizer": "@aliinprag",
+      "description": "Вечер с психотерапевтом в рамках декабрьской программы девичьих встреч Blossom Sweets. В анонсе заявлены искренние разговоры, обсуждение жизненных ситуаций и безопасное пространство для каждой участницы.\n\nВход — 300 Kč. Встреча состоится 16 декабря; время начала в расписании не указано. Для получения подробностей автор предлагает оставить «+» в комментариях к анонсу.\n\nАдрес: Blossom Sweets, Kodaňská 549/21, Vršovice, Praha 10.",
+      "slug": "43ecb400"
+    },
+    {
+      "id": "eebe3343-f74f-4f09-8899-15d628c2a61e",
+      "title": "Вечер с коктейлями и нумерологией",
+      "link": "https://www.threads.com/@jane__yakovenko/post/DgpOwt3DHE3",
+      "date": "2026-12-18T23:00:00.000Z",
+      "created_at": "2026-12-10T09:28:27.505Z",
+      "tags": [
+        "meetup"
+      ],
+      "organization": null,
+      "address": "Прага, джаз-бар (название не указано)",
+      "lang": "ru",
+      "organizer": "@jane__yakovenko",
+      "description": "Камерная встреча на 10 участниц: коктейли, знакомства и персональные нумерологические разборы. Время, точный адрес и цена не указаны в открытом анонсе.",
+      "slug": "nu261219"
+    }
+  ],
+  "after": [
+    {
+      "id": "0ea8fd52-4d2c-4429-ad68-dd90aa6aad1f",
+      "title": "Вечер с психотерапевтом в Blossom Sweets",
+      "slug": "43ecb400",
+      "date": "2026-12-16 18:00:00",
+      "organization": null,
+      "organizer": "@aliinprag",
+      "prices": [
+        {
+          "label": "Вход",
+          "amount": 300
+        }
+      ]
+    },
+    {
+      "id": "4448ae7b-488e-4f60-a27c-88535ec6772c",
+      "title": "Вязание крючком для начинающих в Kayfun",
+      "slug": "e1fb7287",
+      "date": "2026-12-16 18:00:00",
+      "organization": "Kayfun",
+      "organizer": null,
+      "prices": [
+        {
+          "label": "С человека при записи вдвоём",
+          "amount": 700
+        },
+        {
+          "label": "Участие",
+          "amount": 750
+        }
+      ]
+    },
+    {
+      "id": "df72d93e-e7bc-4786-95f0-29a1457143a0",
+      "title": "Різдвяні прикраси в техніці карбування",
+      "slug": "26606a40",
+      "date": "2026-12-17 16:00:00",
+      "organization": null,
+      "organizer": "@praguemaidan",
+      "prices": [
+        {
+          "label": "По регистрации, с временной защитой",
+          "amount": 0
+        }
+      ]
+    },
+    {
+      "id": "1149787a-b863-4934-925d-cf0127d1e167",
+      "title": "Любительский футбол PLAY&MEET",
+      "slug": "6075f0f4",
+      "date": "2026-12-19 12:00:00",
+      "organization": "PLAY&MEET",
+      "organizer": null,
+      "prices": []
+    },
+    {
+      "id": "eb848916-650a-4040-b484-ad6b4af0878d",
+      "title": "Настільні ігри у «Вусах Шевченка»",
+      "slug": "6ba8552d",
+      "date": "2026-12-19 16:00:00",
+      "organization": "Вуса Шевченка",
+      "organizer": null,
+      "prices": [
+        {
+          "label": "Участие",
+          "amount": 200
+        }
+      ]
+    },
+    {
+      "id": "229ff185-e2af-4c5e-8ad8-54061845d176",
+      "title": "Шахматный рапид CzechMate Blitz",
+      "slug": "31f07ffd",
+      "date": "2026-12-19 17:00:00",
+      "organization": "CzechMate Blitz",
+      "organizer": null,
+      "prices": []
+    },
+    {
+      "id": "eebe3343-f74f-4f09-8899-15d628c2a61e",
+      "title": "Вечер с коктейлями и нумерологией",
+      "slug": "nu261219",
+      "date": "2026-12-19 17:00:00",
+      "organization": null,
+      "organizer": "@jane__yakovenko",
+      "prices": []
+    },
+    {
+      "id": "32ea78fb-91ae-4ade-aded-a6b71895da17",
+      "title": "Детский мастер-класс «Пряничный домик»",
+      "slug": "12ab48b0",
+      "date": "2026-12-20 00:00:00",
+      "organization": "Мамочки Праги",
+      "organizer": null,
+      "prices": [
+        {
+          "label": "Участие",
+          "amount": 540
+        }
+      ]
+    }
+  ]
+}

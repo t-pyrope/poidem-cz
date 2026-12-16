@@ -1,6 +1,7 @@
 import { relations } from "drizzle-orm";
 import {
-  integer,
+  numeric,
+  index,
   pgEnum,
   pgTable,
   text,
@@ -10,20 +11,25 @@ import {
   varchar,
 } from "drizzle-orm/pg-core";
 
-export const events = pgTable("events", {
-  id: uuid("id").primaryKey(),
-  title: text("title").notNull(),
-  link: text("link").notNull(),
-  date: timestamp("date").notNull(),
-  tags: text("tags").array().notNull(),
-  organization: text("organization"),
-  organizer: text("organizer"),
-  address: text("address").notNull(),
-  createdAt: timestamp("created_at").notNull().defaultNow(),
-  lang: text("lang").notNull().default("ru"),
-  description: text("description").default(""),
-  slug: varchar("slug", { length: 8 }).notNull().unique(),
-});
+export const events = pgTable(
+  "events",
+  {
+    id: uuid("id").primaryKey(),
+    title: text("title").notNull(),
+    link: text("link").notNull(),
+    date: timestamp("date").notNull(),
+    tags: text("tags").array().notNull(),
+    organization: text("organization"),
+    organizer: text("organizer"),
+    address: text("address").notNull(),
+    city: text("city").notNull().default("prague"),
+    createdAt: timestamp("created_at").notNull().defaultNow(),
+    lang: text("lang").notNull().default("ru"),
+    description: text("description").default(""),
+    slug: varchar("slug", { length: 8 }).notNull().unique(),
+  },
+  (table) => [index("events_city_date_idx").on(table.city, table.date)],
+);
 
 export const eventPrices = pgTable("event_prices", {
   id: uuid("id").primaryKey(),
@@ -31,7 +37,11 @@ export const eventPrices = pgTable("event_prices", {
     .notNull()
     .references(() => events.id, { onDelete: "cascade" }),
   label: text("label").notNull(), // "adult", "student", "senior"
-  amount: integer("amount").notNull(),
+  amount: numeric("amount", {
+    precision: 12,
+    scale: 2,
+    mode: "number",
+  }).notNull(),
 });
 
 export const eventsRelations = relations(events, ({ many }) => ({

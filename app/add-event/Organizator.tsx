@@ -1,11 +1,15 @@
+import { z } from "zod";
+import { eventSchema } from "@/lib/validation";
 import { useState } from "react";
 import { FormControlLabel, Switch, TextField } from "@mui/material";
-import { UseFormRegister } from "react-hook-form";
+import { UseFormRegister, UseFormSetValue } from "react-hook-form";
 
 export const Organizator = ({
   register,
+  setValue,
 }: {
-  register: UseFormRegister<any>;
+  register: UseFormRegister<z.input<typeof eventSchema>>;
+  setValue: UseFormSetValue<z.input<typeof eventSchema>>;
 }) => {
   const [isOrganization, setIsOrganization] = useState(false);
 
@@ -15,7 +19,10 @@ export const Organizator = ({
         control={
           <Switch
             value={isOrganization}
-            onChange={() => setIsOrganization(!isOrganization)}
+            onChange={() => {
+              setValue(isOrganization ? "organization" : "organizer", "");
+              setIsOrganization(!isOrganization);
+            }}
           />
         }
         label="Мероприятие проводит организация"

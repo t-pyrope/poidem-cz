@@ -1,3 +1,4 @@
+import { getCity, formatPrice } from "@/lib/cities";
 import Link from "next/link";
 import { getTagPath, getLegacyTagPath } from "@/lib/event-tags";
 import { getTagPage } from "@/lib/event-tags";
@@ -42,6 +43,8 @@ const languageNames: Record<string, string> = {
   uk: "Українська",
   cs: "Čeština",
   en: "English",
+  sk: "Slovenčina",
+  pl: "Polski",
 };
 
 export async function generateMetadata({
@@ -83,6 +86,7 @@ export default async function EventPage({
 
   const event = await getEvent(slug);
 
+  const city = getCity(event.city);
   const date = dayjs.utc(event.date).locale("ru");
   const time = date.format("HH:mm");
   const timeMessage = time === "00:00" ? "Время уточняется" : time;
@@ -90,21 +94,25 @@ export default async function EventPage({
 
   return (
     <>
-      <AppHeader />
+      <AppHeader city={city} />
       <main className={homeStyles.page}>
         <section className={`${homeStyles.hero} ${styles.hero}`}>
           <div className={homeStyles.wrap}>
             <div className={styles.back}>
-              <Button href="/" variant="outlined" startIcon={<ArrowBack />}>
+              <Button
+                href={city.path}
+                variant="outlined"
+                startIcon={<ArrowBack />}
+              >
                 Назад
               </Button>
             </div>
-            <div className={homeStyles.eyebrow}>Мероприятие в Праге</div>
+            <div className={homeStyles.eyebrow}>Мероприятие {city.inName}</div>
             <div className={cardStyles.tags}>
               {event.tags.map((tag) =>
-                getTagPath(tag) ? (
+                getTagPath(tag, city) ? (
                   <Link
-                    href={getTagPath(tag)!}
+                    href={getTagPath(tag, city)!}
                     className={cardStyles.tag}
                     key={tag}
                   >
@@ -170,7 +178,7 @@ export default async function EventPage({
                           {price.label && `${price.label}: `}
                           {price.amount === 0
                             ? "Бесплатно"
-                            : `${price.amount} крон`}
+                            : formatPrice(price.amount, city)}
                         </li>
                       ))}
                     </ul>
@@ -184,7 +192,7 @@ export default async function EventPage({
           </aside>
         </div>
       </main>
-      <AppFooter />
+      <AppFooter city={city} />
     </>
   );
 }

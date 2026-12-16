@@ -68,3 +68,27 @@ The crontab is a server configuration template; adding it to the repository does
 not install or enable the job. For serverless hosting, configure an external
 scheduler with `Europe/Prague` timezone support to run this script where it can
 access the database.
+
+## Cities
+
+Prague keeps its existing URLs (`/`, `/today`, `/tomorrow`, `/weekend`, and `/events/...`).
+Additional city listings are `/cz/brno`, `/sk/bratislava`, and `/pl/warsaw`.
+Each supports `/today`, `/tomorrow`, `/weekend`, and category slugs from `lib/event-tags.ts`.
+Event detail URLs remain `/events/[slug]` for all cities.
+
+Before deploying this version against another database, run:
+
+```bash
+npm run db:migrate:cities
+```
+
+This idempotent migration adds `events.city` (existing rows default to `prague`),
+an index on `(city, date)`, and decimal prices without changing existing amounts.
+Set an explicit city for imported events: `prague`, `brno`, `bratislava`, or `warsaw`.
+Prices are stored in major currency units (e.g. `19.50` euros), with the currency
+defined by the city (`CZK`, `EUR`, `PLN`). Unknown prices have no price rows;
+confirmed free events have a zero price row.
+
+Empty new city listings and categories use `noindex, follow` and are excluded
+from the sitemap until upcoming events are added. Existing Prague SEO routes
+retain their current indexing behavior.

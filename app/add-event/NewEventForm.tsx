@@ -1,10 +1,11 @@
 "use client";
 
-import { Controller, useForm } from "react-hook-form";
+import { cities, getCity } from "@/lib/cities";
+import { Controller, useForm, useWatch } from "react-hook-form";
 import { eventSchema } from "@/lib/validation";
 import { zodResolver } from "@hookform/resolvers/zod";
 import z from "zod";
-import { Button, Stack, TextField, Typography } from "@mui/material";
+import { Button, MenuItem, Stack, TextField, Typography } from "@mui/material";
 import { DateTimePicker } from "@mui/x-date-pickers";
 import { TagsSelect } from "@/app/add-event/TagsSelect";
 import { Organizator } from "@/app/add-event/Organizator";
@@ -15,9 +16,10 @@ import { toast } from "sonner";
 type FormInput = z.input<typeof eventSchema>;
 type FormOutput = z.output<typeof eventSchema>;
 
-export const NewEventForm = () => {
+export const NewEventForm = ({ city = "prague" }: { city?: string }) => {
   const {
     register,
+    setValue,
     handleSubmit,
     reset,
     formState: { errors },
@@ -25,6 +27,7 @@ export const NewEventForm = () => {
   } = useForm<FormInput, undefined, FormOutput>({
     resolver: zodResolver(eventSchema),
     defaultValues: {
+      city: getCity(city).id,
       title: "",
       link: "",
       date: new Date().toISOString(),
@@ -33,14 +36,16 @@ export const NewEventForm = () => {
       organizer: "",
       address: "",
       lang: "ru",
-      minPrice: 0,
-      maxPrice: 0,
+      minPrice: "",
+      maxPrice: "",
     },
   });
 
+  const selectedCity = useWatch({ control, name: "city" });
+
   const onSubmit = async (values: FormOutput) => {
     try {
-      await fetch("/api/events", {
+      const response = await fetch("/api/events", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -48,6 +53,7 @@ export const NewEventForm = () => {
         body: JSON.stringify(values),
       });
 
+      if (!response.ok) throw new Error("Event submission failed");
       toast("Заявка на добавление отправлена");
       reset();
     } catch (e) {
@@ -63,6 +69,19 @@ export const NewEventForm = () => {
       component="form"
       onSubmit={handleSubmit(onSubmit)}
     >
+      <Controller
+        name="city"
+        control={control}
+        render={({ field }) => (
+          <TextField select label="Город" {...field}>
+            {cities.map((city) => (
+              <MenuItem key={city.id} value={city.id}>
+                {city.name} · {city.countryName}
+              </MenuItem>
+            ))}
+          </TextField>
+        )}
+      />
       <TextField
         label="Название"
         {...register("title")}
@@ -101,7 +120,7 @@ export const NewEventForm = () => {
         )}
       />
 
-      <Organizator register={register} />
+      <Organizator register={register} setValue={setValue} />
 
       <TextField
         label="Ссылка"
@@ -123,8 +142,21 @@ export const NewEventForm = () => {
         )}
       />
 
-      <TextField label="Минимальная цена" {...register("minPrice")} />
-      <TextField label="Максимальная цена" {...register("maxPrice")} />
+      <TextField
+        label={`Минимальная цена (${getCity(selectedCity ?? "prague").currency})`}
+        {...register("minPrice")}
+        helperText={
+          errors.minPrice?.message ??
+          "Оставьте пустым, если цена неизвестна. 0 — бесплатно."
+        }
+        error={!!errors.minPrice}
+      />
+      <TextField
+        label={`Максимальная цена (${getCity(selectedCity ?? "prague").currency})`}
+        {...register("maxPrice")}
+        helperText={errors.maxPrice?.message}
+        error={!!errors.maxPrice}
+      />
 
       <Button variant="contained" type="submit">
         Отправить

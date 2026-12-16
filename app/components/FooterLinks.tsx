@@ -1,5 +1,6 @@
 "use client";
 
+import { cities, getCity, cityPath, type City } from "@/lib/cities";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import type { Tag } from "@/app/types";
@@ -9,7 +10,9 @@ import styles from "@/app/page.module.css";
 
 export const FooterLinks = ({
   counts,
+  city = getCity("prague"),
 }: {
+  city?: City;
   counts: {
     tags: Record<string, number>;
     today: number;
@@ -27,20 +30,29 @@ export const FooterLinks = ({
     <footer className={styles.footer}>
       <div className={styles.footerInner}>
         <Link
-          href="/"
+          href={city.path}
           className={styles.footerBrand}
-          aria-current={currentPage("/")}
+          aria-current={currentPage(city.path)}
         >
-          Пойдём — афиша русскоязычной Праги
+          Пойдём — афиша мероприятий {city.inName}
         </Link>
         <nav aria-label="Мероприятия по дням" className={styles.footerNav}>
-          <Link href="/today" aria-current={currentPage("/today")}>
+          <Link
+            href={cityPath(city, "today")}
+            aria-current={currentPage(cityPath(city, "today"))}
+          >
             Сегодня ({counts.today})
           </Link>
-          <Link href="/tomorrow" aria-current={currentPage("/tomorrow")}>
+          <Link
+            href={cityPath(city, "tomorrow")}
+            aria-current={currentPage(cityPath(city, "tomorrow"))}
+          >
             Завтра ({counts.tomorrow})
           </Link>
-          <Link href="/weekend" aria-current={currentPage("/weekend")}>
+          <Link
+            href={cityPath(city, "weekend")}
+            aria-current={currentPage(cityPath(city, "weekend"))}
+          >
             На выходных ({counts.weekend})
           </Link>
         </nav>
@@ -52,14 +64,25 @@ export const FooterLinks = ({
             {(Object.keys(tagSlugs) as Tag[]).map((tag) => (
               <li key={tag}>
                 <Link
-                  href={getTagPath(tag)!}
-                  aria-current={currentPage(getTagPath(tag)!)}
+                  href={getTagPath(tag, city)!}
+                  aria-current={currentPage(getTagPath(tag, city)!)}
                 >
                   {getTagName(tag)} ({counts.tags[tag] ?? 0})
                 </Link>
               </li>
             ))}
           </ul>
+        </nav>
+        <nav aria-label="Города" className={styles.footerNav}>
+          {cities.map((other) => (
+            <Link
+              key={other.id}
+              href={other.path}
+              aria-current={currentPage(other.path)}
+            >
+              {other.name}
+            </Link>
+          ))}
         </nav>
         <div className={styles.footerCopyright}>
           © 2026 Alina Isachanka · Akkush s.r.o.

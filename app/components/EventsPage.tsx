@@ -1,3 +1,4 @@
+import { getCity, type City } from "@/lib/cities";
 import { arrayContains } from "drizzle-orm";
 import type { getTagPage } from "@/lib/event-tags";
 import { Button } from "@mui/material";
@@ -31,8 +32,10 @@ export async function EventsPage({
   searchParams,
   period,
   tagPage,
+  city = getCity("prague"),
 }: {
   searchParams: Promise<EventSearchParams>;
+  city?: City;
   period?: EventPeriod;
   tagPage?: NonNullable<ReturnType<typeof getTagPage>>;
 }) {
@@ -41,12 +44,13 @@ export async function EventsPage({
   const { category, organization, from, to, lang, free } = params;
 
   const now = new Date();
-  const todayStart = getEventPeriod("today", now).start;
-  const range = period ? getEventPeriod(period, now) : undefined;
+  const todayStart = getEventPeriod("today", now, city.timeZone).start;
+  const range = period ? getEventPeriod(period, now, city.timeZone) : undefined;
 
   const events = await db.query.events.findMany({
-    where: (events, { and, gte, lt }) =>
+    where: (events, { and, gte, lt, eq }) =>
       and(
+        eq(events.city, city.id),
         gte(events.date, todayStart),
         range ? gte(events.date, range.start) : undefined,
         range ? lt(events.date, range.end) : undefined,
@@ -78,15 +82,6 @@ export async function EventsPage({
     );
   });
 
-  const emptyMessage =
-    free === "1"
-      ? "Нет бесплатных мероприятий по выбранным фильтрам. Попробуйте изменить даты или отключить фильтр «Бесплатно»."
-      : tagPage
-        ? organization || lang || from || to
-          ? "Нет мероприятий по выбранным фильтрам. Попробуйте изменить фильтры."
-          : "В этой категории нет мероприятий на сегодня и ближайшие дни. Прошедшие события не показываются."
-        : (range?.emptyMessage ?? "Нет событий");
-
   const requestedLimit = Number(params.limit);
   const limit =
     Number.isSafeInteger(requestedLimit) && requestedLimit >= 15
@@ -96,7 +91,7 @@ export async function EventsPage({
 
   return (
     <>
-      <AppHeader />
+      <AppHeader city={city} />
       <main className={styles.page}>
         <section className={styles.hero}>
           <span className={`${styles.lampDot} ${styles.dot1}`} />
@@ -106,20 +101,24 @@ export async function EventsPage({
           <div className={styles.wrap}>
             {(tagPage || period) && (
               <div className={styles.backLink}>
-                <Button href="/" variant="outlined" startIcon={<ArrowBack />}>
+                <Button
+                  href={city.path}
+                  variant="outlined"
+                  startIcon={<ArrowBack />}
+                >
                   На главную
                 </Button>
               </div>
             )}
             <div className={styles.eyebrow}>
-              {(tagPage ? `Прага · ${tagPage.name}` : undefined) ??
-                range?.eyebrow ??
-                "Прага, каждый день"}
+              {(tagPage ? `${city.name} · ${tagPage.name}` : undefined) ??
+                range?.eyebrow.replace("Прага", city.name) ??
+                `${city.name}, каждый день`}
             </div>
             <h1 className={styles.h1}>
               {tagPage?.title ??
-                range?.title ??
-                "Пойдём — афиша мероприятий в Праге"}
+                range?.title.replace("в Праге", city.inName) ??
+                `Пойдём — афиша мероприятий ${city.inName}`}
             </h1>
             <p className={styles.heroText}>
               {tagPage?.description ??
@@ -133,7 +132,7 @@ export async function EventsPage({
           <QuickFilters
             params={params}
             period={period}
-            basePath={tagPage?.path}
+            basePath={tagPage?.path ?? city.path}
             now={now}
           />
           <Filters
@@ -145,7 +144,14 @@ export async function EventsPage({
             {visibleEvents.map((ev, i) => (
               <EventCard eventItem={ev} index={i % 15} key={ev.id} />
             ))}
-            {eventsToDisplay.length === 0 && emptyMessage}
+            {eventsToDisplay.length === 0 && (
+              <div role="status">
+                <p>
+                  Нет событий. Выберите другие даты или посмотрите афишу другого
+                  города.
+                </p>
+              </div>
+            )}
             {eventsToDisplay.length > 0 && (
               <div className={styles.pagination}>
                 {visibleEvents.length < eventsToDisplay.length && (
@@ -159,7 +165,7 @@ export async function EventsPage({
           </div>
         </div>
       </main>
-      <AppFooter />
+      <AppFooter city={city} />
     </>
   );
 }
