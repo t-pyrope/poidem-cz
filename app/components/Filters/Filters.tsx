@@ -1,5 +1,6 @@
 "use client";
 
+import { matchesEventLanguage } from "@/lib/event-languages";
 import { useSearchParams } from "next/navigation";
 
 import { EventItem, Tag } from "@/app/types";
@@ -111,9 +112,10 @@ export const Filters = ({
           { value: "en", label: "Английский" },
           { value: "sk", label: "Словацкий" },
           { value: "pl", label: "Польский" },
+          { value: "und", label: "Язык уточняется" },
         ].map(({ value, label }) => ({
           value,
-          label: `${label} (${events.filter((event) => event.lang === value).length})`,
+          label: `${label} (${events.filter((event) => matchesEventLanguage(event.lang, value)).length})`,
         }))}
         value={activeLang}
       />

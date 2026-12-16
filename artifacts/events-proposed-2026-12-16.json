@@ -1,0 +1,629 @@
+[
+  {
+    "id": "1633eb5e-a6fd-49fa-9bf3-e37cd7c198a8",
+    "slug": "h8Hpgc0G",
+    "city": "brno",
+    "title": "«Минотавр» Андрея Звягинцева — provázek.kino",
+    "date": "2026-12-16 18:30:00",
+    "address": "Divadlo Husa na provázku, Zelný trh 9, Brno",
+    "lang": "ru",
+    "tags": [
+      "film"
+    ],
+    "link": "https://goout.net/cs/provazekkino-minotaur/szgkaoy/",
+    "description": "Показ фильма Андрея Звягинцева «Минотавр» в большом зале Divadlo Husa na provázku в рамках программы provázek.kino. Предприниматель Глеб живёт с женой Галиной и маленьким сыном в доме у воды. Давление на его бизнес и подозрения в неверности жены приводят к решению, которое ставит героя на грань эмоционального и нравственного краха. Фильм идёт на русском языке с чешскими субтитрами. Начало 16 декабря в 18:30, билет — 150 Kč.",
+    "organization": "Centrum experimentálního divadla, p. o.",
+    "organizer": null,
+    "prices": [
+      {
+        "id": "48a84271-c8f1-4c85-afe9-3aba46bf190d",
+        "label": "Билет",
+        "amount": 150
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "f1cd2478-e480-4a81-804a-3b426026d15e",
+    "slug": "ipK17_2k",
+    "city": "brno",
+    "title": "«Минотавр» Андрея Звягинцева — Kino Art",
+    "date": "2026-12-19 20:15:00",
+    "address": "Kino Art, Malý sál, Cihlářská 19, Brno",
+    "lang": "ru",
+    "tags": [
+      "film"
+    ],
+    "link": "https://www.kinoart.cz/cs/filmy/minotaur-2026/2026/12/19/2015",
+    "description": "«Минотавр» Андрея Звягинцева — драма о предпринимателе Глебе, который пытается сохранить бизнес под внешним давлением и одновременно подозревает жену в измене. Показ состоится 19 декабря в 20:15 в малом зале Kino Art. Продолжительность — 135 минут, возрастное ограничение — 15+. Русский звук, чешские субтитры. Билеты от 150 Kč; их можно купить онлайн или в кассе, которая открывается за 30 минут до первого сеанса дня. Электронный билет печатать не требуется.",
+    "organization": null,
+    "organizer": null,
+    "prices": [
+      {
+        "id": "c7ac671e-1c6a-4bb9-a5a0-e1858657060e",
+        "label": "От",
+        "amount": 150
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "aea0fcda-83f6-430a-b0db-1dee3a12d258",
+    "slug": "dVLxuszz",
+    "city": "brno",
+    "title": "Мемный квиз Pozor!",
+    "date": "2026-12-20 17:30:00",
+    "address": "Старая Utopia, Divadelní 3, Brno",
+    "lang": "ru",
+    "tags": [
+      "quiz"
+    ],
+    "link": "https://forms.gle/AsDaBWAA6Hks9VVo7",
+    "description": "Мемный квиз Pozor! на русском языке состоится 20 декабря в 17:30 в старой Utopii на Divadelní 3. Обычная стоимость участия — 200 Kč; с костюмом и репостом анонса — от 100 Kč. Запись через форму Pozor Events: укажите название и дату мероприятия, город Брно, количество участников и название команды. Организаторы связываются с участниками через Telegram; в форме указано, что оплата производится наличными при прибытии.",
+    "organization": "Pozor Events",
+    "organizer": null,
+    "prices": [
+      {
+        "id": "9e29a4b3-4e45-4a3a-bdb1-7b1de1d439a4",
+        "label": "Со скидкой за костюм и репост — от",
+        "amount": 100
+      },
+      {
+        "id": "af924ef7-6dd4-4a35-8328-035e7586665a",
+        "label": "Без скидки",
+        "amount": 200
+      }
+    ],
+    "notes": "Данные анонса предоставлены пользователем. Пост Telegram не доступен через публичный виджет; основная ссылка заменена на проверенную форму регистрации."
+  },
+  {
+    "id": "a53ebfb9-14cb-4614-8433-87c85fab45a5",
+    "slug": "492nkl4M",
+    "city": "brno",
+    "title": "Булінг: як розпізнати, зрозуміти та діяти",
+    "date": "2026-12-17 18:00:00",
+    "address": "Український центр, Moravské náměstí 15, Brno",
+    "lang": "und",
+    "tags": [
+      "lecture",
+      "diskuze"
+    ],
+    "link": "https://t.me/ukrijm/1146",
+    "description": "Зустріч для батьків про булінг: як помітити перші ознаки цькування, поговорити з дитиною так, щоб вона могла відкритися, і зрозуміти, що робити та куди звертатися по допомогу. За актуальним анонсом Українського центру, зустріч відбудеться 17 грудня о 18:00. Вхід безкоштовний, потрібна реєстрація. Анонс українською; мову самої зустрічі окремо не зазначено. У формі реєстрації залишилась стара дата — 24 листопада, тому перед записом уточніть актуальні умови в Українському центрі.",
+    "organization": "Український центр у Брно",
+    "organizer": null,
+    "prices": [
+      {
+        "id": "ae0803b0-ed0a-4918-ad0d-35ae0bfee4be",
+        "label": "Участь",
+        "amount": 0
+      }
+    ],
+    "notes": "Свежий Telegram-анонс подтверждает 17 декабря, 18:00; форма регистрации содержит 24 ноября, 16:00–18:00. Устаревшую форму не используем основной ссылкой. Язык встречи неизвестен."
+  },
+  {
+    "id": "cffe41c7-5a00-4c99-801e-54cbb511be94",
+    "slug": "KOktOkns",
+    "city": "brno",
+    "title": "Українські вечорниці у Брно",
+    "date": "2026-12-24 22:00:00",
+    "address": "Two Faces club, Biskupská 1, Brno",
+    "lang": "uk",
+    "tags": [
+      "party",
+      "music",
+      "dance"
+    ],
+    "link": "https://studio.gojammin.com/event/647/ukrayinski-vecornici-u-brno",
+    "description": "Різдвяна вечірка з українською музикою в Two Faces club: народні пісні, клубні треки, нові та старі хіти українських виконавців. Початок 24 грудня о 22:00, завершення — 25 грудня о 05:00. Вхід 18+: із собою потрібно мати оригінал документа або Дію. Стартова партія квитків за 250 Kč закрита; друга партія коштує 270 Kč, третя — 300 Kč і має окрему дату початку продажу. Після оплати електронний квиток із QR-кодом надходить на пошту.",
+    "organization": "UKRAINSKI VECHORNYTSI",
+    "organizer": null,
+    "prices": [
+      {
+        "id": "8867b039-0cde-49d4-a80c-9d10a790fbae",
+        "label": "Друга партія",
+        "amount": 270
+      },
+      {
+        "id": "001bc6c3-1cec-46ff-8934-4afb9589b4ac",
+        "label": "Третя партія — продаж пізніше",
+        "amount": 300
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "96b97452-30a9-4ec3-b5af-4689273d36a1",
+    "slug": "4PbUogg-",
+    "city": "brno",
+    "title": "Вечори на хуторі біля Диканьки",
+    "date": "2027-01-02 20:20:00",
+    "address": "Besední dům, Husova 534/20, Brno",
+    "lang": "uk",
+    "tags": [
+      "performance"
+    ],
+    "link": "https://brno.karabas.cz/vystava-vechory-na-khutori-bilya-dykan-ky-16/",
+    "description": "Українська різдвяна комедія про кохання Вакули й Оксани та пригоди Солохи й Чорта. У виставі поєднані музика, гумор, містика та яскраві костюми. Тривалість — понад дві години. Показ у Брно відбудеться 2 січня о 20:20. Доступні на Karabas квитки — 1 199–2 149 Kč.",
+    "organization": "Comedy Space Production",
+    "organizer": null,
+    "prices": [
+      {
+        "id": "b18f22f2-28b9-438e-9a83-74a065f1f1db",
+        "label": "От",
+        "amount": 1199
+      },
+      {
+        "id": "03c74833-f07b-4b60-82ea-3e53de2523a8",
+        "label": "До",
+        "amount": 2149
+      }
+    ],
+    "notes": "Время подтверждено Comedy Space и Karabas. Цены взяты из доступного предложения Karabas, а не из общего диапазона Comedy Space."
+  },
+  {
+    "id": "ffbbc0bd-719e-40c5-9ac2-f7485cb068c3",
+    "slug": "nzA0x04i",
+    "city": "bratislava",
+    "title": "Создаём рождественские венки в ARTIZO",
+    "date": "2026-12-17 18:30:00",
+    "address": "ARTIZO, Trenčianska 56B, комплекс Rozadol, 2-й этаж, Bratislava",
+    "lang": "ru/uk",
+    "tags": [
+      "workshop"
+    ],
+    "link": "https://artizo.sk/ru/tvorive-dielne-bratislava",
+    "description": "Трёхчасовой мастер-класс по созданию рождественского венка в ARTIZO. Стоимость — 40 €, все материалы включены; опыт не требуется. Занятие проходит на Trenčianska 56B, в комплексе Rozadol на втором этаже. Русский или украинский язык нужно согласовать со студией при записи: отдельная русскоязычная группа не заявлена.",
+    "organization": "ARTIZO",
+    "organizer": null,
+    "prices": [
+      {
+        "id": "fd17369c-9ef3-44ec-8da2-edfd88db2167",
+        "label": "Участие, материалы включены",
+        "amount": 40
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "1b458e77-ed3b-4c17-b6e2-d7e89dac47b5",
+    "slug": "L7psIOXH",
+    "city": "bratislava",
+    "title": "Создаём рождественские венки в ARTIZO",
+    "date": "2026-12-20 18:00:00",
+    "address": "ARTIZO, Trenčianska 56B, комплекс Rozadol, 2-й этаж, Bratislava",
+    "lang": "ru/uk",
+    "tags": [
+      "workshop"
+    ],
+    "link": "https://artizo.sk/ru/tvorive-dielne-bratislava",
+    "description": "Трёхчасовой мастер-класс по созданию рождественского венка в ARTIZO. Стоимость — 40 €, все материалы включены; опыт не требуется. Занятие проходит на Trenčianska 56B, в комплексе Rozadol на втором этаже. Русский или украинский язык нужно согласовать со студией при записи: отдельная русскоязычная группа не заявлена.",
+    "organization": "ARTIZO",
+    "organizer": null,
+    "prices": [
+      {
+        "id": "dc8444f7-d5a1-4a1c-a1e8-c3dae75d3adc",
+        "label": "Участие, материалы включены",
+        "amount": 40
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "11963f52-10fa-4808-95f2-4748b35810d1",
+    "slug": "NeW7Alxd",
+    "city": "bratislava",
+    "title": "Роспись свечей в ARTIZO",
+    "date": "2026-12-21 18:00:00",
+    "address": "ARTIZO, Trenčianska 56B, комплекс Rozadol, 2-й этаж, Bratislava",
+    "lang": "ru/uk",
+    "tags": [
+      "workshop"
+    ],
+    "link": "https://artizo.sk/ru/tvorive-dielne-bratislava",
+    "description": "Двухчасовой мастер-класс по росписи свечей в ARTIZO 21 декабря в 18:00. Участие стоит 36 €, материалы включены, предварительный опыт не нужен. Русский или украинский язык необходимо согласовать со студией при бронировании: это не отдельная русскоязычная группа.",
+    "organization": "ARTIZO",
+    "organizer": null,
+    "prices": [
+      {
+        "id": "64c90d95-80d9-436f-b8f5-1fd8cae57d32",
+        "label": "Участие, материалы включены",
+        "amount": 36
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "655339d7-8238-4fa0-907c-24244fa92f01",
+    "slug": "iJKtCC-W",
+    "city": "bratislava",
+    "title": "Різдвяна прикраса в техніці макраме",
+    "date": "2026-12-16 16:00:00",
+    "address": "Україно-Словацький дім, Ovručská 5, Bratislava",
+    "lang": "uk",
+    "tags": [
+      "workshop"
+    ],
+    "link": "https://t.me/ukraineslovakiasos/2112",
+    "description": "Творчий майстер-клас для учасників від 12 років: знайомство з базовими вузлами макраме та виготовлення власної різдвяної прикраси у формі ялинки. Ведуча — Валентина Гонзуль. Зустріч відбудеться 16 грудня о 16:00 в Україно-Словацькому домі на Ovručská 5. Вхід за донат від 4 €. Потрібна попередня реєстрація: https://calendiari.com/event/KRCmax_YnE/2026-12-16.",
+    "organization": "Sme Spolu o. z.",
+    "organizer": null,
+    "prices": [
+      {
+        "id": "1a8e7a9e-1439-4ad5-9355-cf33dd7a6e00",
+        "label": "От",
+        "amount": 4
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "0bd461cc-2648-493d-9685-a14335359387",
+    "slug": "RSza9ax1",
+    "city": "bratislava",
+    "title": "Довженко. Перший погляд",
+    "date": "2026-12-16 18:00:00",
+    "address": "Kino Lumière, Špitálska 4, Bratislava",
+    "lang": "uk",
+    "tags": [
+      "film"
+    ],
+    "link": "https://www.kino-lumiere.sk/klient-863/kino-241/stranka-8409/film-846295",
+    "description": "Показ українського фільму Костянтина Коновалова «Довженко. Перший погляд». Події розгортаються в Одесі 1926 року: молодий карикатурист і письменник Сашко Довженко мріє зняти свій перший великий фільм, але замість омріяного історичного проєкту отримує пропагандистське замовлення під наглядом НКВС. Тривалість — 100 хвилин. Оригінальна українська версія з чеськими субтитрами. Сеанс 16 грудня о 18:00 у залі K4 кінотеатру Lumière; квиток — 7 €.",
+    "organization": null,
+    "organizer": null,
+    "prices": [
+      {
+        "id": "9ec5d968-6f7f-44ab-9c22-7f697f79b014",
+        "label": "Квиток",
+        "amount": 7
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "97021f09-9278-408b-bc17-96bbfe88e765",
+    "slug": "qgmRlqQa",
+    "city": "bratislava",
+    "title": "Українське Різдво в Братиславі",
+    "date": "2026-12-19 11:00:00",
+    "address": "Freddie I’m Ready Too, Žižkova 9, Bratislava",
+    "lang": "uk",
+    "tags": [
+      "music",
+      "performance",
+      "workshop",
+      "děti"
+    ],
+    "link": "https://cloomba.com/e/ukrainske-rizdvo-v-bratyslavi",
+    "description": "Родинне різдвяне свято для дітей і дорослих від Heart to Heart Hub. У програмі — колядки та щедрівки гурту «Мальви», вистава театральної студії «Свої», майстер-клас із виготовлення ялинкових прикрас, кутя й узвар, танці із Санта-Клаусом та подарунки дітям. Захід відбудеться 19 грудня з 11:00 до 13:30 у Freddie I’m Ready Too на Žižkova 9. Вартість участі в анонсі не вказана.",
+    "organization": "Heart to Heart Hub",
+    "organizer": null,
+    "prices": [],
+    "notes": null
+  },
+  {
+    "id": "6711c7f2-0edd-4748-acde-15d9afedc65f",
+    "slug": "yfTe_HUI",
+    "city": "bratislava",
+    "title": "Вечори на хуторі біля Диканьки",
+    "date": "2027-01-03 20:20:00",
+    "address": "Stredisko kultúry Nové Mesto, Vajnorská 21, Bratislava",
+    "lang": "uk",
+    "tags": [
+      "performance"
+    ],
+    "link": "https://bratyslava.karabas.com/vystava-vechory-na-khutori-bilya-dykan-ky-14/",
+    "description": "Українська різдвяна комедія про кохання Вакули й Оксани та пригоди Солохи й Чорта. У виставі поєднані музика, гумор, містика та яскраві костюми. Тривалість — понад дві години. Показ у Братиславі відбудеться 3 січня о 20:20. На момент перевірки доступні квитки за 54–92 €.",
+    "organization": "Comedy Space Production",
+    "organizer": null,
+    "prices": [
+      {
+        "id": "4fb44dd4-49ae-448f-b3ab-5f73ebc8961a",
+        "label": "От",
+        "amount": 54
+      },
+      {
+        "id": "d297042f-da71-4a2c-a404-ed5519e4a052",
+        "label": "До",
+        "amount": 92
+      }
+    ],
+    "notes": "Цена обновлена с 48 до 54 евро по текущему предложению Karabas. Сайт использует антибот-защиту; содержание подтверждено веб-поиском."
+  },
+  {
+    "id": "46876617-4987-4f3c-b26d-d77e189337eb",
+    "slug": "bIIsVNfz",
+    "city": "bratislava",
+    "title": "Концерт Нікіти Кісельова",
+    "date": "2027-01-10 19:00:00",
+    "address": "Neptune Club, Kolárska 473/3, Bratislava",
+    "lang": "uk",
+    "tags": [
+      "music"
+    ],
+    "link": "https://bratyslava.karabas.com/nikita-kisel-ov-33/",
+    "description": "Сольний концерт Нікіти Кісельова у клубі Neptune в Братиславі. В анонсі заявлені пісні «Вівтар», «Молитва», «Кривавий місяць», «Біт Трембіт», «Романтично» та інші композиції артиста. Виступ відбудеться 10 січня 2027 року о 19:00. Квитки — 45–90 €. Адреса клубу: Kolárska 473/3.",
+    "organization": null,
+    "organizer": null,
+    "prices": [
+      {
+        "id": "63d136c7-0918-42d0-8223-c829c8918461",
+        "label": "От",
+        "amount": 45
+      },
+      {
+        "id": "6c54863a-a9f5-4ff0-b294-021f18bed401",
+        "label": "До",
+        "amount": 90
+      }
+    ],
+    "notes": "Сайт Karabas использует антибот-защиту; содержание страницы подтверждено веб-поиском."
+  },
+  {
+    "id": "fec34020-a871-41a7-8cdc-84bba837dae7",
+    "slug": "8UaXRbbE",
+    "city": "warsaw",
+    "title": "Новогодний квиз Mash-up",
+    "date": "2026-12-17 19:00:00",
+    "address": "CHILLIN Party House, Świętokrzyska 18, Warszawa",
+    "lang": "ru",
+    "tags": [
+      "quiz"
+    ],
+    "link": "https://mashup.flts.cc/",
+    "description": "Новогодняя тематическая игра HAPPY NEW YEAR! от Mash-up. Квиз полностью проходит на русском языке и состоится 17 декабря в 19:00 в CHILLIN Party House. Стоимость — 40 zł с человека. Запись через кнопку регистрации напротив игры на сайте организатора. Собственная команда не обязательна: можно зарегистрироваться с пометкой «Легионером», прийти одному или вдвоём — организаторы помогут присоединиться к команде.",
+    "organization": "Mash-up",
+    "organizer": null,
+    "prices": [
+      {
+        "id": "ad99c449-09df-47bc-b351-0cd9ef38ff93",
+        "label": "С человека",
+        "amount": 40
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "5c92def1-6256-4da7-98d8-ec4ff1d519ef",
+    "slug": "FofmPlWS",
+    "city": "warsaw",
+    "title": "Шоу импровизации «О’Крошки»",
+    "date": "2026-12-17 19:30:00",
+    "address": "Stand-up Lokal, Noakowskiego 16, Warszawa",
+    "lang": "ru",
+    "tags": [
+      "performance"
+    ],
+    "link": "https://www.populartickets.pl/ru/events/shou-improvizatsii-o-kroshki-2026-12-17",
+    "description": "Комедийное шоу импровизации на русском языке: актёры создают сцены и сюжеты прямо во время выступления, подхватывая идеи друг друга. Начало 17 декабря в 19:30, площадка — Stand-up Lokal. Можно прийти одному и просто наблюдать из зала; участие в подсказках ведущему добровольное. Билет стоит 50 zł. После оплаты электронный билет с QR-кодом придёт на email, печатать его не требуется.",
+    "organization": "Popular Poet",
+    "organizer": null,
+    "prices": [
+      {
+        "id": "62e1937e-a914-4650-9907-5731b408e75f",
+        "label": "Билет",
+        "amount": 50
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "b7a14af4-0780-48e0-89d4-bde351905bbf",
+    "slug": "na7tRotP",
+    "city": "warsaw",
+    "title": "Рождественский стендап",
+    "date": "2026-12-25 19:00:00",
+    "address": "Stand-up Lokal, Noakowskiego 16, Warszawa",
+    "lang": "ru",
+    "tags": [
+      "performance"
+    ],
+    "link": "https://fienta.com/pl/220581",
+    "description": "Рождественский стендап-концерт в центре Варшавы: комики представят свои лучшие шутки за 2026 год. В программе — Макс Коновал, Ян Липай, Элизеу, Лёша Суворов, Ярик Захарченко и Игорь Разумович. Выступление на русском языке состоится 25 декабря с 19:00 до 21:00 в Stand-up Lokal; двери открываются в 18:30. Первые билеты стоят 80 zł, последние — 90 zł.",
+    "organization": "Stand-up Lokal",
+    "organizer": null,
+    "prices": [
+      {
+        "id": "69b46767-6bb6-4175-97df-ce1399bf1c46",
+        "label": "Первые билеты",
+        "amount": 80
+      },
+      {
+        "id": "2e24b6ad-92a5-4953-93ad-dab25cae7944",
+        "label": "Последние билеты",
+        "amount": 90
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "2f4c1d08-3d0c-4588-bd7b-a42b0315dbcc",
+    "slug": "OEr3zT_x",
+    "city": "warsaw",
+    "title": "Кирилл Масленников: «Экзотическая физика чёрных дыр»",
+    "date": "2027-01-21 19:00:00",
+    "address": "Stand-up Lokal, Noakowskiego 16, Warszawa",
+    "lang": "ru",
+    "tags": [
+      "lecture"
+    ],
+    "link": "https://fienta.com/ru/exotic-physics-of-black-holes-210127",
+    "description": "Астрофизик и популяризатор науки Кирилл Масленников расскажет о горизонте событий, замедлении времени рядом с чёрными дырами, сингулярности, температуре чёрных дыр, белых дырах и кротовых норах. Лекция проследит путь от теоретических моделей Эйнштейна и Шварцшильда к наблюдениям телескопа EHT и детекторов LIGO; отдельно обсудят вклад Стивена Хокинга и вопросы квантовой гравитации. После выступления запланированы вопросы и ответы и фото с лектором. Лекция на русском языке, 21 января с 19:00 до 21:00 в Stand-up Lokal. Тарифы: Early bird — 160 zł, Regular — 180 zł, Late — 200 zł.",
+    "organization": "Curiosophy Events",
+    "organizer": null,
+    "prices": [
+      {
+        "id": "36b7f141-8b69-4429-b011-5633ad5e1bcb",
+        "label": "Early bird",
+        "amount": 160
+      },
+      {
+        "id": "208df8d9-0595-487a-a0ee-99dc9d925e8b",
+        "label": "Regular ticket",
+        "amount": 180
+      },
+      {
+        "id": "402728fe-f79b-43f2-8230-02d834fe8a7d",
+        "label": "Late ticket",
+        "amount": 200
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "26dcd803-a0a9-49ee-8f2f-b1017e02382f",
+    "slug": "bkA_LcyJ",
+    "city": "warsaw",
+    "title": "Тамара Эйдельман: «Как возникают и исчезают нации»",
+    "date": "2027-01-19 19:00:00",
+    "address": "WEST GATE Conference Centre, Al. Jerozolimskie 92, Warszawa",
+    "lang": "ru",
+    "tags": [
+      "lecture"
+    ],
+    "link": "https://curiosophy.events/event/877-kak-voznikaiut-i-ischezaiut-natsii-warsaw/",
+    "description": "Историк Тамара Эйдельман расскажет, как возникла идея нации и как менялись представления о принадлежности к народу — от веры, города и общины до национальных государств. Среди тем — появление «национального духа» в XVIII веке, национализм XIX века и споры о том, является ли нация биологической общностью, конструкцией или политическим инструментом. После лекции можно будет задать вопросы. Встреча на русском языке состоится 19 января в 19:00 в WEST GATE Conference Centre, длительность — около двух часов. Билеты от 190 zł.",
+    "organization": "Curiosophy Events",
+    "organizer": null,
+    "prices": [
+      {
+        "id": "2b13cbe8-1cdb-4a54-b121-5f878ed51dba",
+        "label": "От",
+        "amount": 190
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "bca4568e-e678-410f-9fba-f2f60ec40688",
+    "slug": "7B37_UE1",
+    "city": "warsaw",
+    "title": "Вечір настільних ігор в Українському домі",
+    "date": "2026-12-19 17:30:00",
+    "address": "Український дім, Zamenhofa 1, Warszawa",
+    "lang": "uk",
+    "tags": [
+      "meetup"
+    ],
+    "link": "https://ukrainskidom.pl/uk/nastilni-ugry-gruden/",
+    "description": "Вечір настільних ігор в Українському домі: можна познайомитися з новими людьми та пограти без попереднього досвіду — організаторка Аліна Сергієнко пояснить правила. Зустріч відбудеться 19 грудня о 17:30 на Zamenhofa 1. Вхід вільний; чай і каву забезпечує Український дім, із собою можна принести смаколики або улюблені ігри. Основний вік учасників — 16+; молодші підлітки можуть долучитися з опікуном або за письмовою згодою. Умови запису дивіться в анонсі організатора.",
+    "organization": "Український дім",
+    "organizer": null,
+    "prices": [
+      {
+        "id": "e576f24e-9133-42d6-ad29-e72aa198f463",
+        "label": "Вхід",
+        "amount": 0
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "b46254f2-c839-4a85-8085-f839e6447d80",
+    "slug": "tnIjjlDL",
+    "city": "warsaw",
+    "title": "Rizdvo Market у Варшаві",
+    "date": "2026-12-20 12:00:00",
+    "address": "Dom Towarowy Braci Jabłkowskich, Bracka 25, Warszawa",
+    "lang": "uk",
+    "tags": [
+      "market",
+      "music",
+      "workshop",
+      "děti",
+      "charita"
+    ],
+    "link": "https://podii.naszwybir.pl/rizdvo-market-u-varshavi/",
+    "description": "Український різдвяний ярмарок Rizdvo Market відбудеться 20 грудня з 12:00 до 18:00 у Dom Towarowy Braci Jabłkowskich. На ярмарку будуть вироби українських майстрів і брендів, українська кухня, колядки та дитячі майстер-класи. Захід має благодійну мету: підтримку акції «Свята на лінії вогню», яка готує подарунки дітям, що живуть поблизу фронту. Організатори — UNITERS, Український дім, Пласт і Об’єднання українців у Польщі. Вхід вільний.",
+    "organization": "UNITERS, Український дім, Пласт і Об’єднання українців у Польщі",
+    "organizer": null,
+    "prices": [
+      {
+        "id": "58d7ea07-b5c6-4a4d-b800-f697dc84e32b",
+        "label": "Вхід",
+        "amount": 0
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "ae5f5a07-df86-461d-8e8a-3940d2c9a4ce",
+    "slug": "QHHFBjZT",
+    "city": "warsaw",
+    "title": "Джереґеля. Коляда",
+    "date": "2027-01-07 17:00:00",
+    "address": "Teatr Palladium, Złota 9, Warszawa",
+    "lang": "uk",
+    "tags": [
+      "performance",
+      "music"
+    ],
+    "link": "https://www.kupbilecik.pl/pl/event/222804/warszawa/dzheregelja-koljada-spektakl-w-jezyku-ukrainskim",
+    "description": "Вистава українською мовою з колядками з різних регіонів України. Показ «Джереґеля. Коляда» відбудеться 7 січня 2027 року о 17:00 в Teatr Palladium на Złota 9 у Варшаві. Квитки на KupBilecik — від 180 zł; до вартості може додаватися сервісний збір. Електронна доставка квитків безкоштовна.",
+    "organization": null,
+    "organizer": null,
+    "prices": [
+      {
+        "id": "04c010a2-9d6f-4b4d-821a-707f3d132242",
+        "label": "От",
+        "amount": 180
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "1e661915-3b8e-433c-9c25-66cce08fb1b2",
+    "slug": "H7n7dzFU",
+    "city": "warsaw",
+    "title": "Вечори на хуторі біля Диканьки",
+    "date": "2027-01-17 20:20:00",
+    "address": "Klub Fair Play, Taśmowa 1, Warszawa",
+    "lang": "uk",
+    "tags": [
+      "performance"
+    ],
+    "link": "https://comedyspace.eu/ua/events/vechory-na-khutori-bilia-dykanky-warsaw-2890488981",
+    "description": "Українська різдвяна комедія про кохання Вакули й Оксани та пригоди Солохи й Чорта. У виставі поєднані музика, гумор, містика та яскраві костюми. Тривалість — понад дві години. Показ у Варшаві відбудеться 17 січня о 20:20 у Klub Fair Play. Квитки — 149–399 zł.",
+    "organization": "Comedy Space Production",
+    "organizer": null,
+    "prices": [
+      {
+        "id": "03c4b0ab-b87e-4c5a-806f-6c608b94d17c",
+        "label": "От",
+        "amount": 149
+      },
+      {
+        "id": "879dc780-ca28-4357-a384-d5f0dcd3de44",
+        "label": "До",
+        "amount": 399
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "a805c02f-0233-46fa-9042-5e5ad7e40b17",
+    "slug": "K8ryjQ70",
+    "city": "warsaw",
+    "title": "Дерева теж святкують! — родинний майстер-клас у POLIN",
+    "date": "2027-01-31 00:00:00",
+    "address": "Музей POLIN, Mordechaja Anielewicza 6, Warszawa",
+    "lang": "uk",
+    "tags": [
+      "workshop",
+      "děti"
+    ],
+    "link": "https://polin.pl/pl/wydarzenie/rodinni-mayster-klasi",
+    "description": "Сімейний майстер-клас українською мовою з нагоди Нового року дерев у музеї POLIN. Подія розрахована на дітей 4–10 років і їхні родини та відбудеться 31 січня 2027 року в просторі сімейних занять «У короля Матіуша». Участь безкоштовна, потрібна попередня реєстрація; за анонсом запис відкривається у грудні. Час початку окремо не вказаний — уточніть його на сторінці музею під час запису.",
+    "organization": "Музей POLIN",
+    "organizer": null,
+    "prices": [
+      {
+        "id": "17a25a3f-8c62-49f3-a919-c504596972ab",
+        "label": "Участь",
+        "amount": 0
+      }
+    ],
+    "notes": "Официальный сайт защищён от автоматических запросов; дата, украинский язык и бесплатное участие подтверждены поисковой выдачей официальной страницы. Время неизвестно, используется 00:00."
+  }
+]

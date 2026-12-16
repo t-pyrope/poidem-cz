@@ -1,0 +1,200 @@
+{
+  "data": {
+    "rows": [
+      {
+        "id": "655339d7-8238-4fa0-907c-24244fa92f01",
+        "title": "Різдвяна прикраса в техніці макраме",
+        "city": "bratislava",
+        "date": "2026-12-16 16:00:00",
+        "slug": "iJKtCC-W",
+        "total_price_rows": 32
+      },
+      {
+        "id": "0bd461cc-2648-493d-9685-a14335359387",
+        "title": "Довженко. Перший погляд",
+        "city": "bratislava",
+        "date": "2026-12-16 18:00:00",
+        "slug": "RSza9ax1",
+        "total_price_rows": 32
+      },
+      {
+        "id": "ffbbc0bd-719e-40c5-9ac2-f7485cb068c3",
+        "title": "Создаём рождественские венки в ARTIZO",
+        "city": "bratislava",
+        "date": "2026-12-17 18:30:00",
+        "slug": "nzA0x04i",
+        "total_price_rows": 32
+      },
+      {
+        "id": "97021f09-9278-408b-bc17-96bbfe88e765",
+        "title": "Українське Різдво в Братиславі",
+        "city": "bratislava",
+        "date": "2026-12-19 11:00:00",
+        "slug": "qgmRlqQa",
+        "total_price_rows": 32
+      },
+      {
+        "id": "1b458e77-ed3b-4c17-b6e2-d7e89dac47b5",
+        "title": "Создаём рождественские венки в ARTIZO",
+        "city": "bratislava",
+        "date": "2026-12-20 18:00:00",
+        "slug": "L7psIOXH",
+        "total_price_rows": 32
+      },
+      {
+        "id": "11963f52-10fa-4808-95f2-4748b35810d1",
+        "title": "Роспись свечей в ARTIZO",
+        "city": "bratislava",
+        "date": "2026-12-21 18:00:00",
+        "slug": "NeW7Alxd",
+        "total_price_rows": 32
+      },
+      {
+        "id": "6711c7f2-0edd-4748-acde-15d9afedc65f",
+        "title": "Вечори на хуторі біля Диканьки",
+        "city": "bratislava",
+        "date": "2027-01-03 20:20:00",
+        "slug": "yfTe_HUI",
+        "total_price_rows": 32
+      },
+      {
+        "id": "46876617-4987-4f3c-b26d-d77e189337eb",
+        "title": "Концерт Нікіти Кісельова",
+        "city": "bratislava",
+        "date": "2027-01-10 19:00:00",
+        "slug": "bIIsVNfz",
+        "total_price_rows": 32
+      },
+      {
+        "id": "1633eb5e-a6fd-49fa-9bf3-e37cd7c198a8",
+        "title": "«Минотавр» Андрея Звягинцева — provázek.kino",
+        "city": "brno",
+        "date": "2026-12-16 18:30:00",
+        "slug": "h8Hpgc0G",
+        "total_price_rows": 32
+      },
+      {
+        "id": "a53ebfb9-14cb-4614-8433-87c85fab45a5",
+        "title": "Булінг: як розпізнати, зрозуміти та діяти",
+        "city": "brno",
+        "date": "2026-12-17 18:00:00",
+        "slug": "492nkl4M",
+        "total_price_rows": 32
+      },
+      {
+        "id": "f1cd2478-e480-4a81-804a-3b426026d15e",
+        "title": "«Минотавр» Андрея Звягинцева — Kino Art",
+        "city": "brno",
+        "date": "2026-12-19 20:15:00",
+        "slug": "ipK17_2k",
+        "total_price_rows": 32
+      },
+      {
+        "id": "aea0fcda-83f6-430a-b0db-1dee3a12d258",
+        "title": "Мемный квиз Pozor!",
+        "city": "brno",
+        "date": "2026-12-20 17:30:00",
+        "slug": "dVLxuszz",
+        "total_price_rows": 32
+      },
+      {
+        "id": "cffe41c7-5a00-4c99-801e-54cbb511be94",
+        "title": "Українські вечорниці у Брно",
+        "city": "brno",
+        "date": "2026-12-24 22:00:00",
+        "slug": "KOktOkns",
+        "total_price_rows": 32
+      },
+      {
+        "id": "96b97452-30a9-4ec3-b5af-4689273d36a1",
+        "title": "Вечори на хуторі біля Диканьки",
+        "city": "brno",
+        "date": "2027-01-02 20:20:00",
+        "slug": "4PbUogg-",
+        "total_price_rows": 32
+      },
+      {
+        "id": "fec34020-a871-41a7-8cdc-84bba837dae7",
+        "title": "Новогодний квиз Mash-up",
+        "city": "warsaw",
+        "date": "2026-12-17 19:00:00",
+        "slug": "8UaXRbbE",
+        "total_price_rows": 32
+      },
+      {
+        "id": "5c92def1-6256-4da7-98d8-ec4ff1d519ef",
+        "title": "Шоу импровизации «О’Крошки»",
+        "city": "warsaw",
+        "date": "2026-12-17 19:30:00",
+        "slug": "FofmPlWS",
+        "total_price_rows": 32
+      },
+      {
+        "id": "bca4568e-e678-410f-9fba-f2f60ec40688",
+        "title": "Вечір настільних ігор в Українському домі",
+        "city": "warsaw",
+        "date": "2026-12-19 17:30:00",
+        "slug": "7B37_UE1",
+        "total_price_rows": 32
+      },
+      {
+        "id": "b46254f2-c839-4a85-8085-f839e6447d80",
+        "title": "Rizdvo Market у Варшаві",
+        "city": "warsaw",
+        "date": "2026-12-20 12:00:00",
+        "slug": "tnIjjlDL",
+        "total_price_rows": 32
+      },
+      {
+        "id": "b7a14af4-0780-48e0-89d4-bde351905bbf",
+        "title": "Рождественский стендап",
+        "city": "warsaw",
+        "date": "2026-12-25 19:00:00",
+        "slug": "na7tRotP",
+        "total_price_rows": 32
+      },
+      {
+        "id": "ae5f5a07-df86-461d-8e8a-3940d2c9a4ce",
+        "title": "Джереґеля. Коляда",
+        "city": "warsaw",
+        "date": "2027-01-07 17:00:00",
+        "slug": "QHHFBjZT",
+        "total_price_rows": 32
+      },
+      {
+        "id": "1e661915-3b8e-433c-9c25-66cce08fb1b2",
+        "title": "Вечори на хуторі біля Диканьки",
+        "city": "warsaw",
+        "date": "2027-01-17 20:20:00",
+        "slug": "H7n7dzFU",
+        "total_price_rows": 32
+      },
+      {
+        "id": "26dcd803-a0a9-49ee-8f2f-b1017e02382f",
+        "title": "Тамара Эйдельман: «Как возникают и исчезают нации»",
+        "city": "warsaw",
+        "date": "2027-01-19 19:00:00",
+        "slug": "bkA_LcyJ",
+        "total_price_rows": 32
+      },
+      {
+        "id": "2f4c1d08-3d0c-4588-bd7b-a42b0315dbcc",
+        "title": "Кирилл Масленников: «Экзотическая физика чёрных дыр»",
+        "city": "warsaw",
+        "date": "2027-01-21 19:00:00",
+        "slug": "OEr3zT_x",
+        "total_price_rows": 32
+      },
+      {
+        "id": "a805c02f-0233-46fa-9042-5e5ad7e40b17",
+        "title": "Дерева теж святкують! — родинний майстер-клас у POLIN",
+        "city": "warsaw",
+        "date": "2027-01-31 00:00:00",
+        "slug": "K8ryjQ70",
+        "total_price_rows": 32
+      }
+    ],
+    "totalRowCount": 24,
+    "truncated": false
+  }
+}

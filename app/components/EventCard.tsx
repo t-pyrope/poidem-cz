@@ -1,3 +1,4 @@
+import { getEventLanguageName } from "@/lib/event-languages";
 import { getCity, formatPrice, formatPriceRange } from "@/lib/cities";
 import { getTagPath } from "@/lib/event-tags";
 import { EventWithPrices, Tag } from "@/app/types";
@@ -15,15 +16,6 @@ import Link from "next/link";
 import { GoToEventButton } from "@/app/components/GoToEventButton";
 
 dayjs.extend(utc);
-
-const languageNames: Record<string, string> = {
-  ru: "Русский",
-  uk: "Українська",
-  cs: "Čeština",
-  en: "English",
-  sk: "Slovenčina",
-  pl: "Polski",
-};
 
 const monthsDative = [
   "января",
@@ -133,7 +125,7 @@ export const EventCard = ({
           <AccessTime sx={{ width: 16, height: 16 }} />
           <span>{timeMessage}</span>{" "}
           <LanguageIcon sx={{ width: 16, height: 16 }} />
-          <span>{languageNames[eventItem.lang] ?? eventItem.lang}</span>
+          <span>{getEventLanguageName(eventItem.lang)}</span>
         </span>
         <div className={styles.priceRow}>
           <span className={styles.meta}>

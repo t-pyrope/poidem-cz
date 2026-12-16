@@ -1,3 +1,4 @@
+import { getEventLanguageName } from "@/lib/event-languages";
 import { getCity, formatPrice } from "@/lib/cities";
 import Link from "next/link";
 import { getTagPath, getLegacyTagPath } from "@/lib/event-tags";
@@ -37,15 +38,6 @@ const getEvent = cache(async (slug: string) => {
 });
 
 dayjs.extend(utc);
-
-const languageNames: Record<string, string> = {
-  ru: "Русский",
-  uk: "Українська",
-  cs: "Čeština",
-  en: "English",
-  sk: "Slovenčina",
-  pl: "Polski",
-};
 
 export async function generateMetadata({
   params,
@@ -166,7 +158,7 @@ export default async function EventPage({
               )}
               <div>
                 <dt>Язык</dt>
-                <dd>{languageNames[event.lang] ?? event.lang}</dd>
+                <dd>{getEventLanguageName(event.lang)}</dd>
               </div>
               <div>
                 <dt>Стоимость</dt>

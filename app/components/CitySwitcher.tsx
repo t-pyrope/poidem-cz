@@ -1,16 +1,14 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { usePathname, useSearchParams } from "next/navigation";
-import Link from "next/link";
-import { Menu, MenuItem, ListSubheader } from "@mui/material";
+import { useEffect } from "react";
+import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { FiChevronDown } from "react-icons/fi";
 import styles from "./Select.module.css";
 import { cities, cityPath, type City } from "@/lib/cities";
 import { getTagPage, getTagPath } from "@/lib/event-tags";
 
 export function CitySwitcher({ city }: { city: City }) {
-  const [anchor, setAnchor] = useState<HTMLElement | null>(null);
+  const router = useRouter();
   const pathname = usePathname();
   const params = useSearchParams();
   useEffect(() => {
@@ -38,44 +36,29 @@ export function CitySwitcher({ city }: { city: City }) {
     return `${path}${query.size ? `?${query}` : ""}`;
   };
   return (
-    <>
-      <div className={styles.wrapper}>
-        <button
-          type="button"
-          aria-label={`Выбрать город: ${city.name}`}
-          className={styles.select}
-          aria-controls={anchor ? "city-menu" : undefined}
-          aria-haspopup="menu"
-          aria-expanded={!!anchor}
-          onClick={(event) => setAnchor(event.currentTarget)}
-        >
-          {city.name}
-        </button>
-        <FiChevronDown aria-hidden="true" className={styles.icon} />
-      </div>
-      <Menu
-        id="city-menu"
-        anchorEl={anchor}
-        open={!!anchor}
-        onClose={() => setAnchor(null)}
+    <div className={styles.wrapper}>
+      <select
+        aria-label="Выбрать город"
+        className={styles.select}
+        value={city.id}
+        onChange={(event) => {
+          const target = cities.find((item) => item.id === event.target.value);
+          if (target) router.push(href(target));
+        }}
       >
-        {["Чехия", "Словакия", "Польша"].flatMap((country) => [
-          <ListSubheader key={country}>{country}</ListSubheader>,
-          ...cities
-            .filter((item) => item.countryName === country)
-            .map((item) => (
-              <MenuItem
-                key={item.id}
-                component={Link}
-                href={href(item)}
-                selected={item.id === city.id}
-                onClick={() => setAnchor(null)}
-              >
-                {item.name}
-              </MenuItem>
-            )),
-        ])}
-      </Menu>
-    </>
+        {["Чехия", "Словакия", "Польша"].map((country) => (
+          <optgroup key={country} label={country}>
+            {cities
+              .filter((item) => item.countryName === country)
+              .map((item) => (
+                <option key={item.id} value={item.id}>
+                  {item.name}
+                </option>
+              ))}
+          </optgroup>
+        ))}
+      </select>
+      <FiChevronDown aria-hidden="true" className={styles.icon} />
+    </div>
   );
 }

@@ -45,8 +45,14 @@ export function getLegacyTagPath(slug: string) {
 }
 
 export function getTagPage(slug: string, city: City = getCity("prague")) {
+  let decodedSlug: string;
+  try {
+    decodedSlug = decodeURIComponent(slug).normalize("NFC");
+  } catch {
+    return undefined;
+  }
   const tag = (Object.keys(tagSlugs) as Tag[]).find(
-    (tag) => tagSlugs[tag] === slug,
+    (tag) => tagSlugs[tag] === decodedSlug,
   );
   if (!tag) return undefined;
   const name = getTagName(tag);

@@ -1,3 +1,4 @@
+import { matchesEventLanguage } from "@/lib/event-languages";
 import { getCity, type City } from "@/lib/cities";
 import { arrayContains } from "drizzle-orm";
 import type { getTagPage } from "@/lib/event-tags";
@@ -73,7 +74,7 @@ export async function EventsPage({
     return (
       (!category || !!tagPage || event.tags.includes(category)) &&
       (!organization || event.organization === organization) &&
-      (!lang || event.lang === lang) &&
+      (!lang || matchesEventLanguage(event.lang, lang)) &&
       (free !== "1" ||
         (event.prices.length > 0 &&
           event.prices.every((price) => price.amount === 0))) &&
