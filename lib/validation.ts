@@ -22,6 +22,9 @@ export const eventSchema = z
     organizer: z.string(),
     address: z.string().min(1, "Address is required"),
     lang: z.string().min(1, "Language is required"),
+    summary: z.string().max(600).optional(),
+    description: z.string().max(20000).optional(),
+    participationInfo: z.string().max(5000).optional(),
     minPrice: optionalPrice,
     maxPrice: optionalPrice,
   })

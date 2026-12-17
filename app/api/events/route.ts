@@ -55,6 +55,9 @@ export async function POST(req: Request) {
           organizer: data.organizer.trim() || null,
           address: data.address,
           lang: data.lang,
+          summary: data.summary?.trim() || null,
+          description: data.description?.trim() || "",
+          participationInfo: data.participationInfo?.trim() || null,
         });
         const prices = [
           ...(data.minPrice !== undefined

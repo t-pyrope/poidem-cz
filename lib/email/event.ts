@@ -3,6 +3,15 @@ import { FROM_EMAIL, getResendClient } from "@/lib/email/client";
 import { User } from "@/app/types";
 import { EventFormValues } from "@/lib/validation";
 
+const escapeHtml = (value: string = "") =>
+  value.replace(
+    /[&<>"']/g,
+    (char) =>
+      ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[
+        char
+      ]!,
+  );
+
 export async function sendNewEventEmail(event: EventFormValues, user: User) {
   const resend = getResendClient();
 
@@ -29,6 +38,9 @@ export async function sendNewEventEmail(event: EventFormValues, user: User) {
       <p>Валюта: ${getCity(event.city).currency}</p>
       <p>Адрес: ${event.address}</p>
       <p>Язык: ${event.lang}</p>
+      <p>Краткое описание: ${escapeHtml(event.summary)}</p>
+      <p>О мероприятии: ${escapeHtml(event.description)}</p>
+      <p>Участие и запись: ${escapeHtml(event.participationInfo)}</p>
       <p>Минимальная цена: ${event.minPrice ?? "Неизвестна"}</p>
       <p>Максимальная цена: ${event.maxPrice ?? "Неизвестна"}</p>
   </div>

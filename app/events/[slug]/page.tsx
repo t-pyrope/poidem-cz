@@ -3,7 +3,7 @@ import { getCity, formatPrice } from "@/lib/cities";
 import Link from "next/link";
 import { getTagPath, getLegacyTagPath } from "@/lib/event-tags";
 import { getTagPage } from "@/lib/event-tags";
-import { eventPageMetadata } from "@/lib/seo";
+import { siteUrl, eventPageMetadata } from "@/lib/seo";
 import {
   EventsPage,
   type EventSearchParams,
@@ -13,6 +13,7 @@ import { Button } from "@mui/material";
 import { ArrowBack } from "@mui/icons-material";
 import dayjs from "dayjs";
 import utc from "dayjs/plugin/utc";
+import timezone from "dayjs/plugin/timezone";
 import "dayjs/locale/ru";
 import { db } from "@/lib/db";
 import { AppHeader } from "@/app/components/AppHeader";
@@ -38,6 +39,7 @@ const getEvent = cache(async (slug: string) => {
 });
 
 dayjs.extend(utc);
+dayjs.extend(timezone);
 
 export async function generateMetadata({
   params,
@@ -58,7 +60,9 @@ export async function generateMetadata({
   return eventPageMetadata(
     `/events/${encodeURIComponent(event.slug)}`,
     `${event.title} — Пойдём`,
-    event.description?.trim() || event.title,
+    event.summary?.trim() ||
+      event.description?.trim().slice(0, 180) ||
+      event.title,
   );
 }
 
@@ -84,8 +88,72 @@ export default async function EventPage({
   const timeMessage = time === "00:00" ? "Время уточняется" : time;
   const prices = [...event.prices].sort((a, b) => a.amount - b.amount);
 
+  const mapQuery = `${event.address}, ${city.name}`;
+  const hasCoordinates = event.latitude != null && event.longitude != null;
+  const hasExactAddress = /\d/.test(event.address);
+  const mapLocation = hasCoordinates
+    ? `${event.latitude},${event.longitude}`
+    : mapQuery;
+  const mapUrl = `https://www.google.com/maps?q=${encodeURIComponent(mapLocation)}`;
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    name: event.title,
+    description:
+      event.summary?.trim() || event.description?.trim() || undefined,
+    url: new URL(`/events/${event.slug}`, siteUrl).href,
+    startDate:
+      time === "00:00"
+        ? date.format("YYYY-MM-DD")
+        : dayjs.tz(date.format("YYYY-MM-DDTHH:mm:ss"), city.timeZone).format(),
+    inLanguage: event.lang === "und" ? undefined : event.lang.split("/"),
+    location: {
+      "@type": "Place",
+      name: event.venueName || event.address,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: hasExactAddress ? event.address : undefined,
+        addressLocality: city.name,
+        addressCountry: city.country.toUpperCase(),
+      },
+      ...(hasCoordinates
+        ? {
+            geo: {
+              "@type": "GeoCoordinates",
+              latitude: event.latitude,
+              longitude: event.longitude,
+            },
+          }
+        : {}),
+    },
+    ...(event.organization || event.organizer
+      ? {
+          organizer: {
+            "@type": event.organization ? "Organization" : "Person",
+            name: event.organization || event.organizer,
+          },
+        }
+      : {}),
+    ...(prices.length
+      ? {
+          offers: prices.map((price) => ({
+            "@type": "Offer",
+            price: price.amount,
+            priceCurrency: city.currency,
+            url: event.link,
+          })),
+        }
+      : {}),
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
+        }}
+      />
       <AppHeader city={city} />
       <main className={homeStyles.page}>
         <section className={`${homeStyles.hero} ${styles.hero}`}>
@@ -120,6 +188,9 @@ export default async function EventPage({
             <h1 className={`${homeStyles.h1} ${styles.title}`}>
               {event.title}
             </h1>
+            {event.summary?.trim() && (
+              <p className={styles.summary}>{event.summary}</p>
+            )}
             <p className={homeStyles.heroText}>
               <time dateTime={date.format("YYYY-MM-DDTHH:mm:ss")}>
                 {date.format("D MMMM YYYY, dddd")} · {timeMessage}
@@ -128,14 +199,79 @@ export default async function EventPage({
           </div>
         </section>
         <div className={`${homeStyles.wrap} ${styles.content}`}>
-          <section aria-labelledby="description-title">
-            <h2 id="description-title" className={styles.heading}>
-              О мероприятии
-            </h2>
-            <p className={styles.description}>
-              {event.description?.trim() || "Описание пока не добавлено."}
-            </p>
-          </section>
+          <div className={styles.body}>
+            {event.description?.trim() && (
+              <section aria-labelledby="description-title">
+                <h2 id="description-title" className={styles.heading}>
+                  О мероприятии
+                </h2>
+                <p className={styles.description}>
+                  {event.description?.trim() || "Описание пока не добавлено."}
+                </p>
+              </section>
+            )}
+            {event.participationInfo?.trim() && (
+              <section aria-labelledby="participation-title">
+                <h2 id="participation-title" className={styles.heading}>
+                  Участие и запись
+                </h2>
+                <p className={styles.description}>{event.participationInfo}</p>
+              </section>
+            )}
+            <section aria-labelledby="venue-title">
+              <h2 id="venue-title" className={styles.heading}>
+                Место проведения
+              </h2>
+              {event.venueName && (
+                <p className={styles.venue}>{event.venueName}</p>
+              )}
+              <p className={styles.description}>{event.address}</p>
+              {(hasCoordinates || hasExactAddress) && (
+                <>
+                  <iframe
+                    className={styles.map}
+                    title={`Карта: ${event.venueName || event.address}`}
+                    src={`${mapUrl}&output=embed`}
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    allowFullScreen
+                  />
+                  <a
+                    className={styles.textLink}
+                    href={mapUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Построить маршрут
+                  </a>
+                </>
+              )}
+            </section>
+            {event.sourceUrl && (
+              <section className={styles.source}>
+                <a
+                  className={styles.textLink}
+                  href={event.sourceUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Исходный анонс
+                </a>
+                {event.sourceCheckedAt && (
+                  <p>
+                    Проверено{" "}
+                    {dayjs.utc(event.sourceCheckedAt).format("DD.MM.YYYY")}
+                  </p>
+                )}
+              </section>
+            )}
+            <nav aria-label="Другие мероприятия">
+              <h2 className={styles.heading}>Ещё мероприятия {city.inName}</h2>
+              <Link className={styles.textLink} href={city.path}>
+                Вся афиша {city.name}
+              </Link>
+            </nav>
+          </div>
           <aside className={styles.panel}>
             <dl className={styles.details}>
               {event.address?.trim() && (

@@ -92,3 +92,10 @@ confirmed free events have a zero price row.
 Empty new city listings and categories use `noindex, follow` and are excluded
 from the sitemap until upcoming events are added. Existing Prague SEO routes
 retain their current indexing behavior.
+
+### Event detail migration
+
+Before deploying the event detail page, run `node scripts/migrate-event-details.mjs`.
+This additive, repeatable migration preserves descriptions and adds optional summary,
+participation, source, venue and coordinate fields. Maps load lazily for coordinates
+or numbered street addresses; city-only addresses do not display a map.

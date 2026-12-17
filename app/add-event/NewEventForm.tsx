@@ -129,6 +129,24 @@ export const NewEventForm = ({ city = "prague" }: { city?: string }) => {
         helperText={errors.link?.message}
       />
 
+      <TextField
+        label="Краткое описание"
+        multiline
+        minRows={2}
+        {...register("summary")}
+      />
+      <TextField
+        label="О мероприятии"
+        multiline
+        minRows={5}
+        {...register("description")}
+      />
+      <TextField
+        label="Участие и запись"
+        multiline
+        minRows={3}
+        {...register("participationInfo")}
+      />
       <TextField label="Адрес" {...register("address")} />
 
       <Controller
