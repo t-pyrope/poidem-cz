@@ -1,6 +1,10 @@
 "use client";
 
-import { matchesEventLanguage } from "@/lib/event-languages";
+import {
+  getFilterLanguages,
+  matchesEventLanguage,
+} from "@/lib/event-languages";
+import type { City } from "@/lib/cities";
 import { useSearchParams } from "next/navigation";
 
 import { EventItem, Tag } from "@/app/types";
@@ -13,10 +17,12 @@ import { useUpdateParams } from "@/app/components/Filters/utils";
 
 export const Filters = ({
   events,
+  country,
   showDateFilter = true,
   showCategoryFilter = true,
 }: {
   events: EventItem[];
+  country: City["country"];
   showDateFilter?: boolean;
   showCategoryFilter?: boolean;
 }) => {
@@ -105,15 +111,7 @@ export const Filters = ({
         ariaLabel="Язык"
         emptyOptionLabel="Все языки"
         onChange={handleLangChange}
-        options={[
-          { value: "ru", label: "Русский" },
-          { value: "uk", label: "Украинский" },
-          { value: "cs", label: "Чешский" },
-          { value: "en", label: "Английский" },
-          { value: "sk", label: "Словацкий" },
-          { value: "pl", label: "Польский" },
-          { value: "und", label: "Язык уточняется" },
-        ].map(({ value, label }) => ({
+        options={getFilterLanguages(country).map(({ value, label }) => ({
           value,
           label: `${label} (${events.filter((event) => matchesEventLanguage(event.lang, value)).length})`,
         }))}

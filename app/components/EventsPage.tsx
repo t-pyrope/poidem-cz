@@ -138,6 +138,7 @@ export async function EventsPage({
           />
           <Filters
             events={events}
+            country={city.country}
             showDateFilter={!period}
             showCategoryFilter={!tagPage}
           />
