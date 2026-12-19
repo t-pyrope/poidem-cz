@@ -102,6 +102,14 @@ export default async function EventPage({
     description:
       event.summary?.trim() || event.description?.trim() || undefined,
     url: new URL(`/events/${event.slug}`, siteUrl).href,
+    eventStatus: `https://schema.org/${event.eventStatus}`,
+    image: event.imageUrl || undefined,
+    endDate: event.endDate
+      ? dayjs.tz(dayjs.utc(event.endDate).format("YYYY-MM-DDTHH:mm:ss"), city.timeZone).format()
+      : undefined,
+    performer: event.performer?.trim()
+      ? { "@type": "Person", name: event.performer.trim() }
+      : undefined,
     startDate:
       time === "00:00"
         ? date.format("YYYY-MM-DD")
@@ -131,6 +139,7 @@ export default async function EventPage({
           organizer: {
             "@type": event.organization ? "Organization" : "Person",
             name: event.organization || event.organizer,
+            url: event.organizerUrl || undefined,
           },
         }
       : {}),
