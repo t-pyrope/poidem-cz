@@ -149,6 +149,10 @@ export default async function EventPage({
             "@type": "Offer",
             price: price.amount,
             priceCurrency: city.currency,
+            validFrom: price.validFrom?.toISOString(),
+            availability: price.availability
+              ? `https://schema.org/${price.availability}`
+              : undefined,
             url: event.link,
           })),
         }

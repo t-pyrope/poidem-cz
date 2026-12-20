@@ -49,6 +49,10 @@ export const eventPrices = pgTable("event_prices", {
     .notNull()
     .references(() => events.id, { onDelete: "cascade" }),
   label: text("label").notNull(), // "adult", "student", "senior"
+  validFrom: timestamp("valid_from", { withTimezone: true }),
+  availability: text("availability", {
+    enum: ["InStock", "SoldOut", "PreOrder"],
+  }),
   amount: numeric("amount", {
     precision: 12,
     scale: 2,
