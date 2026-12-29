@@ -260,24 +260,6 @@ export default async function EventPage({
                 </>
               )}
             </section>
-            {event.sourceUrl && (
-              <section className={styles.source}>
-                <a
-                  className={styles.textLink}
-                  href={event.sourceUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Исходный анонс
-                </a>
-                {event.sourceCheckedAt && (
-                  <p>
-                    Проверено{" "}
-                    {dayjs.utc(event.sourceCheckedAt).format("DD.MM.YYYY")}
-                  </p>
-                )}
-              </section>
-            )}
             <nav aria-label="Другие мероприятия">
               <h2 className={styles.heading}>Ещё мероприятия {city.inName}</h2>
               <Link className={styles.textLink} href={city.path}>

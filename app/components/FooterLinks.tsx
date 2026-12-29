@@ -61,16 +61,18 @@ export const FooterLinks = ({
             Категории мероприятий
           </h2>
           <ul className={styles.footerCategories}>
-            {(Object.keys(tagSlugs) as Tag[]).map((tag) => (
-              <li key={tag}>
-                <Link
-                  href={getTagPath(tag, city)!}
-                  aria-current={currentPage(getTagPath(tag, city)!)}
-                >
-                  {getTagName(tag)} ({counts.tags[tag] ?? 0})
-                </Link>
-              </li>
-            ))}
+            {(Object.keys(tagSlugs) as Tag[])
+              .filter((tag) => (counts.tags[tag] ?? 0) > 0)
+              .map((tag) => (
+                <li key={tag}>
+                  <Link
+                    href={getTagPath(tag, city)!}
+                    aria-current={currentPage(getTagPath(tag, city)!)}
+                  >
+                    {getTagName(tag)} ({counts.tags[tag] ?? 0})
+                  </Link>
+                </li>
+              ))}
           </ul>
         </nav>
         <nav aria-label="Города" className={styles.footerNav}>
