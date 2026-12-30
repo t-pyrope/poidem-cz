@@ -6,6 +6,8 @@ import {
 } from "@/lib/event-languages";
 import type { City } from "@/lib/cities";
 import { useSearchParams } from "next/navigation";
+import { useId, useRef, useState } from "react";
+import { FiChevronDown, FiSliders } from "react-icons/fi";
 
 import { EventItem, Tag } from "@/app/types";
 import { getTagName } from "@/app/utils";
@@ -27,11 +29,26 @@ export const Filters = ({
   showCategoryFilter?: boolean;
 }) => {
   const searchParams = useSearchParams();
+  const [filtersOpen, setFiltersOpen] = useState(false);
+  const panelId = useId();
+  const toggleRef = useRef<HTMLButtonElement>(null);
   const { updateParams } = useUpdateParams();
 
   const activeCategory = searchParams.get("category");
   const activeOrganization = searchParams.get("organization");
   const activeLang = searchParams.get("lang") ?? "";
+  const activeFilterCount = [
+    showCategoryFilter && activeCategory,
+    activeOrganization,
+    showDateFilter && (searchParams.get("from") || searchParams.get("to")),
+    activeLang,
+    searchParams.get("free") === "1",
+  ].filter(Boolean).length;
+
+  const closeFilters = () => {
+    setFiltersOpen(false);
+    toggleRef.current?.focus();
+  };
 
   const organizations = [
     ...new Set(
@@ -86,37 +103,77 @@ export const Filters = ({
   };
 
   return (
-    <div className={styles.cats}>
-      {showCategoryFilter && (
+    <div className={styles.filters}>
+      <button
+        ref={toggleRef}
+        type="button"
+        className={styles.toggle}
+        aria-expanded={filtersOpen}
+        aria-controls={panelId}
+        onClick={() => setFiltersOpen((open) => !open)}
+      >
+        <span className={styles.toggleLabel}>
+          <FiSliders aria-hidden="true" />
+          Фильтры
+        </span>
+        <span className={styles.toggleEnd}>
+          {activeFilterCount > 0 && (
+            <span
+              className={styles.badge}
+              aria-label={`Выбрано: ${activeFilterCount}`}
+            >
+              {activeFilterCount}
+            </span>
+          )}
+          <FiChevronDown aria-hidden="true" />
+        </span>
+      </button>
+      <div
+        id={panelId}
+        className={`${styles.cats} ${filtersOpen ? styles.open : ""}`}
+        role="region"
+        aria-label="Фильтры событий"
+        onKeyDown={(event) => {
+          if (event.key === "Escape" && filtersOpen) {
+            event.stopPropagation();
+            closeFilters();
+          }
+        }}
+      >
+        {showCategoryFilter && (
+          <Select
+            ariaLabel="Категория"
+            emptyOptionLabel="Все категории"
+            value={activeCategory ?? ""}
+            options={categories}
+            onChange={handleCategoryChange}
+          />
+        )}
+
         <Select
-          ariaLabel="Категория"
-          emptyOptionLabel="Все категории"
-          value={activeCategory ?? ""}
-          options={categories}
-          onChange={handleCategoryChange}
+          ariaLabel="Организатор"
+          emptyOptionLabel="Все организаторы"
+          value={activeOrganization ?? ""}
+          options={organizations}
+          onChange={handleOrganizationChange}
         />
-      )}
 
-      <Select
-        ariaLabel="Организатор"
-        emptyOptionLabel="Все организаторы"
-        value={activeOrganization ?? ""}
-        options={organizations}
-        onChange={handleOrganizationChange}
-      />
+        {showDateFilter && <DateFilter events={events} />}
 
-      {showDateFilter && <DateFilter events={events} />}
-
-      <Select
-        ariaLabel="Язык"
-        emptyOptionLabel="Все языки"
-        onChange={handleLangChange}
-        options={getFilterLanguages(country).map(({ value, label }) => ({
-          value,
-          label: `${label} (${events.filter((event) => matchesEventLanguage(event.lang, value)).length})`,
-        }))}
-        value={activeLang}
-      />
+        <Select
+          ariaLabel="Язык"
+          emptyOptionLabel="Все языки"
+          onChange={handleLangChange}
+          options={getFilterLanguages(country).map(({ value, label }) => ({
+            value,
+            label: `${label} (${events.filter((event) => matchesEventLanguage(event.lang, value)).length})`,
+          }))}
+          value={activeLang}
+        />
+        <button type="button" className={styles.done} onClick={closeFilters}>
+          Готово
+        </button>
+      </div>
     </div>
   );
 };

@@ -1,23 +1,135 @@
-/* ---------- CATEGORY PILLS ---------- */
 .cats {
-    display: flex;
-    gap: 10px;
-    flex-wrap: wrap;
-    padding: 36px 0 8px;
-    align-items: center;
-}
-.cat {
-    font-family: var(--font-plex-mono), monospace;
-    font-size: 12.5px;
-    padding: 8px 16px;
-    border-radius: 100px;
-    border: 1px solid var(--line);
-    color: rgba(242, 237, 227, 0.65);
-    cursor: pointer;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 36px 0 8px;
+  align-items: center;
 }
 
-.catActive {
-    background: rgba(232, 169, 76, 0.14);
-    border-color: rgba(232, 169, 76, 0.5);
+.toggle,
+.done {
+  display: none;
+}
+
+@media (max-width: 560px) {
+  .filters {
+    padding-top: 14px;
+  }
+
+  .toggle {
+    display: flex;
+    width: 100%;
+    min-height: 46px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    border: 1px solid rgb(232 169 76 / 50%);
+    border-radius: 999px;
+    background: transparent;
     color: var(--lamp);
+    font: inherit;
+    cursor: pointer;
+    transition:
+      background-color 160ms ease,
+      border-color 160ms ease;
+  }
+
+  .toggle[aria-expanded="true"] {
+    border-color: rgb(232 169 76 / 70%);
+    background: rgb(232 169 76 / 14%);
+  }
+
+  .toggleLabel,
+  .toggleEnd {
+    display: flex;
+    align-items: center;
+  }
+
+  .toggleLabel {
+    gap: 9px;
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  .toggleLabel svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .toggleEnd {
+    gap: 10px;
+  }
+
+  .toggleEnd > svg {
+    width: 18px;
+    height: 18px;
+    transition: transform 160ms ease;
+  }
+
+  .toggle[aria-expanded="true"] .toggleEnd > svg {
+    transform: rotate(180deg);
+  }
+
+  .badge {
+    display: grid;
+    min-width: 23px;
+    height: 23px;
+    padding: 0 5px;
+    place-items: center;
+    border-radius: 999px;
+    background: var(--lamp);
+    color: var(--night-deep);
+    font-family: var(--font-plex-mono), monospace;
+    font-size: 11px;
+  }
+
+  .cats {
+    display: none;
+  }
+
+  .cats.open {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    margin-top: 12px;
+    padding: 16px;
+    border: 1px solid rgb(232 169 76 / 28%);
+    border-radius: 16px;
+    background: var(--night-deep);
+  }
+
+  .cats select {
+    width: 100%;
+    max-width: none;
+    min-height: 44px;
+  }
+
+  .done {
+    display: block;
+    min-height: 43px;
+    margin-top: 8px;
+    padding: 0 14px;
+    border: 1px solid var(--lamp);
+    border-radius: 999px;
+    background: var(--lamp);
+    color: var(--night-deep);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .toggle:focus-visible,
+  .done:focus-visible {
+    outline: 2px solid var(--lamp);
+    outline-offset: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .toggle,
+  .toggleEnd > svg {
+    transition: none;
+  }
 }
