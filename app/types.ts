@@ -1,5 +1,5 @@
 import { InferSelectModel } from "drizzle-orm";
-import { eventPrices, events, users } from "@/db/schema";
+import { eventPrices, events, films, users } from "@/db/schema";
 
 export type EventItem = InferSelectModel<typeof events>;
 
@@ -36,3 +36,6 @@ export type Tag =
   | "tour"
   | "conference"
   | "party";
+
+export type Film = InferSelectModel<typeof films>;
+export type EventWithFilm = EventWithPrices & { film: Film | null };

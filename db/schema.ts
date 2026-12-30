@@ -11,11 +11,25 @@ import {
   varchar,
 } from "drizzle-orm/pg-core";
 
+export const films = pgTable("films", {
+  id: uuid("id").defaultRandom().primaryKey(),
+  title: text("title").notNull(),
+  description: text("description"),
+  createdAt: timestamp("created_at").notNull().defaultNow(),
+});
+
+export const filmsRelations = relations(films, ({ many }) => ({
+  events: many(events),
+}));
+
 export const events = pgTable(
   "events",
   {
     id: uuid("id").primaryKey(),
     title: text("title").notNull(),
+    filmId: uuid("film_id").references(() => films.id, {
+      onDelete: "set null",
+    }),
     link: text("link").notNull(),
     date: timestamp("date").notNull(),
     tags: text("tags").array().notNull(),
@@ -40,7 +54,10 @@ export const events = pgTable(
     longitude: numeric("longitude", { precision: 9, scale: 6, mode: "number" }),
     slug: varchar("slug", { length: 8 }).notNull().unique(),
   },
-  (table) => [index("events_city_date_idx").on(table.city, table.date)],
+  (table) => [
+    index("events_city_date_idx").on(table.city, table.date),
+    index("events_film_id_idx").on(table.filmId),
+  ],
 );
 
 export const eventPrices = pgTable("event_prices", {
@@ -60,7 +77,8 @@ export const eventPrices = pgTable("event_prices", {
   }).notNull(),
 });
 
-export const eventsRelations = relations(events, ({ many }) => ({
+export const eventsRelations = relations(events, ({ many, one }) => ({
+  film: one(films, { fields: [events.filmId], references: [films.id] }),
   prices: many(eventPrices),
 }));
 

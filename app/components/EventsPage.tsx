@@ -6,6 +6,7 @@ import { Button } from "@mui/material";
 import { ArrowBack } from "@mui/icons-material";
 import styles from "@/app/page.module.css";
 import { db } from "@/lib/db";
+import { groupFilmEvents } from "@/lib/group-film-events";
 import { EventCard } from "@/app/components/EventCard";
 import { Filters } from "@/app/components/Filters/Filters";
 import dayjs from "dayjs";
@@ -60,6 +61,7 @@ export async function EventsPage({
     orderBy: (events, { asc }) => asc(events.date),
     with: {
       prices: true,
+      film: true,
     },
   });
   const today = dayjs.utc(todayStart);
@@ -88,7 +90,8 @@ export async function EventsPage({
     Number.isSafeInteger(requestedLimit) && requestedLimit >= 15
       ? requestedLimit
       : 15;
-  const visibleEvents = eventsToDisplay.slice(0, limit);
+  const cards = groupFilmEvents(eventsToDisplay);
+  const visibleEvents = cards.slice(0, limit);
 
   return (
     <>
@@ -144,7 +147,13 @@ export async function EventsPage({
           />
           <div className={styles.feed}>
             {visibleEvents.map((ev, i) => (
-              <EventCard eventItem={ev} index={i % 15} key={ev.id} />
+              <EventCard
+                eventItem={ev.event}
+                film={ev.film}
+                sessions={ev.sessions}
+                index={i % 15}
+                key={ev.key}
+              />
             ))}
             {eventsToDisplay.length === 0 && (
               <div role="status">
@@ -156,10 +165,10 @@ export async function EventsPage({
             )}
             {eventsToDisplay.length > 0 && (
               <div className={styles.pagination}>
-                {visibleEvents.length < eventsToDisplay.length && (
+                {visibleEvents.length < cards.length && (
                   <LoadMoreEvents
                     shown={visibleEvents.length}
-                    total={eventsToDisplay.length}
+                    total={cards.length}
                   />
                 )}
               </div>

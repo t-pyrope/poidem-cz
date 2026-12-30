@@ -1,7 +1,7 @@
 import { getEventLanguageName } from "@/lib/event-languages";
 import { getCity, formatPrice, formatPriceRange } from "@/lib/cities";
 import { getTagPath } from "@/lib/event-tags";
-import { EventWithPrices, Tag } from "@/app/types";
+import { EventWithPrices, Film, Tag } from "@/app/types";
 import dayjs from "dayjs";
 import utc from "dayjs/plugin/utc";
 import { FaMapMarkerAlt } from "react-icons/fa";
@@ -35,9 +35,13 @@ const monthsDative = [
 export const EventCard = ({
   eventItem,
   index,
+  film,
+  sessions,
 }: {
   eventItem: EventWithPrices;
   index: number;
+  film?: Film | null;
+  sessions?: EventWithPrices[];
 }) => {
   // Preserve the database timestamp without applying the server's timezone.
   const city = getCity(eventItem.city);
@@ -101,46 +105,92 @@ export const EventCard = ({
 
         <h3 className={styles.detailsTitle}>
           <Link href={`/events/${eventItem.slug}`} className={styles.eventLink}>
-            {eventItem.title}
+            {film?.title ?? eventItem.title}
           </Link>
         </h3>
-        <span className={styles.meta}>
-          {eventItem.address?.trim() && (
-            <span>
-              <FaMapMarkerAlt />
-              {eventItem.address}{" "}
-            </span>
-          )}
-          {organizer && (
-            <span>
-              (
-              {isOrganization ? (
-                <Business fontSize="inherit" sx={{ marginBottom: "3px" }} />
-              ) : (
-                <Person fontSize="inherit" sx={{ marginBottom: "3px" }} />
-              )}{" "}
-              {organizer})
-            </span>
-          )}{" "}
-          <AccessTime sx={{ width: 16, height: 16 }} />
-          <span>{timeMessage}</span>{" "}
-          <LanguageIcon sx={{ width: 16, height: 16 }} />
-          <span>{getEventLanguageName(eventItem.lang)}</span>
-        </span>
-        <div className={styles.priceRow}>
+        {!sessions && (
           <span className={styles.meta}>
-            <FaMoneyBillAlt />
-            {priceMessage}
+            {eventItem.address?.trim() && (
+              <span>
+                <FaMapMarkerAlt />
+                {eventItem.address}{" "}
+              </span>
+            )}
+            {organizer && (
+              <span>
+                (
+                {isOrganization ? (
+                  <Business fontSize="inherit" sx={{ marginBottom: "3px" }} />
+                ) : (
+                  <Person fontSize="inherit" sx={{ marginBottom: "3px" }} />
+                )}{" "}
+                {organizer})
+              </span>
+            )}{" "}
+            <AccessTime sx={{ width: 16, height: 16 }} />
+            <span>{timeMessage}</span>{" "}
+            <LanguageIcon sx={{ width: 16, height: 16 }} />
+            <span>{getEventLanguageName(eventItem.lang)}</span>
           </span>
-          <Link href={`/events/${eventItem.slug}`} className={styles.moreLink}>
-            Подробнее <span aria-hidden="true">→</span>
-          </Link>
-        </div>
+        )}
+        {sessions && (
+          <ul className={styles.sessions} aria-label="Сеансы">
+            {sessions.map((session) => (
+              <li key={session.id}>
+                <Link
+                  href={`/events/${session.slug}`}
+                  className={styles.sessionLink}
+                >
+                  {dayjs.utc(session.date).format("HH:mm") === "00:00"
+                    ? "Время уточняется"
+                    : dayjs.utc(session.date).format("HH:mm")}
+                  {" · "}
+                  {session.venueName || session.address}
+                  {" · "}
+                  {getEventLanguageName(session.lang)}
+                  {" · "}
+                  {session.prices.length === 1
+                    ? session.prices[0].amount === 0
+                      ? "Бесплатно"
+                      : `${["От", "До"].includes(session.prices[0].label) ? `${session.prices[0].label} ` : ""}${formatPrice(session.prices[0].amount, city)}`
+                    : session.prices.length
+                      ? formatPriceRange(
+                          Math.min(
+                            ...session.prices.map((price) => price.amount),
+                          ),
+                          Math.max(
+                            ...session.prices.map((price) => price.amount),
+                          ),
+                          city,
+                        )
+                      : "Стоимость уточняется"}
+                </Link>
+                <GoToEventButton link={session.link} />
+              </li>
+            ))}
+          </ul>
+        )}
+        {!sessions && (
+          <div className={styles.priceRow}>
+            <span className={styles.meta}>
+              <FaMoneyBillAlt />
+              {priceMessage}
+            </span>
+            <Link
+              href={`/events/${eventItem.slug}`}
+              className={styles.moreLink}
+            >
+              Подробнее <span aria-hidden="true">→</span>
+            </Link>
+          </div>
+        )}
       </div>
 
-      <div className={styles.linkSection}>
-        <GoToEventButton link={eventItem.link} />
-      </div>
+      {!sessions && (
+        <div className={styles.linkSection}>
+          <GoToEventButton link={eventItem.link} />
+        </div>
+      )}
     </article>
   );
 };

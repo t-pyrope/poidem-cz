@@ -18,6 +18,7 @@ export const eventSchema = z
     link: z.string().min(10, "Link is required"),
     date: z.string().min(1, "Date is required"),
     tags: z.array(z.string()),
+    filmId: z.string().uuid().nullish(),
     organization: z.string(),
     organizer: z.string(),
     address: z.string().min(1, "Address is required"),

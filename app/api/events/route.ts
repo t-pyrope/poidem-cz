@@ -47,6 +47,7 @@ export async function POST(req: Request) {
           id,
           slug: randomBytes(6).toString("base64url"),
           title: data.title,
+          filmId: data.filmId ?? null,
           city: data.city,
           tags: data.tags,
           link: data.link,
