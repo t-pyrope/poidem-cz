@@ -1,0 +1,32 @@
+[
+  {
+    "id": "4e8d0710-5ef7-4af1-a7c4-5c0dbba59701",
+    "title": "Мстители: Судный день",
+    "sources": ["cinemacity.cz:7879s2r1", "cinemacity.sk:7879s2r1"]
+  },
+  {
+    "id": "4e8d0710-5ef7-4af1-a7c4-5c0dbba59702",
+    "title": "Джуманджи: Большой побег",
+    "sources": ["cinemacity.cz:2366s3sx2"]
+  },
+  {
+    "id": "4e8d0710-5ef7-4af1-a7c4-5c0dbba59703",
+    "title": "Дюна: Часть третья",
+    "sources": ["cinemacity.sk:8105s2r1"]
+  },
+  {
+    "id": "4e8d0710-5ef7-4af1-a7c4-5c0dbba59704",
+    "title": "Семейные праздники",
+    "sources": ["cinemacity.cz:0828d2sx1", "cinemacity.sk:0828d2sx1"]
+  },
+  {
+    "id": "4e8d0710-5ef7-4af1-a7c4-5c0dbba59705",
+    "title": "Angry Birds 3",
+    "sources": ["cinema-city.pl:8392d2r1"]
+  },
+  {
+    "id": "4e8d0710-5ef7-4af1-a7c4-5c0dbba59706",
+    "title": "Werwulf",
+    "sources": ["cinema-city.pl:8414s2r1"]
+  }
+]

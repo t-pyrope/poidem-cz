@@ -18,8 +18,24 @@ export const films = pgTable("films", {
   createdAt: timestamp("created_at").notNull().defaultNow(),
 });
 
+export const filmSources = pgTable(
+  "film_sources",
+  {
+    sourceKey: text("source_key").primaryKey(),
+    filmId: uuid("film_id")
+      .notNull()
+      .references(() => films.id, { onDelete: "cascade" }),
+  },
+  (table) => [index("film_sources_film_id_idx").on(table.filmId)],
+);
+
+export const filmSourcesRelations = relations(filmSources, ({ one }) => ({
+  film: one(films, { fields: [filmSources.filmId], references: [films.id] }),
+}));
+
 export const filmsRelations = relations(films, ({ many }) => ({
   events: many(events),
+  sources: many(filmSources),
 }));
 
 export const events = pgTable(

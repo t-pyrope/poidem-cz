@@ -8,11 +8,16 @@ const pool = new pg.Pool({
   connectionTimeoutMillis: 10000,
 });
 try {
-  const sql = await readFile(
-    new URL("../db/migrations/20261230_add_films.sql", import.meta.url),
-    "utf8",
-  );
-  await pool.query(sql);
+  for (const migration of [
+    "20261230_add_films.sql",
+    "20261230_add_film_sources.sql",
+  ]) {
+    const sql = await readFile(
+      new URL(`../db/migrations/${migration}`, import.meta.url),
+      "utf8",
+    );
+    await pool.query(sql);
+  }
   console.log("Films migration completed.");
 } finally {
   await pool.end();
