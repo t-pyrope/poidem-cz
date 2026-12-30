@@ -16,8 +16,11 @@ creation API also accepts an optional UUID `filmId`. The public submission form
 is unchanged. There is no film-management UI in this change.
 
 The feed groups filtered screenings by film ID, city and local calendar day before
-applying the card limit. Every screening retains its own details and booking link,
-including different languages and prices. Unlinked events retain ordinary cards.
+applying the card limit, using the original compact card layout. A “Выбрать время”
+button opens the event detail page. That page lists screenings of the same film
+in the same city and day; selecting a screening opens its detail URL and updates
+the time, venue, language, prices, description and booking link together. Every
+screening retains its own details and booking link. Unlinked events retain ordinary cards.
 This behavior applies to all feeds using EventsPage, including today and tomorrow.
 
 Verification: `node --test tests/group-film-events.test.mjs`, `npx tsc --noEmit`

@@ -87,6 +87,19 @@ export default async function EventPage({
   const time = date.format("HH:mm");
   const timeMessage = time === "00:00" ? "Время уточняется" : time;
   const prices = [...event.prices].sort((a, b) => a.amount - b.amount);
+  const screenings = event.filmId
+    ? await db.query.events.findMany({
+        where: (events, { and, eq, gte, lt }) =>
+          and(
+            eq(events.filmId, event.filmId!),
+            eq(events.city, event.city),
+            gte(events.date, date.startOf("day").toDate()),
+            lt(events.date, date.startOf("day").add(1, "day").toDate()),
+          ),
+        orderBy: (events, { asc }) => asc(events.date),
+        with: { prices: true },
+      })
+    : [];
 
   const mapQuery = `${event.address}, ${city.name}`;
   const hasCoordinates = event.latitude != null && event.longitude != null;
@@ -105,7 +118,12 @@ export default async function EventPage({
     eventStatus: `https://schema.org/${event.eventStatus}`,
     image: event.imageUrl || undefined,
     endDate: event.endDate
-      ? dayjs.tz(dayjs.utc(event.endDate).format("YYYY-MM-DDTHH:mm:ss"), city.timeZone).format()
+      ? dayjs
+          .tz(
+            dayjs.utc(event.endDate).format("YYYY-MM-DDTHH:mm:ss"),
+            city.timeZone,
+          )
+          .format()
       : undefined,
     performer: event.performer?.trim()
       ? { "@type": "Person", name: event.performer.trim() }
@@ -268,6 +286,48 @@ export default async function EventPage({
             </nav>
           </div>
           <aside className={styles.panel}>
+            {screenings.length > 1 && (
+              <section
+                id="screenings"
+                className={styles.screenings}
+                aria-labelledby="screenings-title"
+              >
+                <h2 id="screenings-title" className={styles.heading}>
+                  Выберите сеанс
+                </h2>
+                <ul className={styles.screeningList}>
+                  {screenings.map((screening) => {
+                    const screeningTime = dayjs
+                      .utc(screening.date)
+                      .format("HH:mm");
+                    return (
+                      <li key={screening.id}>
+                        <Link
+                          href={`/events/${screening.slug}#screenings`}
+                          className={styles.screeningLink}
+                          aria-current={
+                            screening.id === event.id ? "page" : undefined
+                          }
+                          scroll={false}
+                        >
+                          <span className={styles.screeningTime}>
+                            {screeningTime === "00:00"
+                              ? "Время уточняется"
+                              : screeningTime}
+                          </span>
+                          <span>
+                            {screening.venueName || screening.address}
+                          </span>
+                          <span className={styles.screeningLanguage}>
+                            {getEventLanguageName(screening.lang)}
+                          </span>
+                        </Link>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </section>
+            )}
             <dl className={styles.details}>
               {event.address?.trim() && (
                 <div>

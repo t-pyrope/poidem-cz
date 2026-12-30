@@ -10,6 +10,7 @@ import "dayjs/locale/ru";
 
 import styles from "./EventCard.module.css";
 import { getTagName } from "@/app/utils";
+import { Button } from "@mui/material";
 import { AccessTime, Business, Person } from "@mui/icons-material";
 import LanguageIcon from "@mui/icons-material/Language";
 import Link from "next/link";
@@ -47,7 +48,26 @@ export const EventCard = ({
   const city = getCity(eventItem.city);
   const date = dayjs.utc(eventItem.date).locale("ru");
   const dayOfWeek = date.format("dddd");
-  const prices = [...eventItem.prices].sort((a, b) => a.amount - b.amount);
+  const hasMultipleSessions = (sessions?.length ?? 0) > 1;
+  const prices = (
+    sessions
+      ? sessions.every((session) => session.prices.length > 0)
+        ? sessions.flatMap((session) => session.prices)
+        : []
+      : [...eventItem.prices]
+  ).sort((a, b) => a.amount - b.amount);
+  const address = sessions?.some(
+    (session) => session.address !== eventItem.address,
+  )
+    ? city.name
+    : eventItem.address;
+  const language = sessions
+    ? [
+        ...new Set(
+          sessions.map((session) => getEventLanguageName(session.lang)),
+        ),
+      ].join(" / ")
+    : getEventLanguageName(eventItem.lang);
 
   let priceMessage = "Стоимость уточняется";
 
@@ -68,7 +88,11 @@ export const EventCard = ({
   const isOrganization = !!eventItem.organization?.trim();
 
   const time = date.format("HH:mm");
-  const timeMessage = time === "00:00" ? "Время уточняется" : time;
+  const timeMessage = hasMultipleSessions
+    ? `Сеансы: ${sessions!.length}`
+    : time === "00:00"
+      ? "Время уточняется"
+      : time;
 
   return (
     <article
@@ -108,89 +132,52 @@ export const EventCard = ({
             {film?.title ?? eventItem.title}
           </Link>
         </h3>
-        {!sessions && (
-          <span className={styles.meta}>
-            {eventItem.address?.trim() && (
-              <span>
-                <FaMapMarkerAlt />
-                {eventItem.address}{" "}
-              </span>
-            )}
-            {organizer && (
-              <span>
-                (
-                {isOrganization ? (
-                  <Business fontSize="inherit" sx={{ marginBottom: "3px" }} />
-                ) : (
-                  <Person fontSize="inherit" sx={{ marginBottom: "3px" }} />
-                )}{" "}
-                {organizer})
-              </span>
-            )}{" "}
-            <AccessTime sx={{ width: 16, height: 16 }} />
-            <span>{timeMessage}</span>{" "}
-            <LanguageIcon sx={{ width: 16, height: 16 }} />
-            <span>{getEventLanguageName(eventItem.lang)}</span>
-          </span>
-        )}
-        {sessions && (
-          <ul className={styles.sessions} aria-label="Сеансы">
-            {sessions.map((session) => (
-              <li key={session.id}>
-                <Link
-                  href={`/events/${session.slug}`}
-                  className={styles.sessionLink}
-                >
-                  {dayjs.utc(session.date).format("HH:mm") === "00:00"
-                    ? "Время уточняется"
-                    : dayjs.utc(session.date).format("HH:mm")}
-                  {" · "}
-                  {session.venueName || session.address}
-                  {" · "}
-                  {getEventLanguageName(session.lang)}
-                  {" · "}
-                  {session.prices.length === 1
-                    ? session.prices[0].amount === 0
-                      ? "Бесплатно"
-                      : `${["От", "До"].includes(session.prices[0].label) ? `${session.prices[0].label} ` : ""}${formatPrice(session.prices[0].amount, city)}`
-                    : session.prices.length
-                      ? formatPriceRange(
-                          Math.min(
-                            ...session.prices.map((price) => price.amount),
-                          ),
-                          Math.max(
-                            ...session.prices.map((price) => price.amount),
-                          ),
-                          city,
-                        )
-                      : "Стоимость уточняется"}
-                </Link>
-                <GoToEventButton link={session.link} />
-              </li>
-            ))}
-          </ul>
-        )}
-        {!sessions && (
-          <div className={styles.priceRow}>
-            <span className={styles.meta}>
-              <FaMoneyBillAlt />
-              {priceMessage}
+        <span className={styles.meta}>
+          {address?.trim() && (
+            <span>
+              <FaMapMarkerAlt />
+              {address}{" "}
             </span>
-            <Link
-              href={`/events/${eventItem.slug}`}
-              className={styles.moreLink}
-            >
-              Подробнее <span aria-hidden="true">→</span>
-            </Link>
-          </div>
-        )}
+          )}
+          {organizer && (
+            <span>
+              (
+              {isOrganization ? (
+                <Business fontSize="inherit" sx={{ marginBottom: "3px" }} />
+              ) : (
+                <Person fontSize="inherit" sx={{ marginBottom: "3px" }} />
+              )}{" "}
+              {organizer})
+            </span>
+          )}{" "}
+          <AccessTime sx={{ width: 16, height: 16 }} />
+          <span>{timeMessage}</span>{" "}
+          <LanguageIcon sx={{ width: 16, height: 16 }} />
+          <span>{language}</span>
+        </span>
+        <div className={styles.priceRow}>
+          <span className={styles.meta}>
+            <FaMoneyBillAlt />
+            {priceMessage}
+          </span>
+          <Link href={`/events/${eventItem.slug}`} className={styles.moreLink}>
+            Подробнее <span aria-hidden="true">→</span>
+          </Link>
+        </div>
       </div>
 
-      {!sessions && (
-        <div className={styles.linkSection}>
+      <div className={styles.linkSection}>
+        {hasMultipleSessions ? (
+          <Button
+            href={`/events/${eventItem.slug}#screenings`}
+            variant="contained"
+          >
+            Выбрать время
+          </Button>
+        ) : (
           <GoToEventButton link={eventItem.link} />
-        </div>
-      )}
+        )}
+      </div>
     </article>
   );
 };
