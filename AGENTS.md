@@ -1,5 +1,7 @@
 # Temporary scripts
 
+- After verifying event sources and booking links, delete temporary downloaded HTML, text, and PDF copies. Do not commit raw downloaded pages; keep useful verification reports instead.
+
 - If you create a script for a specific one-time task, delete it after it has completed its purpose and the result has been verified. Keep scripts only when they are needed for ongoing application operations, repeatable maintenance, migrations, or tests.
 
 # Event data preferences
