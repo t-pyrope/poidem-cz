@@ -1,0 +1,902 @@
+{
+  "added": [
+    {
+      "key": "detective",
+      "id": "8f32218a-2919-4eef-b308-35d811e8c0ce",
+      "slug": "wexLDHkV",
+      "title": "Detective Table — командная игра в детективов",
+      "city": "prague",
+      "date": "2027-01-05 19:15",
+      "url": "https://poidem.cz/events/wexLDHkV"
+    },
+    {
+      "key": "waf-bingo",
+      "id": "fa7472e9-a551-463d-b0a0-3db70dd8ebad",
+      "slug": "ZBn2PRzs",
+      "title": "WAF Quiz — музыкальное бинго",
+      "city": "prague",
+      "date": "2027-01-06 19:00",
+      "url": "https://poidem.cz/events/ZBn2PRzs"
+    },
+    {
+      "key": "waf-brain",
+      "id": "4192be1b-4be2-42ea-b9ca-79ce10096460",
+      "slug": "OfwDSXGe",
+      "title": "WAF Quiz Brain — интеллектуальная игра на логику",
+      "city": "prague",
+      "date": "2027-01-13 19:00",
+      "url": "https://poidem.cz/events/OfwDSXGe"
+    },
+    {
+      "key": "waf-movie",
+      "id": "c8ed8626-a01b-45f8-9fb4-be909d2615ec",
+      "slug": "ZK6heHP5",
+      "title": "WAF Quiz Movie — квиз по кино",
+      "city": "prague",
+      "date": "2027-01-17 18:00",
+      "url": "https://poidem.cz/events/ZK6heHP5"
+    },
+    {
+      "key": "waf-2000",
+      "id": "a79534f5-a7bf-4540-8866-5566ff811e97",
+      "slug": "Z2y5SyKe",
+      "title": "WAF Quiz — музыка нулевых",
+      "city": "prague",
+      "date": "2027-01-20 19:00",
+      "url": "https://poidem.cz/events/Z2y5SyKe"
+    },
+    {
+      "key": "waf-potter",
+      "id": "d9e8edb2-9f54-4747-8a0a-48430448a9b1",
+      "slug": "nydRLDLi",
+      "title": "WAF Quiz — Гарри Поттер и философский камень",
+      "city": "prague",
+      "date": "2027-01-27 19:00",
+      "url": "https://poidem.cz/events/nydRLDLi"
+    },
+    {
+      "key": "waf-adult",
+      "id": "3da094c5-9b44-4644-9059-c5d2fda542e9",
+      "slug": "40N5qNqE",
+      "title": "WAF Quiz 18+ — викторина для взрослых",
+      "city": "prague",
+      "date": "2027-01-31 18:00",
+      "url": "https://poidem.cz/events/40N5qNqE"
+    },
+    {
+      "key": "pension",
+      "id": "5938b0ea-f3d9-4447-8971-2c59ee2e69af",
+      "slug": "rBVX235A",
+      "title": "Чешско-украинские пенсии — семинар с адвокатом Михаилом Демченко",
+      "city": "prague",
+      "date": "2027-01-08 18:00",
+      "url": "https://poidem.cz/events/rBVX235A"
+    },
+    {
+      "key": "vasiliev",
+      "id": "1a25cbb2-9f28-490b-8567-822dab183147",
+      "slug": "MCFhv-ZV",
+      "title": "Александр Васильев — «Секс и мода»",
+      "city": "prague",
+      "date": "2027-01-20 19:00",
+      "url": "https://poidem.cz/events/MCFhv-ZV"
+    },
+    {
+      "key": "winter",
+      "id": "c7647a5b-4b61-401f-951c-1c0aa0353ce5",
+      "slug": "2ISHOLQ5",
+      "title": "Музыкальный зимний вечер",
+      "city": "prague",
+      "date": "2027-01-21 18:00",
+      "url": "https://poidem.cz/events/2ISHOLQ5"
+    },
+    {
+      "key": "soul",
+      "id": "225131e3-3f64-4ba1-9b05-6893b06242d2",
+      "slug": "4onmIaTa",
+      "title": "Юбилейный концерт ансамбля «Русская душа»",
+      "city": "prague",
+      "date": "2027-01-29 18:30",
+      "url": "https://poidem.cz/events/4onmIaTa"
+    },
+    {
+      "key": "ryby",
+      "id": "ae58d83f-92ba-4a8a-995d-484558dd2ec4",
+      "slug": "97SK0f0n",
+      "title": "Ryby a rybičky — аквариумная ярмарка",
+      "city": "prague",
+      "date": "2027-01-03 08:30",
+      "url": "https://poidem.cz/events/97SK0f0n"
+    },
+    {
+      "key": "ryby",
+      "id": "8c85757b-f6f1-4b1f-ad23-50c3b37fc7dc",
+      "slug": "Yie8Gotl",
+      "title": "Ryby a rybičky — аквариумная ярмарка",
+      "city": "prague",
+      "date": "2027-01-10 08:30",
+      "url": "https://poidem.cz/events/Yie8Gotl"
+    },
+    {
+      "key": "ryby",
+      "id": "bcb94ed7-ad2d-4663-b7f0-7f038c0982c3",
+      "slug": "GIXWk63D",
+      "title": "Ryby a rybičky — аквариумная ярмарка",
+      "city": "prague",
+      "date": "2027-01-17 08:30",
+      "url": "https://poidem.cz/events/GIXWk63D"
+    },
+    {
+      "key": "ryby",
+      "id": "f6bc6e1c-9fec-44e0-9f3f-9654fa026a2c",
+      "slug": "fT__co-O",
+      "title": "Ryby a rybičky — аквариумная ярмарка",
+      "city": "prague",
+      "date": "2027-01-24 08:30",
+      "url": "https://poidem.cz/events/fT__co-O"
+    },
+    {
+      "key": "ryby",
+      "id": "14bfc5e0-dc12-4c3f-a06a-fe7d9b60d5d5",
+      "slug": "lQeL3RbU",
+      "title": "Ryby a rybičky — аквариумная ярмарка",
+      "city": "prague",
+      "date": "2027-01-31 08:30",
+      "url": "https://poidem.cz/events/lQeL3RbU"
+    },
+    {
+      "key": "botanika",
+      "id": "9336eb18-7e0a-40c2-86c3-1ddf1f0ff0c4",
+      "slug": "WkbuUnf0",
+      "title": "Živá Botanika / Exotika — ярмарка растений и экзотических животных",
+      "city": "prague",
+      "date": "2027-01-16 09:00",
+      "url": "https://poidem.cz/events/WkbuUnf0"
+    },
+    {
+      "key": "nova",
+      "id": "6beebcf0-0927-4033-b3b5-4d72a1ae8749",
+      "slug": "CmGvNQzE",
+      "title": "Nova Festival Chutí — гастрономический фестиваль",
+      "city": "prague",
+      "date": "2027-01-16 11:00",
+      "url": "https://poidem.cz/events/CmGvNQzE"
+    },
+    {
+      "key": "nova",
+      "id": "cd9b468f-e93d-46ca-acb5-b365f41b895d",
+      "slug": "VJ0E3d9r",
+      "title": "Nova Festival Chutí — гастрономический фестиваль",
+      "city": "prague",
+      "date": "2027-01-17 11:00",
+      "url": "https://poidem.cz/events/VJ0E3d9r"
+    },
+    {
+      "key": "gaudeamus",
+      "id": "af54a9b7-645d-4121-8075-f79f65ab3b39",
+      "slug": "rk4MISuS",
+      "title": "Gaudeamus — выставка высшего образования",
+      "city": "prague",
+      "date": "2027-01-19 08:30",
+      "url": "https://poidem.cz/events/rk4MISuS"
+    },
+    {
+      "key": "gaudeamus",
+      "id": "cb38161e-2b44-4afc-839b-6ab83627c7d5",
+      "slug": "EKW1jYf_",
+      "title": "Gaudeamus — выставка высшего образования",
+      "city": "prague",
+      "date": "2027-01-20 08:30",
+      "url": "https://poidem.cz/events/EKW1jYf_"
+    },
+    {
+      "key": "gaudeamus",
+      "id": "bdd0d61b-0df7-4337-98c3-b2b66c50d756",
+      "slug": "VLeTqhW-",
+      "title": "Gaudeamus — выставка высшего образования",
+      "city": "prague",
+      "date": "2027-01-21 08:30",
+      "url": "https://poidem.cz/events/VLeTqhW-"
+    },
+    {
+      "key": "poke",
+      "id": "9557c1ea-67a8-4da3-8106-3e8afba6dd3f",
+      "slug": "GcUcLZ28",
+      "title": "PokéTour — встреча коллекционеров карточек",
+      "city": "prague",
+      "date": "2027-01-23 10:00",
+      "url": "https://poidem.cz/events/GcUcLZ28"
+    },
+    {
+      "key": "terra",
+      "id": "25f0e7bd-4abc-4cac-a186-ff5fa4fe8076",
+      "slug": "IB250HzN",
+      "title": "TERRABAZAR — ярмарка экзотических животных",
+      "city": "prague",
+      "date": "2027-01-23 09:00",
+      "url": "https://poidem.cz/events/IB250HzN"
+    },
+    {
+      "key": "masopust",
+      "id": "49174116-5efe-4580-9afe-7783a07cb09b",
+      "slug": "BpicTVi6",
+      "title": "Летенский масопуст — традиционный чешский карнавал",
+      "city": "prague",
+      "date": "2027-01-23 10:00",
+      "url": "https://poidem.cz/events/BpicTVi6"
+    },
+    {
+      "key": "hermanak",
+      "id": "a029c8b5-97b1-488e-ae29-3e88834a1a30",
+      "slug": "6kRE17if",
+      "title": "Heřmaňák — фермерский рынок",
+      "city": "prague",
+      "date": "2027-01-23 09:00",
+      "url": "https://poidem.cz/events/6kRE17if"
+    },
+    {
+      "key": "hermanak",
+      "id": "ed4a541e-c825-4354-aac1-8941dd312b08",
+      "slug": "gWQQRpf5",
+      "title": "Heřmaňák — фермерский рынок",
+      "city": "prague",
+      "date": "2027-01-30 09:00",
+      "url": "https://poidem.cz/events/gWQQRpf5"
+    },
+    {
+      "key": "luxury",
+      "id": "65a49022-584e-4b76-9387-f9c7e16e9e3f",
+      "slug": "aM-NHSuW",
+      "title": "Luxury Bags x NFVK — благотворительный модный базар",
+      "city": "prague",
+      "date": "2027-01-26 19:00",
+      "url": "https://poidem.cz/events/aM-NHSuW"
+    },
+    {
+      "key": "collectors",
+      "id": "b73db7e8-f962-4242-b4d5-d5959bfc987f",
+      "slug": "Z6n9Z02p",
+      "title": "Ярмарка коллекционеров в Праге",
+      "city": "prague",
+      "date": "2027-01-30 10:15",
+      "url": "https://poidem.cz/events/Z6n9Z02p"
+    },
+    {
+      "key": "cats",
+      "id": "3970e35a-190e-4c75-bbfd-138618c5698f",
+      "slug": "xawysxx3",
+      "title": "Международная выставка кошек FIFe",
+      "city": "prague",
+      "date": "2027-01-30 10:00",
+      "url": "https://poidem.cz/events/xawysxx3"
+    },
+    {
+      "key": "cats",
+      "id": "4c96c07a-be03-4496-a473-bd65e28000f2",
+      "slug": "jrskhVfH",
+      "title": "Международная выставка кошек FIFe",
+      "city": "prague",
+      "date": "2027-01-31 10:00",
+      "url": "https://poidem.cz/events/jrskhVfH"
+    },
+    {
+      "key": "pilates-brno",
+      "id": "a3fa2f32-0301-4b5a-8007-fc7676390726",
+      "slug": "7RbKg-9n",
+      "title": "Пилатес на Arc Barrel в Брно",
+      "city": "brno",
+      "date": "2027-01-03 13:30",
+      "url": "https://poidem.cz/events/7RbKg-9n"
+    },
+    {
+      "key": "dogs",
+      "id": "976e85bb-45b3-4f9d-9ef8-2f8a5f682273",
+      "slug": "ofXtfwXp",
+      "title": "Национальная выставка собак в Брно",
+      "city": "brno",
+      "date": "2027-01-09 08:00",
+      "url": "https://poidem.cz/events/ofXtfwXp"
+    },
+    {
+      "key": "dogs",
+      "id": "28a7c825-c7c2-408c-8b10-aff53b70051f",
+      "slug": "KZ85DODB",
+      "title": "Национальная выставка собак в Брно",
+      "city": "brno",
+      "date": "2027-01-10 08:00",
+      "url": "https://poidem.cz/events/KZ85DODB"
+    },
+    {
+      "key": "stamps-exchange",
+      "id": "06faa98b-e52b-48a6-b532-4a7c1301cbb7",
+      "slug": "Bp6eC_R3",
+      "title": "Ярмарка открыток и почтовых отправлений в Брно",
+      "city": "brno",
+      "date": "2027-01-09 00:00",
+      "url": "https://poidem.cz/events/Bp6eC_R3"
+    },
+    {
+      "key": "stamps-auction",
+      "id": "43b49115-7ccb-472e-a835-602bb84c3072",
+      "slug": "njtBXtd_",
+      "title": "Клубный филателистический аукцион в Брно",
+      "city": "brno",
+      "date": "2027-01-30 00:00",
+      "url": "https://poidem.cz/events/njtBXtd_"
+    },
+    {
+      "key": "swap",
+      "id": "d6b772b4-961a-4814-b673-c1012a62b1ec",
+      "slug": "ZaePF18R",
+      "title": "Saturday Swap — обмен вещами в женском сообществе",
+      "city": "brno",
+      "date": "2027-01-23 10:00",
+      "url": "https://poidem.cz/events/ZaePF18R"
+    },
+    {
+      "key": "jost",
+      "id": "65a19153-887f-42d5-b6bb-40c7adef44a5",
+      "slug": "HxS-s9C5",
+      "title": "Праздничная ярмарка у памятника Йошту",
+      "city": "brno",
+      "date": "2026-12-31 00:00",
+      "url": "https://poidem.cz/events/HxS-s9C5"
+    },
+    {
+      "key": "quest1",
+      "id": "32cfcd2c-2c76-4e1f-857d-d2865f21e8f5",
+      "slug": "0bNz4ml3",
+      "title": "Городской квест «Рождество в Братиславе»",
+      "city": "bratislava",
+      "date": "2026-12-31 00:00",
+      "url": "https://poidem.cz/events/0bNz4ml3"
+    },
+    {
+      "key": "quest1",
+      "id": "4828ac1d-4b3c-4a68-9d9a-5214564d3f37",
+      "slug": "xEsm8y7c",
+      "title": "Городской квест «Рождество в Братиславе»",
+      "city": "bratislava",
+      "date": "2027-01-01 00:00",
+      "url": "https://poidem.cz/events/xEsm8y7c"
+    },
+    {
+      "key": "quest1",
+      "id": "4c220c04-b784-4b63-983d-82305a127551",
+      "slug": "hhSNLnTf",
+      "title": "Городской квест «Рождество в Братиславе»",
+      "city": "bratislava",
+      "date": "2027-01-02 00:00",
+      "url": "https://poidem.cz/events/hhSNLnTf"
+    },
+    {
+      "key": "quest1",
+      "id": "8d86dfb6-54af-4040-a954-a2d12eb2c823",
+      "slug": "-TME2d2z",
+      "title": "Городской квест «Рождество в Братиславе»",
+      "city": "bratislava",
+      "date": "2027-01-03 00:00",
+      "url": "https://poidem.cz/events/-TME2d2z"
+    },
+    {
+      "key": "quest1",
+      "id": "4df1d25a-6eeb-48b5-8173-b0924a0933da",
+      "slug": "AOiX29E2",
+      "title": "Городской квест «Рождество в Братиславе»",
+      "city": "bratislava",
+      "date": "2027-01-04 00:00",
+      "url": "https://poidem.cz/events/AOiX29E2"
+    },
+    {
+      "key": "quest1",
+      "id": "21a008e3-c40f-4656-b916-98b2ddda4cc7",
+      "slug": "dWXXDDsC",
+      "title": "Городской квест «Рождество в Братиславе»",
+      "city": "bratislava",
+      "date": "2027-01-05 00:00",
+      "url": "https://poidem.cz/events/dWXXDDsC"
+    },
+    {
+      "key": "quest1",
+      "id": "039f801c-7b75-4ba8-a466-b69971f53da9",
+      "slug": "m_KgqcIh",
+      "title": "Городской квест «Рождество в Братиславе»",
+      "city": "bratislava",
+      "date": "2027-01-06 00:00",
+      "url": "https://poidem.cz/events/m_KgqcIh"
+    },
+    {
+      "key": "quest2",
+      "id": "f53b2e87-cfa6-425d-97be-99ac4a8eb058",
+      "slug": "2nLb3tiJ",
+      "title": "Городской квест «Рецепт рождественского волшебства»",
+      "city": "bratislava",
+      "date": "2026-12-31 00:00",
+      "url": "https://poidem.cz/events/2nLb3tiJ"
+    },
+    {
+      "key": "quest2",
+      "id": "166539d6-221d-4dfe-91b7-3405abd77730",
+      "slug": "MCDw-qqi",
+      "title": "Городской квест «Рецепт рождественского волшебства»",
+      "city": "bratislava",
+      "date": "2027-01-01 00:00",
+      "url": "https://poidem.cz/events/MCDw-qqi"
+    },
+    {
+      "key": "quest2",
+      "id": "31cef946-7721-4f94-b48a-01ea6d381241",
+      "slug": "YMdaUZOh",
+      "title": "Городской квест «Рецепт рождественского волшебства»",
+      "city": "bratislava",
+      "date": "2027-01-02 00:00",
+      "url": "https://poidem.cz/events/YMdaUZOh"
+    },
+    {
+      "key": "quest2",
+      "id": "ade3863a-8c6d-4964-b3b3-ad56c1c50a18",
+      "slug": "BeyqPwfz",
+      "title": "Городской квест «Рецепт рождественского волшебства»",
+      "city": "bratislava",
+      "date": "2027-01-03 00:00",
+      "url": "https://poidem.cz/events/BeyqPwfz"
+    },
+    {
+      "key": "quest2",
+      "id": "164ded13-b112-4e4a-bd2d-9c7c94448e2d",
+      "slug": "RVGOnN2i",
+      "title": "Городской квест «Рецепт рождественского волшебства»",
+      "city": "bratislava",
+      "date": "2027-01-04 00:00",
+      "url": "https://poidem.cz/events/RVGOnN2i"
+    },
+    {
+      "key": "quest2",
+      "id": "007cf8b0-168e-4e52-8677-4300f7f9d101",
+      "slug": "4I8695wO",
+      "title": "Городской квест «Рецепт рождественского волшебства»",
+      "city": "bratislava",
+      "date": "2027-01-05 00:00",
+      "url": "https://poidem.cz/events/4I8695wO"
+    },
+    {
+      "key": "quest2",
+      "id": "20606ad2-810c-46ce-b53a-02d4d22d9ee0",
+      "slug": "a-oGB7iv",
+      "title": "Городской квест «Рецепт рождественского волшебства»",
+      "city": "bratislava",
+      "date": "2027-01-06 00:00",
+      "url": "https://poidem.cz/events/a-oGB7iv"
+    },
+    {
+      "key": "quest2",
+      "id": "5d17e68e-98d7-4284-8823-97ddc29a23f4",
+      "slug": "E19evVw-",
+      "title": "Городской квест «Рецепт рождественского волшебства»",
+      "city": "bratislava",
+      "date": "2027-01-07 00:00",
+      "url": "https://poidem.cz/events/E19evVw-"
+    },
+    {
+      "key": "pilates",
+      "id": "14b7fb3f-90d4-45c9-bf4a-b65eb5d17140",
+      "slug": "gL10DD7J",
+      "title": "Пилатес с Анастасией Ярошевской",
+      "city": "bratislava",
+      "date": "2027-01-11 17:00",
+      "url": "https://poidem.cz/events/gL10DD7J"
+    },
+    {
+      "key": "pilates",
+      "id": "ace0a128-bbce-41e1-9675-92aa433a260c",
+      "slug": "sbloOTqr",
+      "title": "Пилатес с Анастасией Ярошевской",
+      "city": "bratislava",
+      "date": "2027-01-11 18:00",
+      "url": "https://poidem.cz/events/sbloOTqr"
+    },
+    {
+      "key": "pilates",
+      "id": "9c2b3e22-a91f-40d2-8606-6ba96f0a77f2",
+      "slug": "GeK6cjq3",
+      "title": "Пилатес с Анастасией Ярошевской",
+      "city": "bratislava",
+      "date": "2027-01-13 17:00",
+      "url": "https://poidem.cz/events/GeK6cjq3"
+    },
+    {
+      "key": "pilates",
+      "id": "d227ac60-d244-499d-8450-34a3362c618b",
+      "slug": "nQurnfws",
+      "title": "Пилатес с Анастасией Ярошевской",
+      "city": "bratislava",
+      "date": "2027-01-13 18:00",
+      "url": "https://poidem.cz/events/nQurnfws"
+    },
+    {
+      "key": "pilates",
+      "id": "10afb313-dce3-4da6-8553-b39c27881f5e",
+      "slug": "vAnRRjrz",
+      "title": "Пилатес с Анастасией Ярошевской",
+      "city": "bratislava",
+      "date": "2027-01-18 17:00",
+      "url": "https://poidem.cz/events/vAnRRjrz"
+    },
+    {
+      "key": "pilates",
+      "id": "3ee3028e-b895-45f1-8f47-e3ffc77b1dba",
+      "slug": "9HHexUV_",
+      "title": "Пилатес с Анастасией Ярошевской",
+      "city": "bratislava",
+      "date": "2027-01-18 18:00",
+      "url": "https://poidem.cz/events/9HHexUV_"
+    },
+    {
+      "key": "pilates",
+      "id": "1f3bc5f5-80c2-4975-8800-a540918d366c",
+      "slug": "uMu2A95X",
+      "title": "Пилатес с Анастасией Ярошевской",
+      "city": "bratislava",
+      "date": "2027-01-20 17:00",
+      "url": "https://poidem.cz/events/uMu2A95X"
+    },
+    {
+      "key": "pilates",
+      "id": "29cdfa74-d3cc-47e9-a079-d52914f276c2",
+      "slug": "lRdtAfV9",
+      "title": "Пилатес с Анастасией Ярошевской",
+      "city": "bratislava",
+      "date": "2027-01-20 18:00",
+      "url": "https://poidem.cz/events/lRdtAfV9"
+    },
+    {
+      "key": "pilates",
+      "id": "39c4fbe3-4d55-4c48-a755-45529584c7e0",
+      "slug": "yVHBbyHT",
+      "title": "Пилатес с Анастасией Ярошевской",
+      "city": "bratislava",
+      "date": "2027-01-25 17:00",
+      "url": "https://poidem.cz/events/yVHBbyHT"
+    },
+    {
+      "key": "pilates",
+      "id": "ac22ec05-304f-4079-9922-d7784206c70a",
+      "slug": "wJLkgKdV",
+      "title": "Пилатес с Анастасией Ярошевской",
+      "city": "bratislava",
+      "date": "2027-01-25 18:00",
+      "url": "https://poidem.cz/events/wJLkgKdV"
+    },
+    {
+      "key": "pilates",
+      "id": "b66c3fbf-b26e-4b8c-98e4-23622805ad8f",
+      "slug": "lqapeJu8",
+      "title": "Пилатес с Анастасией Ярошевской",
+      "city": "bratislava",
+      "date": "2027-01-27 17:00",
+      "url": "https://poidem.cz/events/lqapeJu8"
+    },
+    {
+      "key": "pilates",
+      "id": "0823944b-b102-4a77-af36-f8b5240c87ad",
+      "slug": "EqsnKCei",
+      "title": "Пилатес с Анастасией Ярошевской",
+      "city": "bratislava",
+      "date": "2027-01-27 18:00",
+      "url": "https://poidem.cz/events/EqsnKCei"
+    },
+    {
+      "key": "pilates",
+      "id": "b8d668fe-15c7-41c3-a1fe-c1c162f7d167",
+      "slug": "Mh6aGARP",
+      "title": "Пилатес с Анастасией Ярошевской",
+      "city": "bratislava",
+      "date": "2027-02-01 17:00",
+      "url": "https://poidem.cz/events/Mh6aGARP"
+    },
+    {
+      "key": "pilates",
+      "id": "0535d1df-4cb8-46cc-9bc9-c8c04ddaffd6",
+      "slug": "wK6Avw8m",
+      "title": "Пилатес с Анастасией Ярошевской",
+      "city": "bratislava",
+      "date": "2027-02-01 18:00",
+      "url": "https://poidem.cz/events/wK6Avw8m"
+    },
+    {
+      "key": "artizo-polymer",
+      "id": "727be946-f426-42eb-a4a1-69d5526ebb7e",
+      "slug": "hpc-OeaN",
+      "title": "ARTIZO — мастер-класс по полимерной глине",
+      "city": "bratislava",
+      "date": "2027-01-08 19:00",
+      "url": "https://poidem.cz/events/hpc-OeaN"
+    },
+    {
+      "key": "artizo-head",
+      "id": "a99ecfce-c445-4cf5-86f5-5de20f22d5c2",
+      "slug": "o7SPEESC",
+      "title": "ARTIZO — роспись гипсовой головы",
+      "city": "bratislava",
+      "date": "2027-01-09 14:00",
+      "url": "https://poidem.cz/events/o7SPEESC"
+    },
+    {
+      "key": "artizo-polymer",
+      "id": "299cabce-6285-4a0a-83c6-51ca6160c774",
+      "slug": "gtbZxW63",
+      "title": "ARTIZO — мастер-класс по полимерной глине",
+      "city": "bratislava",
+      "date": "2027-01-11 17:00",
+      "url": "https://poidem.cz/events/gtbZxW63"
+    },
+    {
+      "key": "artizo-polymer",
+      "id": "19e739fc-30b7-4d11-937b-d330cd187567",
+      "slug": "7henDbDI",
+      "title": "ARTIZO — мастер-класс по полимерной глине",
+      "city": "bratislava",
+      "date": "2027-01-12 17:00",
+      "url": "https://poidem.cz/events/7henDbDI"
+    },
+    {
+      "key": "artizo-polymer",
+      "id": "f41a2500-fc3b-45c6-8347-6d56d505e9e0",
+      "slug": "wT4Nq9fU",
+      "title": "ARTIZO — мастер-класс по полимерной глине",
+      "city": "bratislava",
+      "date": "2027-01-13 18:00",
+      "url": "https://poidem.cz/events/wT4Nq9fU"
+    },
+    {
+      "key": "artizo-polymer",
+      "id": "303df5ec-c178-4277-a876-6952e6cc607d",
+      "slug": "N2GNSEYE",
+      "title": "ARTIZO — мастер-класс по полимерной глине",
+      "city": "bratislava",
+      "date": "2027-01-15 19:00",
+      "url": "https://poidem.cz/events/N2GNSEYE"
+    },
+    {
+      "key": "artizo-polymer",
+      "id": "86b84fb8-aea1-478b-beb5-4bbde12b6f00",
+      "slug": "okmyKv0C",
+      "title": "ARTIZO — мастер-класс по полимерной глине",
+      "city": "bratislava",
+      "date": "2027-01-18 17:00",
+      "url": "https://poidem.cz/events/okmyKv0C"
+    },
+    {
+      "key": "artizo-polymer",
+      "id": "2b41900d-b728-4320-b069-58553f467f36",
+      "slug": "1Fllcu3z",
+      "title": "ARTIZO — мастер-класс по полимерной глине",
+      "city": "bratislava",
+      "date": "2027-01-19 17:00",
+      "url": "https://poidem.cz/events/1Fllcu3z"
+    },
+    {
+      "key": "artizo-polymer",
+      "id": "87ca6e31-32c0-4d0f-b81b-510fc6026b68",
+      "slug": "9W5KctVN",
+      "title": "ARTIZO — мастер-класс по полимерной глине",
+      "city": "bratislava",
+      "date": "2027-01-20 18:00",
+      "url": "https://poidem.cz/events/9W5KctVN"
+    },
+    {
+      "key": "artizo-polymer",
+      "id": "d4e6c7fb-5658-40f0-90ef-dc2230980c6b",
+      "slug": "mc7NgHWi",
+      "title": "ARTIZO — мастер-класс по полимерной глине",
+      "city": "bratislava",
+      "date": "2027-01-22 19:00",
+      "url": "https://poidem.cz/events/mc7NgHWi"
+    },
+    {
+      "key": "artizo-head",
+      "id": "e18c5d8a-8247-4061-9f64-5b08547f5ea3",
+      "slug": "Kec1CE0h",
+      "title": "ARTIZO — роспись гипсовой головы",
+      "city": "bratislava",
+      "date": "2027-01-23 14:00",
+      "url": "https://poidem.cz/events/Kec1CE0h"
+    },
+    {
+      "key": "artizo-polymer",
+      "id": "0086ffa7-a486-45e6-a15b-39db9b635ce8",
+      "slug": "kP9ZsWNs",
+      "title": "ARTIZO — мастер-класс по полимерной глине",
+      "city": "bratislava",
+      "date": "2027-01-25 17:00",
+      "url": "https://poidem.cz/events/kP9ZsWNs"
+    },
+    {
+      "key": "artizo-polymer",
+      "id": "f6415821-ea59-40e5-a024-4d30f75100a5",
+      "slug": "znmRPu8h",
+      "title": "ARTIZO — мастер-класс по полимерной глине",
+      "city": "bratislava",
+      "date": "2027-01-26 17:00",
+      "url": "https://poidem.cz/events/znmRPu8h"
+    },
+    {
+      "key": "artizo-polymer",
+      "id": "f3dcea45-a667-4afa-8f6c-3f3c23d8784b",
+      "slug": "JmWOyBQ8",
+      "title": "ARTIZO — мастер-класс по полимерной глине",
+      "city": "bratislava",
+      "date": "2027-01-27 18:00",
+      "url": "https://poidem.cz/events/JmWOyBQ8"
+    },
+    {
+      "key": "artizo-polymer",
+      "id": "275f91cd-5b05-414e-bbb9-44dc1066887c",
+      "slug": "ufQf_5pI",
+      "title": "ARTIZO — мастер-класс по полимерной глине",
+      "city": "bratislava",
+      "date": "2027-01-29 19:00",
+      "url": "https://poidem.cz/events/ufQf_5pI"
+    },
+    {
+      "key": "artizo-kids",
+      "id": "6ff6263f-75d2-482b-9145-cb76c36eeb37",
+      "slug": "NUPEre7U",
+      "title": "ARTIZO Kids — роспись гипсового подсвечника",
+      "city": "bratislava",
+      "date": "2027-01-11 17:00",
+      "url": "https://poidem.cz/events/NUPEre7U"
+    },
+    {
+      "key": "artizo-kids",
+      "id": "faaba11c-588e-41db-bfb1-134c83488016",
+      "slug": "cLyHAtWv",
+      "title": "ARTIZO Kids — роспись гипсового подсвечника",
+      "city": "bratislava",
+      "date": "2027-01-18 17:00",
+      "url": "https://poidem.cz/events/cLyHAtWv"
+    },
+    {
+      "key": "artizo-kids",
+      "id": "63700e87-a15e-4a83-b125-3ab9c025caac",
+      "slug": "j4nFi5l_",
+      "title": "ARTIZO Kids — роспись гипсового подсвечника",
+      "city": "bratislava",
+      "date": "2027-01-25 17:00",
+      "url": "https://poidem.cz/events/j4nFi5l_"
+    },
+    {
+      "key": "standup",
+      "id": "185aeafe-f561-4dbb-91c4-ef36be251866",
+      "slug": "Iwp0Jh_Q",
+      "title": "Stand Up Lokal — проверка новых шуток",
+      "city": "warsaw",
+      "date": "2027-01-02 20:45",
+      "url": "https://poidem.cz/events/Iwp0Jh_Q"
+    },
+    {
+      "key": "alice",
+      "id": "40bf8f34-97f3-4c71-b1d7-9967132a130e",
+      "slug": "VPhQJVX1",
+      "title": "«Аліса на корпоративі» — иммерсивный рождественский спектакль",
+      "city": "warsaw",
+      "date": "2027-01-03 15:00",
+      "url": "https://poidem.cz/events/VPhQJVX1"
+    },
+    {
+      "key": "carols",
+      "id": "3a7f681a-cbac-4e47-a85f-053097c09153",
+      "slug": "iBQ0USL6",
+      "title": "Польско-украинское колядование на Замковой площади",
+      "city": "warsaw",
+      "date": "2027-01-03 16:00",
+      "url": "https://poidem.cz/events/iBQ0USL6"
+    },
+    {
+      "key": "avengers",
+      "id": "afbf9276-dbf0-464e-b997-757fab80901b",
+      "slug": "sqXaXRaE",
+      "title": "«Мстители: Судный день» — показы на украинском языке",
+      "city": "warsaw",
+      "date": "2027-01-03 11:50",
+      "url": "https://poidem.cz/events/sqXaXRaE"
+    },
+    {
+      "key": "avengers",
+      "id": "2f261463-7733-40f7-acec-2e98a6cef267",
+      "slug": "T2ignY5p",
+      "title": "«Мстители: Судный день» — показы на украинском языке",
+      "city": "warsaw",
+      "date": "2027-01-03 11:55",
+      "url": "https://poidem.cz/events/T2ignY5p"
+    },
+    {
+      "key": "avengers",
+      "id": "26ee6332-6e42-4c65-ae24-d493f1a5963e",
+      "slug": "2cwf3AQX",
+      "title": "«Мстители: Судный день» — показы на украинском языке",
+      "city": "warsaw",
+      "date": "2027-01-03 22:00",
+      "url": "https://poidem.cz/events/2cwf3AQX"
+    },
+    {
+      "key": "avengers",
+      "id": "ce5f717e-004d-4f0b-b771-73984ee94d88",
+      "slug": "xYCQ2o44",
+      "title": "«Мстители: Судный день» — показы на украинском языке",
+      "city": "warsaw",
+      "date": "2027-01-03 14:30",
+      "url": "https://poidem.cz/events/xYCQ2o44"
+    },
+    {
+      "key": "avengers",
+      "id": "2dfda980-1c2c-4219-b1f0-257bad9fbc5c",
+      "slug": "Ea45xfXX",
+      "title": "«Мстители: Судный день» — показы на украинском языке",
+      "city": "warsaw",
+      "date": "2027-01-03 17:40",
+      "url": "https://poidem.cz/events/Ea45xfXX"
+    },
+    {
+      "key": "avengers",
+      "id": "e2ca3924-f5cd-4243-9a59-49f582aa41fb",
+      "slug": "QbBEEb6t",
+      "title": "«Мстители: Судный день» — показы на украинском языке",
+      "city": "warsaw",
+      "date": "2027-01-03 21:00",
+      "url": "https://poidem.cz/events/QbBEEb6t"
+    },
+    {
+      "key": "avengers",
+      "id": "45d4dc56-b90b-4171-8c17-51d6fe6c97d7",
+      "slug": "fB88u-VU",
+      "title": "«Мстители: Судный день» — показы на украинском языке",
+      "city": "warsaw",
+      "date": "2027-01-03 18:10",
+      "url": "https://poidem.cz/events/fB88u-VU"
+    },
+    {
+      "key": "avengers",
+      "id": "3d91b5cb-7c1a-46b2-bc50-3126f2b04a80",
+      "slug": "2oykdhvW",
+      "title": "«Мстители: Судный день» — показы на украинском языке",
+      "city": "warsaw",
+      "date": "2027-01-03 21:30",
+      "url": "https://poidem.cz/events/2oykdhvW"
+    },
+    {
+      "key": "minds",
+      "id": "1f2ae40b-d8e6-43b4-9d7f-465b7885b5f4",
+      "slug": "8eGb3ncI",
+      "title": "«Низкие умы» — Паша Кривец и Идрак",
+      "city": "warsaw",
+      "date": "2027-01-11 19:00",
+      "url": "https://poidem.cz/events/8eGb3ncI"
+    },
+    {
+      "key": "brunch",
+      "id": "88f8ce1f-8fd8-4303-94d0-9f7079eb9a8f",
+      "slug": "DJUm1dTr",
+      "title": "Carboxy Brunch — практический семинар для косметологов",
+      "city": "warsaw",
+      "date": "2027-01-15 10:00",
+      "url": "https://poidem.cz/events/DJUm1dTr"
+    }
+  ],
+  "skipped": [],
+  "corrected": [
+    {
+      "slug": "kNC5jeUR",
+      "title": "Друзья по переписке — Костя Широков и Идрак",
+      "date": "2027-01-09 18:00",
+      "doors": "17:30",
+      "end_date": "2027-01-09 20:00"
+    }
+  ],
+  "filmIdentity": {
+    "id": "4e8d0710-5ef7-4af1-a7c4-5c0dbba59701",
+    "existingSource": "cinemacity.cz:7879s2r1",
+    "newSource": "naseans:avengers-doomsday",
+    "evidence": "Same directors Anthony Russo / Joe Russo, Robert Downey Jr. and matching cast; same three-universe threat synopsis. Official existing film source and new source checked 2026-12-31."
+  }
+}

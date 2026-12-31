@@ -1,0 +1,569 @@
+[
+  {
+    "event": {
+      "id": "306735",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1034",
+      "businessDay": "2027-01-01",
+      "eventDateTime": "2027-01-01T14:50:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/306735?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/306735",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/306735?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1034/306735?lang=cs",
+      "presentationCode": "306735",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 04",
+      "auditoriumTinyName": "4"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 10
+  },
+  {
+    "event": {
+      "id": "306736",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1034",
+      "businessDay": "2027-01-01",
+      "eventDateTime": "2027-01-01T17:30:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/306736?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/306736",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/306736?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1034/306736?lang=cs",
+      "presentationCode": "306736",
+      "soldOut": false,
+      "availabilityRatio": 0.9159,
+      "auditorium": "Sál 04",
+      "auditoriumTinyName": "4"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 10
+  },
+  {
+    "event": {
+      "id": "306739",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1034",
+      "businessDay": "2027-01-02",
+      "eventDateTime": "2027-01-02T17:30:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/306739?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/306739",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/306739?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1034/306739?lang=cs",
+      "presentationCode": "306739",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 04",
+      "auditoriumTinyName": "4"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 11
+  },
+  {
+    "event": {
+      "id": "306869",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1034",
+      "businessDay": "2027-01-03",
+      "eventDateTime": "2027-01-03T17:30:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/306869?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/306869",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/306869?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1034/306869?lang=cs",
+      "presentationCode": "306869",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 04",
+      "auditoriumTinyName": "4"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 12
+  },
+  {
+    "event": {
+      "id": "306874",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1034",
+      "businessDay": "2027-01-04",
+      "eventDateTime": "2027-01-04T17:30:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/306874?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/306874",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/306874?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1034/306874?lang=cs",
+      "presentationCode": "306874",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 04",
+      "auditoriumTinyName": "4"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 13
+  },
+  {
+    "event": {
+      "id": "306881",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1034",
+      "businessDay": "2027-01-05",
+      "eventDateTime": "2027-01-05T17:30:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/306881?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/306881",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/306881?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1034/306881?lang=cs",
+      "presentationCode": "306881",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 04",
+      "auditoriumTinyName": "4"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 14
+  },
+  {
+    "event": {
+      "id": "306882",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1034",
+      "businessDay": "2027-01-06",
+      "eventDateTime": "2027-01-06T17:30:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/306882?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/306882",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/306882?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1034/306882?lang=cs",
+      "presentationCode": "306882",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 04",
+      "auditoriumTinyName": "4"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 15
+  }
+]

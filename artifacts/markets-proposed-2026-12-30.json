@@ -1,0 +1,1308 @@
+[
+  {
+    "key": "andel",
+    "title": "Рождественский рынок Anděl",
+    "description": "Рождественская ярмарка в пешеходной зоне у метро Anděl. Здесь можно выбрать праздничные товары и оригинальные подарки, перекусить и согреться горячими напитками. Рынок работает ежедневно с 8:00 до 20:00 до 31 декабря.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Pěší zóna Anděl, Praha 5",
+    "venue_name": "Pěší zóna Anděl",
+    "date": "2026-12-30 08:00",
+    "end_date": "2026-12-30 20:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": "Mercatus Company",
+    "organizer": null,
+    "source_url": "https://prague.eu/cs/akce/vanocni-trhy-na-andelu/",
+    "link": "https://prague.eu/cs/akce/vanocni-trhy-na-andelu/",
+    "prices": []
+  },
+  {
+    "key": "andel",
+    "title": "Рождественский рынок Anděl",
+    "description": "Рождественская ярмарка в пешеходной зоне у метро Anděl. Здесь можно выбрать праздничные товары и оригинальные подарки, перекусить и согреться горячими напитками. Рынок работает ежедневно с 8:00 до 20:00 до 31 декабря.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Pěší zóna Anděl, Praha 5",
+    "venue_name": "Pěší zóna Anděl",
+    "date": "2026-12-31 08:00",
+    "end_date": "2026-12-31 20:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": "Mercatus Company",
+    "organizer": null,
+    "source_url": "https://prague.eu/cs/akce/vanocni-trhy-na-andelu/",
+    "link": "https://prague.eu/cs/akce/vanocni-trhy-na-andelu/",
+    "prices": []
+  },
+  {
+    "key": "oldtown",
+    "title": "Рождественская ярмарка на Староместской площади",
+    "description": "Рождественская ярмарка с ежедневной культурной программой с 16:00 до 19:00. В программе сезона — колядки, живая музыка и фольклорные танцы. По выходным с 11:00 до 15:00 проходят детские творческие мастерские. Каждый вечер у рождественской ёлки устраивают световое представление: с 16:30 до 21:30 каждый час. Ярмарка открыта ежедневно с 10:00 до 22:00 до 6 января.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Staroměstské náměstí, Praha 1",
+    "venue_name": "Staroměstské náměstí",
+    "date": "2026-12-30 10:00",
+    "end_date": "2026-12-30 22:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://trhypraha.cz/",
+    "link": "https://trhypraha.cz/",
+    "prices": []
+  },
+  {
+    "key": "oldtown",
+    "title": "Рождественская ярмарка на Староместской площади",
+    "description": "Рождественская ярмарка с ежедневной культурной программой с 16:00 до 19:00. В программе сезона — колядки, живая музыка и фольклорные танцы. По выходным с 11:00 до 15:00 проходят детские творческие мастерские. Каждый вечер у рождественской ёлки устраивают световое представление: с 16:30 до 21:30 каждый час. Ярмарка открыта ежедневно с 10:00 до 22:00 до 6 января.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Staroměstské náměstí, Praha 1",
+    "venue_name": "Staroměstské náměstí",
+    "date": "2026-12-31 10:00",
+    "end_date": "2026-12-31 22:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://trhypraha.cz/",
+    "link": "https://trhypraha.cz/",
+    "prices": []
+  },
+  {
+    "key": "oldtown",
+    "title": "Рождественская ярмарка на Староместской площади",
+    "description": "Рождественская ярмарка с ежедневной культурной программой с 16:00 до 19:00. В программе сезона — колядки, живая музыка и фольклорные танцы. По выходным с 11:00 до 15:00 проходят детские творческие мастерские. Каждый вечер у рождественской ёлки устраивают световое представление: с 16:30 до 21:30 каждый час. Ярмарка открыта ежедневно с 10:00 до 22:00 до 6 января.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Staroměstské náměstí, Praha 1",
+    "venue_name": "Staroměstské náměstí",
+    "date": "2027-01-01 10:00",
+    "end_date": "2027-01-01 22:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://trhypraha.cz/",
+    "link": "https://trhypraha.cz/",
+    "prices": []
+  },
+  {
+    "key": "oldtown",
+    "title": "Рождественская ярмарка на Староместской площади",
+    "description": "Рождественская ярмарка с ежедневной культурной программой с 16:00 до 19:00. В программе сезона — колядки, живая музыка и фольклорные танцы. По выходным с 11:00 до 15:00 проходят детские творческие мастерские. Каждый вечер у рождественской ёлки устраивают световое представление: с 16:30 до 21:30 каждый час. Ярмарка открыта ежедневно с 10:00 до 22:00 до 6 января.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Staroměstské náměstí, Praha 1",
+    "venue_name": "Staroměstské náměstí",
+    "date": "2027-01-02 10:00",
+    "end_date": "2027-01-02 22:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://trhypraha.cz/",
+    "link": "https://trhypraha.cz/",
+    "prices": []
+  },
+  {
+    "key": "oldtown",
+    "title": "Рождественская ярмарка на Староместской площади",
+    "description": "Рождественская ярмарка с ежедневной культурной программой с 16:00 до 19:00. В программе сезона — колядки, живая музыка и фольклорные танцы. По выходным с 11:00 до 15:00 проходят детские творческие мастерские. Каждый вечер у рождественской ёлки устраивают световое представление: с 16:30 до 21:30 каждый час. Ярмарка открыта ежедневно с 10:00 до 22:00 до 6 января.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Staroměstské náměstí, Praha 1",
+    "venue_name": "Staroměstské náměstí",
+    "date": "2027-01-03 10:00",
+    "end_date": "2027-01-03 22:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://trhypraha.cz/",
+    "link": "https://trhypraha.cz/",
+    "prices": []
+  },
+  {
+    "key": "oldtown",
+    "title": "Рождественская ярмарка на Староместской площади",
+    "description": "Рождественская ярмарка с ежедневной культурной программой с 16:00 до 19:00. В программе сезона — колядки, живая музыка и фольклорные танцы. По выходным с 11:00 до 15:00 проходят детские творческие мастерские. Каждый вечер у рождественской ёлки устраивают световое представление: с 16:30 до 21:30 каждый час. Ярмарка открыта ежедневно с 10:00 до 22:00 до 6 января.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Staroměstské náměstí, Praha 1",
+    "venue_name": "Staroměstské náměstí",
+    "date": "2027-01-04 10:00",
+    "end_date": "2027-01-04 22:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://trhypraha.cz/",
+    "link": "https://trhypraha.cz/",
+    "prices": []
+  },
+  {
+    "key": "oldtown",
+    "title": "Рождественская ярмарка на Староместской площади",
+    "description": "Рождественская ярмарка с ежедневной культурной программой с 16:00 до 19:00. В программе сезона — колядки, живая музыка и фольклорные танцы. По выходным с 11:00 до 15:00 проходят детские творческие мастерские. Каждый вечер у рождественской ёлки устраивают световое представление: с 16:30 до 21:30 каждый час. Ярмарка открыта ежедневно с 10:00 до 22:00 до 6 января.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Staroměstské náměstí, Praha 1",
+    "venue_name": "Staroměstské náměstí",
+    "date": "2027-01-05 10:00",
+    "end_date": "2027-01-05 22:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://trhypraha.cz/",
+    "link": "https://trhypraha.cz/",
+    "prices": []
+  },
+  {
+    "key": "oldtown",
+    "title": "Рождественская ярмарка на Староместской площади",
+    "description": "Рождественская ярмарка с ежедневной культурной программой с 16:00 до 19:00. В программе сезона — колядки, живая музыка и фольклорные танцы. По выходным с 11:00 до 15:00 проходят детские творческие мастерские. Каждый вечер у рождественской ёлки устраивают световое представление: с 16:30 до 21:30 каждый час. Ярмарка открыта ежедневно с 10:00 до 22:00 до 6 января.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Staroměstské náměstí, Praha 1",
+    "venue_name": "Staroměstské náměstí",
+    "date": "2027-01-06 10:00",
+    "end_date": "2027-01-06 22:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://trhypraha.cz/",
+    "link": "https://trhypraha.cz/",
+    "prices": []
+  },
+  {
+    "key": "wenceslas",
+    "title": "Рождественская ярмарка на Вацлавской площади",
+    "description": "Рождественский рынок в центре Праги, где праздничную атмосферу дополняют выступления с четверга по воскресенье с 16:00 до 18:00. Ярмарка работает ежедневно с 10:00 до 22:00 до 6 января.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Václavské náměstí, Praha 1",
+    "venue_name": "Václavské náměstí",
+    "date": "2026-12-30 10:00",
+    "end_date": "2026-12-30 22:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://trhypraha.cz/",
+    "link": "https://trhypraha.cz/",
+    "prices": []
+  },
+  {
+    "key": "wenceslas",
+    "title": "Рождественская ярмарка на Вацлавской площади",
+    "description": "Рождественский рынок в центре Праги, где праздничную атмосферу дополняют выступления с четверга по воскресенье с 16:00 до 18:00. Ярмарка работает ежедневно с 10:00 до 22:00 до 6 января.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Václavské náměstí, Praha 1",
+    "venue_name": "Václavské náměstí",
+    "date": "2026-12-31 10:00",
+    "end_date": "2026-12-31 22:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://trhypraha.cz/",
+    "link": "https://trhypraha.cz/",
+    "prices": []
+  },
+  {
+    "key": "wenceslas",
+    "title": "Рождественская ярмарка на Вацлавской площади",
+    "description": "Рождественский рынок в центре Праги, где праздничную атмосферу дополняют выступления с четверга по воскресенье с 16:00 до 18:00. Ярмарка работает ежедневно с 10:00 до 22:00 до 6 января.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Václavské náměstí, Praha 1",
+    "venue_name": "Václavské náměstí",
+    "date": "2027-01-01 10:00",
+    "end_date": "2027-01-01 22:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://trhypraha.cz/",
+    "link": "https://trhypraha.cz/",
+    "prices": []
+  },
+  {
+    "key": "wenceslas",
+    "title": "Рождественская ярмарка на Вацлавской площади",
+    "description": "Рождественский рынок в центре Праги, где праздничную атмосферу дополняют выступления с четверга по воскресенье с 16:00 до 18:00. Ярмарка работает ежедневно с 10:00 до 22:00 до 6 января.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Václavské náměstí, Praha 1",
+    "venue_name": "Václavské náměstí",
+    "date": "2027-01-02 10:00",
+    "end_date": "2027-01-02 22:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://trhypraha.cz/",
+    "link": "https://trhypraha.cz/",
+    "prices": []
+  },
+  {
+    "key": "wenceslas",
+    "title": "Рождественская ярмарка на Вацлавской площади",
+    "description": "Рождественский рынок в центре Праги, где праздничную атмосферу дополняют выступления с четверга по воскресенье с 16:00 до 18:00. Ярмарка работает ежедневно с 10:00 до 22:00 до 6 января.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Václavské náměstí, Praha 1",
+    "venue_name": "Václavské náměstí",
+    "date": "2027-01-03 10:00",
+    "end_date": "2027-01-03 22:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://trhypraha.cz/",
+    "link": "https://trhypraha.cz/",
+    "prices": []
+  },
+  {
+    "key": "wenceslas",
+    "title": "Рождественская ярмарка на Вацлавской площади",
+    "description": "Рождественский рынок в центре Праги, где праздничную атмосферу дополняют выступления с четверга по воскресенье с 16:00 до 18:00. Ярмарка работает ежедневно с 10:00 до 22:00 до 6 января.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Václavské náměstí, Praha 1",
+    "venue_name": "Václavské náměstí",
+    "date": "2027-01-04 10:00",
+    "end_date": "2027-01-04 22:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://trhypraha.cz/",
+    "link": "https://trhypraha.cz/",
+    "prices": []
+  },
+  {
+    "key": "wenceslas",
+    "title": "Рождественская ярмарка на Вацлавской площади",
+    "description": "Рождественский рынок в центре Праги, где праздничную атмосферу дополняют выступления с четверга по воскресенье с 16:00 до 18:00. Ярмарка работает ежедневно с 10:00 до 22:00 до 6 января.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Václavské náměstí, Praha 1",
+    "venue_name": "Václavské náměstí",
+    "date": "2027-01-05 10:00",
+    "end_date": "2027-01-05 22:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://trhypraha.cz/",
+    "link": "https://trhypraha.cz/",
+    "prices": []
+  },
+  {
+    "key": "wenceslas",
+    "title": "Рождественская ярмарка на Вацлавской площади",
+    "description": "Рождественский рынок в центре Праги, где праздничную атмосферу дополняют выступления с четверга по воскресенье с 16:00 до 18:00. Ярмарка работает ежедневно с 10:00 до 22:00 до 6 января.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Václavské náměstí, Praha 1",
+    "venue_name": "Václavské náměstí",
+    "date": "2027-01-06 10:00",
+    "end_date": "2027-01-06 22:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://trhypraha.cz/",
+    "link": "https://trhypraha.cz/",
+    "prices": []
+  },
+  {
+    "key": "vecernicek",
+    "title": "Рождество с героями Večerníček на Марианской площади",
+    "description": "Рождественская ярмарка с уличной выставкой и сказочной инсталляцией, посвящённой героям чешских вечерних сказок: разбойнику Румцайсу, его жене Манке и Циписеку. Особенно интересно будет семьям с детьми и любителям чешской анимации. Праздничные киоски работают ежедневно с 11:00 до 20:00 до 6 января, дополнительная программа проходит по субботам и воскресеньям с 14:00 до 20:00.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Mariánské náměstí, Praha 1",
+    "venue_name": "Mariánské náměstí",
+    "date": "2026-12-30 11:00",
+    "end_date": "2026-12-30 20:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://www.praha1.cz/udalosti/vanoce-s-vecernickem-na-marianskem/",
+    "link": "https://www.praha1.cz/udalosti/vanoce-s-vecernickem-na-marianskem/",
+    "prices": []
+  },
+  {
+    "key": "vecernicek",
+    "title": "Рождество с героями Večerníček на Марианской площади",
+    "description": "Рождественская ярмарка с уличной выставкой и сказочной инсталляцией, посвящённой героям чешских вечерних сказок: разбойнику Румцайсу, его жене Манке и Циписеку. Особенно интересно будет семьям с детьми и любителям чешской анимации. Праздничные киоски работают ежедневно с 11:00 до 20:00 до 6 января, дополнительная программа проходит по субботам и воскресеньям с 14:00 до 20:00.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Mariánské náměstí, Praha 1",
+    "venue_name": "Mariánské náměstí",
+    "date": "2026-12-31 11:00",
+    "end_date": "2026-12-31 20:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://www.praha1.cz/udalosti/vanoce-s-vecernickem-na-marianskem/",
+    "link": "https://www.praha1.cz/udalosti/vanoce-s-vecernickem-na-marianskem/",
+    "prices": []
+  },
+  {
+    "key": "vecernicek",
+    "title": "Рождество с героями Večerníček на Марианской площади",
+    "description": "Рождественская ярмарка с уличной выставкой и сказочной инсталляцией, посвящённой героям чешских вечерних сказок: разбойнику Румцайсу, его жене Манке и Циписеку. Особенно интересно будет семьям с детьми и любителям чешской анимации. Праздничные киоски работают ежедневно с 11:00 до 20:00 до 6 января, дополнительная программа проходит по субботам и воскресеньям с 14:00 до 20:00.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Mariánské náměstí, Praha 1",
+    "venue_name": "Mariánské náměstí",
+    "date": "2027-01-01 11:00",
+    "end_date": "2027-01-01 20:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://www.praha1.cz/udalosti/vanoce-s-vecernickem-na-marianskem/",
+    "link": "https://www.praha1.cz/udalosti/vanoce-s-vecernickem-na-marianskem/",
+    "prices": []
+  },
+  {
+    "key": "vecernicek",
+    "title": "Рождество с героями Večerníček на Марианской площади",
+    "description": "Рождественская ярмарка с уличной выставкой и сказочной инсталляцией, посвящённой героям чешских вечерних сказок: разбойнику Румцайсу, его жене Манке и Циписеку. Особенно интересно будет семьям с детьми и любителям чешской анимации. Праздничные киоски работают ежедневно с 11:00 до 20:00 до 6 января, дополнительная программа проходит по субботам и воскресеньям с 14:00 до 20:00.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Mariánské náměstí, Praha 1",
+    "venue_name": "Mariánské náměstí",
+    "date": "2027-01-02 11:00",
+    "end_date": "2027-01-02 20:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://www.praha1.cz/udalosti/vanoce-s-vecernickem-na-marianskem/",
+    "link": "https://www.praha1.cz/udalosti/vanoce-s-vecernickem-na-marianskem/",
+    "prices": []
+  },
+  {
+    "key": "vecernicek",
+    "title": "Рождество с героями Večerníček на Марианской площади",
+    "description": "Рождественская ярмарка с уличной выставкой и сказочной инсталляцией, посвящённой героям чешских вечерних сказок: разбойнику Румцайсу, его жене Манке и Циписеку. Особенно интересно будет семьям с детьми и любителям чешской анимации. Праздничные киоски работают ежедневно с 11:00 до 20:00 до 6 января, дополнительная программа проходит по субботам и воскресеньям с 14:00 до 20:00.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Mariánské náměstí, Praha 1",
+    "venue_name": "Mariánské náměstí",
+    "date": "2027-01-03 11:00",
+    "end_date": "2027-01-03 20:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://www.praha1.cz/udalosti/vanoce-s-vecernickem-na-marianskem/",
+    "link": "https://www.praha1.cz/udalosti/vanoce-s-vecernickem-na-marianskem/",
+    "prices": []
+  },
+  {
+    "key": "vecernicek",
+    "title": "Рождество с героями Večerníček на Марианской площади",
+    "description": "Рождественская ярмарка с уличной выставкой и сказочной инсталляцией, посвящённой героям чешских вечерних сказок: разбойнику Румцайсу, его жене Манке и Циписеку. Особенно интересно будет семьям с детьми и любителям чешской анимации. Праздничные киоски работают ежедневно с 11:00 до 20:00 до 6 января, дополнительная программа проходит по субботам и воскресеньям с 14:00 до 20:00.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Mariánské náměstí, Praha 1",
+    "venue_name": "Mariánské náměstí",
+    "date": "2027-01-04 11:00",
+    "end_date": "2027-01-04 20:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://www.praha1.cz/udalosti/vanoce-s-vecernickem-na-marianskem/",
+    "link": "https://www.praha1.cz/udalosti/vanoce-s-vecernickem-na-marianskem/",
+    "prices": []
+  },
+  {
+    "key": "vecernicek",
+    "title": "Рождество с героями Večerníček на Марианской площади",
+    "description": "Рождественская ярмарка с уличной выставкой и сказочной инсталляцией, посвящённой героям чешских вечерних сказок: разбойнику Румцайсу, его жене Манке и Циписеку. Особенно интересно будет семьям с детьми и любителям чешской анимации. Праздничные киоски работают ежедневно с 11:00 до 20:00 до 6 января, дополнительная программа проходит по субботам и воскресеньям с 14:00 до 20:00.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Mariánské náměstí, Praha 1",
+    "venue_name": "Mariánské náměstí",
+    "date": "2027-01-05 11:00",
+    "end_date": "2027-01-05 20:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://www.praha1.cz/udalosti/vanoce-s-vecernickem-na-marianskem/",
+    "link": "https://www.praha1.cz/udalosti/vanoce-s-vecernickem-na-marianskem/",
+    "prices": []
+  },
+  {
+    "key": "vecernicek",
+    "title": "Рождество с героями Večerníček на Марианской площади",
+    "description": "Рождественская ярмарка с уличной выставкой и сказочной инсталляцией, посвящённой героям чешских вечерних сказок: разбойнику Румцайсу, его жене Манке и Циписеку. Особенно интересно будет семьям с детьми и любителям чешской анимации. Праздничные киоски работают ежедневно с 11:00 до 20:00 до 6 января, дополнительная программа проходит по субботам и воскресеньям с 14:00 до 20:00.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Mariánské náměstí, Praha 1",
+    "venue_name": "Mariánské náměstí",
+    "date": "2027-01-06 11:00",
+    "end_date": "2027-01-06 20:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://www.praha1.cz/udalosti/vanoce-s-vecernickem-na-marianskem/",
+    "link": "https://www.praha1.cz/udalosti/vanoce-s-vecernickem-na-marianskem/",
+    "prices": []
+  },
+  {
+    "key": "quest",
+    "title": "Послерождественский обмен вещами в QUEST!",
+    "description": "Обмен вещами, которым не нашлось применения после праздников. Можно принести неподошедшие рождественские подарки, одежду, аксессуары, книги и другие небольшие вещи, чтобы обменять их на что-то нужное. В течение мероприятия будут музыка и угощение.",
+    "participation_info": "Вход — 100 Kč. Для участия в обмене заполните форму до 4 января, 23:45: https://locushub.app/verejne/petrohradska-kolektiv/formular/povanocni-swap-v-questu. Укажите имя, электронную почту и вещи, которые планируете обменять.",
+    "city": "prague",
+    "address": "Bubenské nábřeží 306/13, Praha 7",
+    "venue_name": "QUEST!, hala 18B, Holešovická tržnice",
+    "date": "2027-01-09 12:00",
+    "end_date": "2027-01-09 20:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": "Petrohradská kolektiv",
+    "organizer": null,
+    "source_url": "https://www.petrohradskakolektiv.com/program/67b51c62-7697-4987-927f-10faad2e20ec",
+    "link": "https://www.petrohradskakolektiv.com/program/67b51c62-7697-4987-927f-10faad2e20ec",
+    "prices": [
+      [
+        "Вход",
+        100
+      ]
+    ]
+  },
+  {
+    "key": "plecharna",
+    "title": "Новогодний обмен вещами и барахолка в Plechárna",
+    "description": "Вторая соседская ярмарка обмена вещами и детский базар в помещении Plechárna. Дети смогут продавать свои игрушки и книги, а взрослые — обмениваться одеждой, предметами домашнего обихода, спортивным инвентарём и неподошедшими подарками. Можно прийти за покупками или организовать собственное место с вещами.",
+    "participation_info": "Для посетителей вход бесплатный. Участие с собственным местом стоит 150 Kč, оплата наличными. В стоимость входят подготовка места, стол и стул. Регистрация для размещающих вещи открыта до 9 января, 23:59: https://forms.gle/EG9uTzGLFEJuwAZh6. Принимаются чистые, целые и исправные вещи. Всё, что не удалось продать или обменять, необходимо забрать после окончания ярмарки.",
+    "city": "prague",
+    "address": "Bryksova 1002/20, Praha 14",
+    "venue_name": "Plechárna",
+    "date": "2027-01-10 10:00",
+    "end_date": "2027-01-10 17:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": "Plechárna",
+    "organizer": null,
+    "source_url": "https://plecharnacm.cz/novorocni-swap-burza-na-plechu-2/",
+    "link": "https://plecharnacm.cz/novorocni-swap-burza-na-plechu-2/",
+    "prices": [
+      [
+        "Для посетителей",
+        0
+      ]
+    ]
+  },
+  {
+    "key": "hermanak",
+    "title": "Фермерская ярмарка Heřmaňák",
+    "description": "Фермерский рынок на площади Řezáčovo náměstí с 20–25 торговыми прилавками. В ассортименте — сезонные овощи и фрукты, фермерская говядина, цветы, ремесленный хлеб и выпечка. Выбор продуктов зависит от сезона.",
+    "participation_info": "Организаторы просят приносить собственные сумки и упаковку для покупок. Напитки подают в принесённой посетителями или возвратной таре.",
+    "city": "prague",
+    "address": "Řezáčovo náměstí, Praha 7",
+    "venue_name": "Řezáčovo náměstí",
+    "date": "2027-01-16 09:00",
+    "end_date": "2027-01-16 13:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://www.farmarsketrziste.cz/trh/hermanak",
+    "link": "https://www.farmarsketrziste.cz/trh/hermanak",
+    "prices": []
+  },
+  {
+    "key": "vinyl",
+    "title": "Ярмарка виниловых пластинок и CD",
+    "description": "Музыкальная барахолка, на которой собираются коллекционеры и продавцы из Чехии и других стран. Здесь можно найти виниловые и шеллачные пластинки, компакт-диски и аудиокассеты разных музыкальных жанров. Ярмарка будет интересна коллекционерам и любителям музыки на физических носителях. На месте работает буфет.",
+    "participation_info": "Вход — 50 Kč.",
+    "city": "prague",
+    "address": "Saratovská 3420/2a, Praha 10",
+    "venue_name": "KD Barikádníků",
+    "date": "2027-01-16 10:00",
+    "end_date": "2027-01-16 15:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://www.vinylburzapraha.cz/",
+    "link": "https://www.vinylburzapraha.cz/",
+    "prices": [
+      [
+        "Вход",
+        50
+      ]
+    ]
+  },
+  {
+    "key": "libre",
+    "title": "Обмен ненужными рождественскими подарками в LIBRE",
+    "description": "В центре повторного использования вещей и общественных инициатив LIBRE с 19 по 23 января проходит обмен рождественскими подарками, которые не пригодились своим получателям.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Pivovarnická 3, Praha 8",
+    "venue_name": "Reuse a komunitní centrum LIBRE",
+    "date": "2027-01-19 00:00",
+    "end_date": null,
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://m.praha8.cz/Tydenni-SWAP-nechtenych-vanocnich-darku.html",
+    "link": "https://m.praha8.cz/Tydenni-SWAP-nechtenych-vanocnich-darku.html",
+    "prices": []
+  },
+  {
+    "key": "libre",
+    "title": "Обмен ненужными рождественскими подарками в LIBRE",
+    "description": "В центре повторного использования вещей и общественных инициатив LIBRE с 19 по 23 января проходит обмен рождественскими подарками, которые не пригодились своим получателям.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Pivovarnická 3, Praha 8",
+    "venue_name": "Reuse a komunitní centrum LIBRE",
+    "date": "2027-01-20 00:00",
+    "end_date": null,
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://m.praha8.cz/Tydenni-SWAP-nechtenych-vanocnich-darku.html",
+    "link": "https://m.praha8.cz/Tydenni-SWAP-nechtenych-vanocnich-darku.html",
+    "prices": []
+  },
+  {
+    "key": "libre",
+    "title": "Обмен ненужными рождественскими подарками в LIBRE",
+    "description": "В центре повторного использования вещей и общественных инициатив LIBRE с 19 по 23 января проходит обмен рождественскими подарками, которые не пригодились своим получателям.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Pivovarnická 3, Praha 8",
+    "venue_name": "Reuse a komunitní centrum LIBRE",
+    "date": "2027-01-21 00:00",
+    "end_date": null,
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://m.praha8.cz/Tydenni-SWAP-nechtenych-vanocnich-darku.html",
+    "link": "https://m.praha8.cz/Tydenni-SWAP-nechtenych-vanocnich-darku.html",
+    "prices": []
+  },
+  {
+    "key": "libre",
+    "title": "Обмен ненужными рождественскими подарками в LIBRE",
+    "description": "В центре повторного использования вещей и общественных инициатив LIBRE с 19 по 23 января проходит обмен рождественскими подарками, которые не пригодились своим получателям.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Pivovarnická 3, Praha 8",
+    "venue_name": "Reuse a komunitní centrum LIBRE",
+    "date": "2027-01-22 00:00",
+    "end_date": null,
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://m.praha8.cz/Tydenni-SWAP-nechtenych-vanocnich-darku.html",
+    "link": "https://m.praha8.cz/Tydenni-SWAP-nechtenych-vanocnich-darku.html",
+    "prices": []
+  },
+  {
+    "key": "libre",
+    "title": "Обмен ненужными рождественскими подарками в LIBRE",
+    "description": "В центре повторного использования вещей и общественных инициатив LIBRE с 19 по 23 января проходит обмен рождественскими подарками, которые не пригодились своим получателям.",
+    "participation_info": null,
+    "city": "prague",
+    "address": "Pivovarnická 3, Praha 8",
+    "venue_name": "Reuse a komunitní centrum LIBRE",
+    "date": "2027-01-23 00:00",
+    "end_date": null,
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://m.praha8.cz/Tydenni-SWAP-nechtenych-vanocnich-darku.html",
+    "link": "https://m.praha8.cz/Tydenni-SWAP-nechtenych-vanocnich-darku.html",
+    "prices": []
+  },
+  {
+    "key": "aquarium",
+    "title": "Ярмарка аквариумистики Burza rybiček",
+    "description": "Ярмарка для начинающих и опытных аквариумистов. Здесь представлены аквариумные рыбки, креветки, раки, улитки, водные растения, корма и оборудование для аквариумов. Можно подобрать новых обитателей для своего аквариума, пообщаться с другими любителями аквариумистики и обменяться опытом.",
+    "participation_info": "Вход — 50 Kč. Билет можно купить на месте или онлайн на https://www.burzarybicek.cz/. Детям до 15 лет в сопровождении взрослого от 18 лет и обладателям удостоверения ZTP вход бесплатный. На территории есть бесплатная парковка примерно на 80 автомобилей, рядом находится остановка Chvaly.",
+    "city": "prague",
+    "address": "Na Chvalské tvrzi 7, Praha 9",
+    "venue_name": "Stodola – Chvalská tvrz",
+    "date": "2027-01-23 09:00",
+    "end_date": "2027-01-23 12:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://www.burzarybicek.cz/pozvanka?id=2",
+    "link": "https://www.burzarybicek.cz/pozvanka?id=2",
+    "prices": [
+      [
+        "Обычный билет",
+        50
+      ]
+    ]
+  },
+  {
+    "key": "charity",
+    "title": "Благотворительная ярмарка Trh pro dobrou věc",
+    "description": "Благотворительная ярмарка детской одежды и игрушек в большом зале и фойе культурного центра KD Ládví. Будет интересна родителям, которые ищут вещи для детей и хотят поддержать благотворительную инициативу. Ярмарка проходит с 23 по 25 января, ежедневно с 10:00 до 18:00.",
+    "participation_info": "Вход бесплатный.",
+    "city": "prague",
+    "address": "Binarova 1661, Praha 8",
+    "venue_name": "KD Ládví, velký sál a předsálí",
+    "date": "2027-01-23 10:00",
+    "end_date": "2027-01-23 18:00",
+    "tags": [
+      "market",
+      "charita"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://www.praha8.cz/Trh-pro-dobrou-vec-2027.html?size=1",
+    "link": "https://www.praha8.cz/Trh-pro-dobrou-vec-2027.html?size=1",
+    "prices": [
+      [
+        "Вход",
+        0
+      ]
+    ]
+  },
+  {
+    "key": "charity",
+    "title": "Благотворительная ярмарка Trh pro dobrou věc",
+    "description": "Благотворительная ярмарка детской одежды и игрушек в большом зале и фойе культурного центра KD Ládví. Будет интересна родителям, которые ищут вещи для детей и хотят поддержать благотворительную инициативу. Ярмарка проходит с 23 по 25 января, ежедневно с 10:00 до 18:00.",
+    "participation_info": "Вход бесплатный.",
+    "city": "prague",
+    "address": "Binarova 1661, Praha 8",
+    "venue_name": "KD Ládví, velký sál a předsálí",
+    "date": "2027-01-24 10:00",
+    "end_date": "2027-01-24 18:00",
+    "tags": [
+      "market",
+      "charita"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://www.praha8.cz/Trh-pro-dobrou-vec-2027.html?size=1",
+    "link": "https://www.praha8.cz/Trh-pro-dobrou-vec-2027.html?size=1",
+    "prices": [
+      [
+        "Вход",
+        0
+      ]
+    ]
+  },
+  {
+    "key": "charity",
+    "title": "Благотворительная ярмарка Trh pro dobrou věc",
+    "description": "Благотворительная ярмарка детской одежды и игрушек в большом зале и фойе культурного центра KD Ládví. Будет интересна родителям, которые ищут вещи для детей и хотят поддержать благотворительную инициативу. Ярмарка проходит с 23 по 25 января, ежедневно с 10:00 до 18:00.",
+    "participation_info": "Вход бесплатный.",
+    "city": "prague",
+    "address": "Binarova 1661, Praha 8",
+    "venue_name": "KD Ládví, velký sál a předsálí",
+    "date": "2027-01-25 10:00",
+    "end_date": "2027-01-25 18:00",
+    "tags": [
+      "market",
+      "charita"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://www.praha8.cz/Trh-pro-dobrou-vec-2027.html?size=1",
+    "link": "https://www.praha8.cz/Trh-pro-dobrou-vec-2027.html?size=1",
+    "prices": [
+      [
+        "Вход",
+        0
+      ]
+    ]
+  },
+  {
+    "key": "elektry",
+    "title": "Блошиный рынок U Elektry",
+    "description": "Блошиный рынок под открытым небом в пражском районе Высочаны. Здесь продают новые и подержанные вещи: от практичных предметов до необычных находок. Рынок открыт каждую субботу и воскресенье с 6:00 до 14:00.",
+    "participation_info": "Вход для взрослых — 50 Kč, для подростков 13–17 лет и посетителей от 70 лет — 30 Kč. Детям до 12 лет вход бесплатный. Парковка платная. До остановки U Elektry ходят трамваи № 8 и 25.",
+    "city": "prague",
+    "address": "U Elektry 7, Praha 9",
+    "venue_name": "Bleší trhy Praha – U Elektry",
+    "date": "2027-01-02 06:00",
+    "end_date": "2027-01-02 14:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://prague.eu/cs/objevujte/blesi-trhy-praha/",
+    "link": "https://prague.eu/cs/objevujte/blesi-trhy-praha/",
+    "prices": [
+      [
+        "Взрослый",
+        50
+      ],
+      [
+        "13–17 лет и от 70 лет",
+        30
+      ]
+    ]
+  },
+  {
+    "key": "elektry",
+    "title": "Блошиный рынок U Elektry",
+    "description": "Блошиный рынок под открытым небом в пражском районе Высочаны. Здесь продают новые и подержанные вещи: от практичных предметов до необычных находок. Рынок открыт каждую субботу и воскресенье с 6:00 до 14:00.",
+    "participation_info": "Вход для взрослых — 50 Kč, для подростков 13–17 лет и посетителей от 70 лет — 30 Kč. Детям до 12 лет вход бесплатный. Парковка платная. До остановки U Elektry ходят трамваи № 8 и 25.",
+    "city": "prague",
+    "address": "U Elektry 7, Praha 9",
+    "venue_name": "Bleší trhy Praha – U Elektry",
+    "date": "2027-01-03 06:00",
+    "end_date": "2027-01-03 14:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://prague.eu/cs/objevujte/blesi-trhy-praha/",
+    "link": "https://prague.eu/cs/objevujte/blesi-trhy-praha/",
+    "prices": [
+      [
+        "Взрослый",
+        50
+      ],
+      [
+        "13–17 лет и от 70 лет",
+        30
+      ]
+    ]
+  },
+  {
+    "key": "elektry",
+    "title": "Блошиный рынок U Elektry",
+    "description": "Блошиный рынок под открытым небом в пражском районе Высочаны. Здесь продают новые и подержанные вещи: от практичных предметов до необычных находок. Рынок открыт каждую субботу и воскресенье с 6:00 до 14:00.",
+    "participation_info": "Вход для взрослых — 50 Kč, для подростков 13–17 лет и посетителей от 70 лет — 30 Kč. Детям до 12 лет вход бесплатный. Парковка платная. До остановки U Elektry ходят трамваи № 8 и 25.",
+    "city": "prague",
+    "address": "U Elektry 7, Praha 9",
+    "venue_name": "Bleší trhy Praha – U Elektry",
+    "date": "2027-01-09 06:00",
+    "end_date": "2027-01-09 14:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://prague.eu/cs/objevujte/blesi-trhy-praha/",
+    "link": "https://prague.eu/cs/objevujte/blesi-trhy-praha/",
+    "prices": [
+      [
+        "Взрослый",
+        50
+      ],
+      [
+        "13–17 лет и от 70 лет",
+        30
+      ]
+    ]
+  },
+  {
+    "key": "elektry",
+    "title": "Блошиный рынок U Elektry",
+    "description": "Блошиный рынок под открытым небом в пражском районе Высочаны. Здесь продают новые и подержанные вещи: от практичных предметов до необычных находок. Рынок открыт каждую субботу и воскресенье с 6:00 до 14:00.",
+    "participation_info": "Вход для взрослых — 50 Kč, для подростков 13–17 лет и посетителей от 70 лет — 30 Kč. Детям до 12 лет вход бесплатный. Парковка платная. До остановки U Elektry ходят трамваи № 8 и 25.",
+    "city": "prague",
+    "address": "U Elektry 7, Praha 9",
+    "venue_name": "Bleší trhy Praha – U Elektry",
+    "date": "2027-01-10 06:00",
+    "end_date": "2027-01-10 14:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://prague.eu/cs/objevujte/blesi-trhy-praha/",
+    "link": "https://prague.eu/cs/objevujte/blesi-trhy-praha/",
+    "prices": [
+      [
+        "Взрослый",
+        50
+      ],
+      [
+        "13–17 лет и от 70 лет",
+        30
+      ]
+    ]
+  },
+  {
+    "key": "elektry",
+    "title": "Блошиный рынок U Elektry",
+    "description": "Блошиный рынок под открытым небом в пражском районе Высочаны. Здесь продают новые и подержанные вещи: от практичных предметов до необычных находок. Рынок открыт каждую субботу и воскресенье с 6:00 до 14:00.",
+    "participation_info": "Вход для взрослых — 50 Kč, для подростков 13–17 лет и посетителей от 70 лет — 30 Kč. Детям до 12 лет вход бесплатный. Парковка платная. До остановки U Elektry ходят трамваи № 8 и 25.",
+    "city": "prague",
+    "address": "U Elektry 7, Praha 9",
+    "venue_name": "Bleší trhy Praha – U Elektry",
+    "date": "2027-01-16 06:00",
+    "end_date": "2027-01-16 14:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://prague.eu/cs/objevujte/blesi-trhy-praha/",
+    "link": "https://prague.eu/cs/objevujte/blesi-trhy-praha/",
+    "prices": [
+      [
+        "Взрослый",
+        50
+      ],
+      [
+        "13–17 лет и от 70 лет",
+        30
+      ]
+    ]
+  },
+  {
+    "key": "elektry",
+    "title": "Блошиный рынок U Elektry",
+    "description": "Блошиный рынок под открытым небом в пражском районе Высочаны. Здесь продают новые и подержанные вещи: от практичных предметов до необычных находок. Рынок открыт каждую субботу и воскресенье с 6:00 до 14:00.",
+    "participation_info": "Вход для взрослых — 50 Kč, для подростков 13–17 лет и посетителей от 70 лет — 30 Kč. Детям до 12 лет вход бесплатный. Парковка платная. До остановки U Elektry ходят трамваи № 8 и 25.",
+    "city": "prague",
+    "address": "U Elektry 7, Praha 9",
+    "venue_name": "Bleší trhy Praha – U Elektry",
+    "date": "2027-01-17 06:00",
+    "end_date": "2027-01-17 14:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://prague.eu/cs/objevujte/blesi-trhy-praha/",
+    "link": "https://prague.eu/cs/objevujte/blesi-trhy-praha/",
+    "prices": [
+      [
+        "Взрослый",
+        50
+      ],
+      [
+        "13–17 лет и от 70 лет",
+        30
+      ]
+    ]
+  },
+  {
+    "key": "elektry",
+    "title": "Блошиный рынок U Elektry",
+    "description": "Блошиный рынок под открытым небом в пражском районе Высочаны. Здесь продают новые и подержанные вещи: от практичных предметов до необычных находок. Рынок открыт каждую субботу и воскресенье с 6:00 до 14:00.",
+    "participation_info": "Вход для взрослых — 50 Kč, для подростков 13–17 лет и посетителей от 70 лет — 30 Kč. Детям до 12 лет вход бесплатный. Парковка платная. До остановки U Elektry ходят трамваи № 8 и 25.",
+    "city": "prague",
+    "address": "U Elektry 7, Praha 9",
+    "venue_name": "Bleší trhy Praha – U Elektry",
+    "date": "2027-01-23 06:00",
+    "end_date": "2027-01-23 14:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://prague.eu/cs/objevujte/blesi-trhy-praha/",
+    "link": "https://prague.eu/cs/objevujte/blesi-trhy-praha/",
+    "prices": [
+      [
+        "Взрослый",
+        50
+      ],
+      [
+        "13–17 лет и от 70 лет",
+        30
+      ]
+    ]
+  },
+  {
+    "key": "elektry",
+    "title": "Блошиный рынок U Elektry",
+    "description": "Блошиный рынок под открытым небом в пражском районе Высочаны. Здесь продают новые и подержанные вещи: от практичных предметов до необычных находок. Рынок открыт каждую субботу и воскресенье с 6:00 до 14:00.",
+    "participation_info": "Вход для взрослых — 50 Kč, для подростков 13–17 лет и посетителей от 70 лет — 30 Kč. Детям до 12 лет вход бесплатный. Парковка платная. До остановки U Elektry ходят трамваи № 8 и 25.",
+    "city": "prague",
+    "address": "U Elektry 7, Praha 9",
+    "venue_name": "Bleší trhy Praha – U Elektry",
+    "date": "2027-01-24 06:00",
+    "end_date": "2027-01-24 14:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://prague.eu/cs/objevujte/blesi-trhy-praha/",
+    "link": "https://prague.eu/cs/objevujte/blesi-trhy-praha/",
+    "prices": [
+      [
+        "Взрослый",
+        50
+      ],
+      [
+        "13–17 лет и от 70 лет",
+        30
+      ]
+    ]
+  },
+  {
+    "key": "elektry",
+    "title": "Блошиный рынок U Elektry",
+    "description": "Блошиный рынок под открытым небом в пражском районе Высочаны. Здесь продают новые и подержанные вещи: от практичных предметов до необычных находок. Рынок открыт каждую субботу и воскресенье с 6:00 до 14:00.",
+    "participation_info": "Вход для взрослых — 50 Kč, для подростков 13–17 лет и посетителей от 70 лет — 30 Kč. Детям до 12 лет вход бесплатный. Парковка платная. До остановки U Elektry ходят трамваи № 8 и 25.",
+    "city": "prague",
+    "address": "U Elektry 7, Praha 9",
+    "venue_name": "Bleší trhy Praha – U Elektry",
+    "date": "2027-01-30 06:00",
+    "end_date": "2027-01-30 14:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://prague.eu/cs/objevujte/blesi-trhy-praha/",
+    "link": "https://prague.eu/cs/objevujte/blesi-trhy-praha/",
+    "prices": [
+      [
+        "Взрослый",
+        50
+      ],
+      [
+        "13–17 лет и от 70 лет",
+        30
+      ]
+    ]
+  },
+  {
+    "key": "elektry",
+    "title": "Блошиный рынок U Elektry",
+    "description": "Блошиный рынок под открытым небом в пражском районе Высочаны. Здесь продают новые и подержанные вещи: от практичных предметов до необычных находок. Рынок открыт каждую субботу и воскресенье с 6:00 до 14:00.",
+    "participation_info": "Вход для взрослых — 50 Kč, для подростков 13–17 лет и посетителей от 70 лет — 30 Kč. Детям до 12 лет вход бесплатный. Парковка платная. До остановки U Elektry ходят трамваи № 8 и 25.",
+    "city": "prague",
+    "address": "U Elektry 7, Praha 9",
+    "venue_name": "Bleší trhy Praha – U Elektry",
+    "date": "2027-01-31 06:00",
+    "end_date": "2027-01-31 14:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://prague.eu/cs/objevujte/blesi-trhy-praha/",
+    "link": "https://prague.eu/cs/objevujte/blesi-trhy-praha/",
+    "prices": [
+      [
+        "Взрослый",
+        50
+      ],
+      [
+        "13–17 лет и от 70 лет",
+        30
+      ]
+    ]
+  },
+  {
+    "key": "expo",
+    "title": "Свадебная ярмарка SVATEBNÍ EXPO",
+    "description": "Выставка для пар, которые готовятся к свадьбе. Можно познакомиться с поставщиками свадебных услуг, получить консультации, посмотреть модные показы и посетить дегустации. Для семей с детьми предусмотрен детский уголок.",
+    "participation_info": "Один билет за 190 Kč рассчитан на группу от одного до четырёх взрослых. В стоимость входят посещение всех выставочных пространств, модные показы, сопутствующая программа и онлайн-курс для невест, доступ к которому отправляют по электронной почте в течение 48 часов. Детям до 18 лет вход бесплатный. Первых 100 посетителей ждёт приветственный напиток. Билеты: https://www.smsticket.cz/vstupenky/79110-svatebni-expo-stages-hotel-prague-praha.",
+    "city": "prague",
+    "address": "Českomoravská 19a, Praha 9",
+    "venue_name": "STAGES HOTEL Prague",
+    "date": "2027-01-30 10:00",
+    "end_date": "2027-01-30 18:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": "Svatební Expo s.r.o.",
+    "organizer": null,
+    "source_url": "https://www.smsticket.cz/vstupenky/79110-svatebni-expo-stages-hotel-prague-praha",
+    "link": "https://www.smsticket.cz/vstupenky/79110-svatebni-expo-stages-hotel-prague-praha",
+    "prices": [
+      [
+        "Один билет для 1–4 взрослых",
+        190
+      ]
+    ]
+  },
+  {
+    "key": "zelny",
+    "title": "Рождественская ярмарка Zelný trh в Брно",
+    "description": "Рождественский рынок с более чем сотней киосков, где представлены ремесленные изделия, подарки и еда. Площадь украшают праздничная ёлка и подсвеченный фонтан Парнас, для детей оборудована детская деревня с аттракционами. В сезонную культурную программу входят концерты, фольклорные выступления, зимние кинопоказы и детские выступления. Ярмарка работает до 31 декабря.",
+    "participation_info": "Вход бесплатный.",
+    "city": "brno",
+    "address": "Zelný trh, Brno",
+    "venue_name": "Zelný trh",
+    "date": "2026-12-30 00:00",
+    "end_date": null,
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://www.brno-stred.cz/kalendar-akci/vanoce-brno-2026-na-zelnem-trhu~cal32014",
+    "link": "https://www.brno-stred.cz/kalendar-akci/vanoce-brno-2026-na-zelnem-trhu~cal32014",
+    "prices": [
+      [
+        "Вход",
+        0
+      ]
+    ]
+  },
+  {
+    "key": "zelny",
+    "title": "Рождественская ярмарка Zelný trh в Брно",
+    "description": "Рождественский рынок с более чем сотней киосков, где представлены ремесленные изделия, подарки и еда. Площадь украшают праздничная ёлка и подсвеченный фонтан Парнас, для детей оборудована детская деревня с аттракционами. В сезонную культурную программу входят концерты, фольклорные выступления, зимние кинопоказы и детские выступления. Ярмарка работает до 31 декабря.",
+    "participation_info": "Вход бесплатный.",
+    "city": "brno",
+    "address": "Zelný trh, Brno",
+    "venue_name": "Zelný trh",
+    "date": "2026-12-31 00:00",
+    "end_date": null,
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://www.brno-stred.cz/kalendar-akci/vanoce-brno-2026-na-zelnem-trhu~cal32014",
+    "link": "https://www.brno-stred.cz/kalendar-akci/vanoce-brno-2026-na-zelnem-trhu~cal32014",
+    "prices": [
+      [
+        "Вход",
+        0
+      ]
+    ]
+  },
+  {
+    "key": "medlanky",
+    "title": "Фермерская ярмарка Medlánky в Брно",
+    "description": "Фермерский рынок в районе Медланки, который проходит во дворе центра SC Sýpka. Ярмарка открыта с 9:00 до 12:00.",
+    "participation_info": null,
+    "city": "brno",
+    "address": "Kytnerova 1a, Brno",
+    "venue_name": "SC Sýpka, nádvoří",
+    "date": "2027-01-09 09:00",
+    "end_date": "2027-01-09 12:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://medlanky.brno.cz/w/farmarske-trhy-38",
+    "link": "https://medlanky.brno.cz/w/farmarske-trhy-38",
+    "prices": []
+  },
+  {
+    "key": "fauna",
+    "title": "Террариумная и аквариумная ярмарка Fauna Hobby Brno",
+    "description": "Ярмарка для любителей террариумистики, аквариумистики и экзотических животных. Здесь представлены животные, растения, корма, оборудование и другие товары для содержания питомцев. Можно пообщаться с заводчиками и подобрать необходимое для обустройства аквариума или террариума.",
+    "participation_info": "Обычный вход с 9:00 до 12:00: взрослые — 120 Kč, дети до 15 лет — 80 Kč, дети до 3 лет — бесплатно. Семейный билет на двух взрослых и двух детей до 15 лет стоит 320 Kč. Обычные билеты продаются в кассе на месте, оплата только наличными. Ранний вход с 8:00 стоит 160 Kč. Для раннего посещения необходимо воспользоваться главным входом KC Semilasso, счёт можно предъявить в электронном виде.",
+    "city": "brno",
+    "address": "Palackého třída 126, Brno",
+    "venue_name": "KC Semilasso",
+    "date": "2027-01-10 09:00",
+    "end_date": "2027-01-10 12:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": "Fauna Hobby s.r.o.",
+    "organizer": null,
+    "source_url": "https://www.faunahobbybrno.cz/pro-navstevniky",
+    "link": "https://www.faunahobbybrno.cz/pro-navstevniky",
+    "prices": [
+      [
+        "Взрослый",
+        120
+      ],
+      [
+        "Ребёнок до 15 лет",
+        80
+      ],
+      [
+        "Ранний вход с 08:00",
+        160
+      ],
+      [
+        "Семья: 2 взрослых и 2 детей до 15 лет",
+        320
+      ]
+    ]
+  },
+  {
+    "key": "brno-wedding",
+    "title": "Свадебный фестиваль в Брно",
+    "description": "Двухдневный фестиваль для тех, кто планирует свадьбу. В пространстве Wannieck Gallery рядом с торговым центром Vaňkovka соберутся поставщики свадебных товаров и услуг. В программе — показы свадебной и вечерней моды, дегустации и консультации. Фестиваль проходит 15 января с 15:00 до 19:00 и 16 января с 10:00 до 17:00.",
+    "participation_info": "Обычный билет действует на оба дня и стоит 180 Kč при покупке до 8 января, после — 230 Kč. Включает повторный вход, гардероб и сопутствующую программу. Билет нельзя передавать другому человеку, для повторного посещения необходимо сохранить браслет на руке. VIP-билет стоит 500 Kč на один выбранный день и доступен только в предпродаже. Включает место у подиума, приоритетный вход, гардероб, приветственный напиток и подарок. Билеты: https://www.smsticket.cz/vstupenky/76529-svatebni-festival-brno-wannieck-gallery-brno.",
+    "city": "brno",
+    "address": "Ve Vaňkovce 2, Brno",
+    "venue_name": "Wannieck Gallery",
+    "date": "2027-01-15 15:00",
+    "end_date": "2027-01-15 19:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://brnosvatebnifestival.cz/",
+    "link": "https://www.smsticket.cz/vstupenky/76529-svatebni-festival-brno-wannieck-gallery-brno",
+    "prices": [
+      [
+        "Базовый на два дня, предпродажа до 8 января",
+        180
+      ],
+      [
+        "Базовый на два дня, после предпродажи",
+        230
+      ],
+      [
+        "VIP на выбранный день, только предпродажа",
+        500
+      ]
+    ]
+  },
+  {
+    "key": "brno-wedding",
+    "title": "Свадебный фестиваль в Брно",
+    "description": "Двухдневный фестиваль для тех, кто планирует свадьбу. В пространстве Wannieck Gallery рядом с торговым центром Vaňkovka соберутся поставщики свадебных товаров и услуг. В программе — показы свадебной и вечерней моды, дегустации и консультации. Фестиваль проходит 15 января с 15:00 до 19:00 и 16 января с 10:00 до 17:00.",
+    "participation_info": "Обычный билет действует на оба дня и стоит 180 Kč при покупке до 8 января, после — 230 Kč. Включает повторный вход, гардероб и сопутствующую программу. Билет нельзя передавать другому человеку, для повторного посещения необходимо сохранить браслет на руке. VIP-билет стоит 500 Kč на один выбранный день и доступен только в предпродаже. Включает место у подиума, приоритетный вход, гардероб, приветственный напиток и подарок. Билеты: https://www.smsticket.cz/vstupenky/76529-svatebni-festival-brno-wannieck-gallery-brno.",
+    "city": "brno",
+    "address": "Ve Vaňkovce 2, Brno",
+    "venue_name": "Wannieck Gallery",
+    "date": "2027-01-16 10:00",
+    "end_date": "2027-01-16 17:00",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "organization": null,
+    "organizer": null,
+    "source_url": "https://brnosvatebnifestival.cz/",
+    "link": "https://www.smsticket.cz/vstupenky/76529-svatebni-festival-brno-wannieck-gallery-brno",
+    "prices": [
+      [
+        "Базовый на два дня, предпродажа до 8 января",
+        180
+      ],
+      [
+        "Базовый на два дня, после предпродажи",
+        230
+      ],
+      [
+        "VIP на выбранный день, только предпродажа",
+        500
+      ]
+    ]
+  }
+]

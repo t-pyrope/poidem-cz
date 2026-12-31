@@ -1,0 +1,577 @@
+{
+  "added": [
+    {
+      "id": "dfe7f7c0-bea2-4fd0-83ab-9152bc96b9fe",
+      "slug": "tT9dFBpe",
+      "city": "prague",
+      "title": "Рождественский вестерн «Бэнг!»",
+      "date": "2026-12-25 19:30",
+      "url": "https://poidem.cz/events/tT9dFBpe"
+    },
+    {
+      "id": "d966cc5c-dc85-4337-8692-b032b17ebc44",
+      "slug": "zQ0zz6zK",
+      "city": "prague",
+      "title": "Party Games — вечер настольных игр",
+      "date": "2026-12-26 19:30",
+      "url": "https://poidem.cz/events/zQ0zz6zK"
+    },
+    {
+      "id": "330b19d1-2334-4cad-8bc5-e79e43645285",
+      "slug": "A9c73DWI",
+      "city": "prague",
+      "title": "Українські вечорниці",
+      "date": "2026-12-26 22:00",
+      "url": "https://poidem.cz/events/A9c73DWI"
+    },
+    {
+      "id": "9b0f3749-b2c8-4812-a79e-7ef90cd87958",
+      "slug": "SdDa7rXn",
+      "city": "prague",
+      "title": "В гости к трём королям: Рождественская Прага",
+      "date": "2027-01-06 15:30",
+      "url": "https://poidem.cz/events/SdDa7rXn"
+    },
+    {
+      "id": "42a05c7f-9f2f-4dce-b57d-3c82dae2ad25",
+      "slug": "NjRRK57Z",
+      "city": "prague",
+      "title": "Татьянин день",
+      "date": "2027-01-25 17:00",
+      "url": "https://poidem.cz/events/NjRRK57Z"
+    },
+    {
+      "id": "7448040a-45b6-4992-8b4a-2db046b36f2c",
+      "slug": "ejTazi1g",
+      "city": "prague",
+      "title": "Книги-юбиляры — 2027",
+      "date": "2027-01-12 12:00",
+      "url": "https://poidem.cz/events/ejTazi1g"
+    },
+    {
+      "id": "41ec4096-0745-4dff-ac37-51141e1e34bf",
+      "slug": "k0W0QRRO",
+      "city": "brno",
+      "title": "Минотавр — фильм Андрея Звягинцева",
+      "date": "2027-01-10 17:30",
+      "url": "https://poidem.cz/events/k0W0QRRO"
+    },
+    {
+      "id": "dd040167-08c6-4c2e-87c1-85ddb8c3f7a2",
+      "slug": "kKQnE-wC",
+      "city": "brno",
+      "title": "Сады Донбасса: Война ушла, колядка пришла",
+      "date": "2027-01-30 00:00",
+      "url": "https://poidem.cz/events/kKQnE-wC"
+    },
+    {
+      "id": "ae6254b8-617f-4783-8f05-43ed1e8126df",
+      "slug": "sYpySTr5",
+      "city": "brno",
+      "title": "Украинские колядки ансамбля «Купава»",
+      "date": "2027-01-10 00:00",
+      "url": "https://poidem.cz/events/sYpySTr5"
+    },
+    {
+      "id": "dab59851-11a0-4f6c-a574-4823f223b0dc",
+      "slug": "j52oBvSz",
+      "city": "bratislava",
+      "title": "Мстители: Судный день — на украинском языке",
+      "date": "2026-12-26 10:30",
+      "url": "https://poidem.cz/events/j52oBvSz"
+    },
+    {
+      "id": "f47bf92f-ef09-4f56-810f-47e833e02f3d",
+      "slug": "-jYj_gxX",
+      "city": "bratislava",
+      "title": "Дюна: часть третья — на украинском языке",
+      "date": "2026-12-26 13:40",
+      "url": "https://poidem.cz/events/-jYj_gxX"
+    },
+    {
+      "id": "733a6cc1-ea06-4506-ba1a-8251a0b47ab1",
+      "slug": "PcVtttz7",
+      "city": "bratislava",
+      "title": "Родинне свято — украинская семейная комедия",
+      "date": "2026-12-26 16:10",
+      "url": "https://poidem.cz/events/PcVtttz7"
+    },
+    {
+      "id": "d1c459a7-44db-41e3-8b8f-a03cc63506fa",
+      "slug": "vxNVWhfK",
+      "city": "bratislava",
+      "title": "Мстители: Судный день — на украинском языке",
+      "date": "2026-12-26 16:50",
+      "url": "https://poidem.cz/events/vxNVWhfK"
+    },
+    {
+      "id": "df3b67b0-a450-489d-8034-5cc88323b751",
+      "slug": "uiCM9_ly",
+      "city": "bratislava",
+      "title": "Дюна: часть третья — на украинском языке",
+      "date": "2026-12-26 20:00",
+      "url": "https://poidem.cz/events/uiCM9_ly"
+    },
+    {
+      "id": "22257c08-7862-4dea-a031-cb92fa4b9590",
+      "slug": "ryScu-nn",
+      "city": "bratislava",
+      "title": "Мстители: Судный день — на украинском языке",
+      "date": "2026-12-27 10:30",
+      "url": "https://poidem.cz/events/ryScu-nn"
+    },
+    {
+      "id": "e8d935ba-430e-46ed-b355-6bba0ca81e86",
+      "slug": "6dZ6srvg",
+      "city": "bratislava",
+      "title": "Дюна: часть третья — на украинском языке",
+      "date": "2026-12-27 13:40",
+      "url": "https://poidem.cz/events/6dZ6srvg"
+    },
+    {
+      "id": "d1cec311-a433-43b9-bf62-adfd5abf36e2",
+      "slug": "WUm3nojs",
+      "city": "bratislava",
+      "title": "Родинне свято — украинская семейная комедия",
+      "date": "2026-12-27 16:10",
+      "url": "https://poidem.cz/events/WUm3nojs"
+    },
+    {
+      "id": "df03b568-dd3b-43ae-a78a-2721b3971a22",
+      "slug": "hEb8c7EH",
+      "city": "bratislava",
+      "title": "Мстители: Судный день — на украинском языке",
+      "date": "2026-12-27 16:50",
+      "url": "https://poidem.cz/events/hEb8c7EH"
+    },
+    {
+      "id": "8976335d-8cc0-4784-8f74-b3b95cf96669",
+      "slug": "v0xHaSc7",
+      "city": "bratislava",
+      "title": "Дюна: часть третья — на украинском языке",
+      "date": "2026-12-27 20:00",
+      "url": "https://poidem.cz/events/v0xHaSc7"
+    },
+    {
+      "id": "3171cb5f-83c8-440b-b1ce-3ca3ea208021",
+      "slug": "P2DFI0Mo",
+      "city": "bratislava",
+      "title": "Мстители: Судный день — на украинском языке",
+      "date": "2026-12-28 10:30",
+      "url": "https://poidem.cz/events/P2DFI0Mo"
+    },
+    {
+      "id": "9d3e39a4-39c3-4fc5-a945-2a095a57b10a",
+      "slug": "I_q2tRVq",
+      "city": "bratislava",
+      "title": "Дюна: часть третья — на украинском языке",
+      "date": "2026-12-28 13:40",
+      "url": "https://poidem.cz/events/I_q2tRVq"
+    },
+    {
+      "id": "b3d773c1-25d5-45d6-8b8c-3f507da1e5cd",
+      "slug": "g8lCHB6M",
+      "city": "bratislava",
+      "title": "Родинне свято — украинская семейная комедия",
+      "date": "2026-12-28 16:10",
+      "url": "https://poidem.cz/events/g8lCHB6M"
+    },
+    {
+      "id": "6b9bb743-6bba-4b14-a257-f094d3dcb9b1",
+      "slug": "oDAv07jX",
+      "city": "bratislava",
+      "title": "Мстители: Судный день — на украинском языке",
+      "date": "2026-12-28 16:50",
+      "url": "https://poidem.cz/events/oDAv07jX"
+    },
+    {
+      "id": "1543313c-f296-4fda-b69f-1a3527749608",
+      "slug": "5YdIdxJJ",
+      "city": "bratislava",
+      "title": "Дюна: часть третья — на украинском языке",
+      "date": "2026-12-28 20:00",
+      "url": "https://poidem.cz/events/5YdIdxJJ"
+    },
+    {
+      "id": "30f8b8da-fd80-4fa5-8df6-cfc2255d2876",
+      "slug": "qJHayKVb",
+      "city": "bratislava",
+      "title": "Мстители: Судный день — на украинском языке",
+      "date": "2026-12-29 10:30",
+      "url": "https://poidem.cz/events/qJHayKVb"
+    },
+    {
+      "id": "5854675b-590d-4614-aa99-af9b92ba24c7",
+      "slug": "X9XttYd5",
+      "city": "bratislava",
+      "title": "Дюна: часть третья — на украинском языке",
+      "date": "2026-12-29 13:40",
+      "url": "https://poidem.cz/events/X9XttYd5"
+    },
+    {
+      "id": "4da9b6ec-00f3-46f8-90ab-b20bd4531b17",
+      "slug": "9hJtPNCx",
+      "city": "bratislava",
+      "title": "Родинне свято — украинская семейная комедия",
+      "date": "2026-12-29 16:10",
+      "url": "https://poidem.cz/events/9hJtPNCx"
+    },
+    {
+      "id": "a1a1412b-76ef-4812-9632-77c91258fb0f",
+      "slug": "wzb63Af2",
+      "city": "bratislava",
+      "title": "Мстители: Судный день — на украинском языке",
+      "date": "2026-12-29 16:50",
+      "url": "https://poidem.cz/events/wzb63Af2"
+    },
+    {
+      "id": "f2c7b992-e3a1-4745-b905-8be805354b3f",
+      "slug": "Y66sWmNA",
+      "city": "bratislava",
+      "title": "Дюна: часть третья — на украинском языке",
+      "date": "2026-12-29 20:00",
+      "url": "https://poidem.cz/events/Y66sWmNA"
+    },
+    {
+      "id": "f27535e9-c035-4a87-a9f1-81f1e82fe32a",
+      "slug": "-4qRadqp",
+      "city": "bratislava",
+      "title": "Мстители: Судный день — на украинском языке",
+      "date": "2026-12-30 10:30",
+      "url": "https://poidem.cz/events/-4qRadqp"
+    },
+    {
+      "id": "e84e7f89-52c8-4967-bf60-998e348d582e",
+      "slug": "2OWugo5Z",
+      "city": "bratislava",
+      "title": "Дюна: часть третья — на украинском языке",
+      "date": "2026-12-30 13:40",
+      "url": "https://poidem.cz/events/2OWugo5Z"
+    },
+    {
+      "id": "a33a1814-d28e-4b46-bc08-6e7fddf51464",
+      "slug": "4Oe76yt4",
+      "city": "bratislava",
+      "title": "Родинне свято — украинская семейная комедия",
+      "date": "2026-12-30 16:10",
+      "url": "https://poidem.cz/events/4Oe76yt4"
+    },
+    {
+      "id": "0864763c-9b1a-4027-a36f-8ec2f2cd2814",
+      "slug": "ApPVWNqd",
+      "city": "bratislava",
+      "title": "Мстители: Судный день — на украинском языке",
+      "date": "2026-12-30 16:50",
+      "url": "https://poidem.cz/events/ApPVWNqd"
+    },
+    {
+      "id": "a98b5491-b02f-438e-b1ac-3b2d614bdbe7",
+      "slug": "fqTWJJ4X",
+      "city": "bratislava",
+      "title": "Дюна: часть третья — на украинском языке",
+      "date": "2026-12-30 20:00",
+      "url": "https://poidem.cz/events/fqTWJJ4X"
+    },
+    {
+      "id": "3ca8c6f3-3757-410b-99ca-07acc83f20b1",
+      "slug": "T2rL69H7",
+      "city": "bratislava",
+      "title": "Мстители: Судный день — на украинском языке",
+      "date": "2026-12-31 10:10",
+      "url": "https://poidem.cz/events/T2rL69H7"
+    },
+    {
+      "id": "2d7c2f97-2774-4908-85df-aa4e65c3ec8b",
+      "slug": "P-gaJ7-N",
+      "city": "bratislava",
+      "title": "Дюна: часть третья — на украинском языке",
+      "date": "2026-12-31 13:10",
+      "url": "https://poidem.cz/events/P-gaJ7-N"
+    },
+    {
+      "id": "708afba6-0f6b-4100-b50e-59e75822cd2a",
+      "slug": "Diap2vej",
+      "city": "warsaw",
+      "title": "Граємо в Рольову Мафію",
+      "date": "2026-12-25 18:30",
+      "url": "https://poidem.cz/events/Diap2vej"
+    },
+    {
+      "id": "79b97bb7-1019-4b83-bbdf-3c8e7f8d824d",
+      "slug": "B-UHzSpb",
+      "city": "warsaw",
+      "title": "Граємо в Рольову Мафію",
+      "date": "2027-01-01 18:30",
+      "url": "https://poidem.cz/events/B-UHzSpb"
+    },
+    {
+      "id": "44b4802d-913c-4811-be6f-4884d611e2f0",
+      "slug": "chCKba4e",
+      "city": "warsaw",
+      "title": "Граємо в Бункер",
+      "date": "2026-12-26 16:00",
+      "url": "https://poidem.cz/events/chCKba4e"
+    },
+    {
+      "id": "4119d8db-bc4c-4bd9-98da-5e97396a69d4",
+      "slug": "h8G4ChjD",
+      "city": "warsaw",
+      "title": "Граємо в Бункер",
+      "date": "2027-01-02 16:00",
+      "url": "https://poidem.cz/events/h8G4ChjD"
+    },
+    {
+      "id": "278e5992-e746-496c-934d-ceafd79dc8df",
+      "slug": "M7Ay3xIQ",
+      "city": "warsaw",
+      "title": "New Year Around the World — международная новогодняя вечеринка",
+      "date": "2026-12-31 19:00",
+      "url": "https://poidem.cz/events/M7Ay3xIQ"
+    }
+  ],
+  "skipped": [],
+  "edited": [
+    {
+      "slug": "-UeGrQA8",
+      "title": "Новогодний декор — чеканка по фольге"
+    },
+    {
+      "slug": "23RxwQ89",
+      "title": "Чеканка праздничных украшений по фольге"
+    },
+    {
+      "slug": "C-BcGIRZ",
+      "title": "Рождественский турнир CS2 2×2"
+    },
+    {
+      "slug": "BdY6zPvS",
+      "title": "VYŠKA / 951.Project Christmas Party"
+    },
+    {
+      "slug": "Opw5BjI-",
+      "title": "Новогодняя игровая ночь в Pit-Stop Lounge"
+    },
+    {
+      "slug": "EuL0b9Hq",
+      "title": "Квиз, плиз! — Гарри Поттер #2"
+    },
+    {
+      "slug": "zUbpkpYn",
+      "title": "Квиз, плиз! — Классическая игра #44"
+    },
+    {
+      "slug": "4SHxQ5pM",
+      "title": "Квиз, плиз! — Друзья #1"
+    },
+    {
+      "slug": "K6OpTW7D",
+      "title": "Квиз, плиз! — Кино и музыка #18"
+    },
+    {
+      "slug": "GIbzMRU5",
+      "title": "Квиз, плиз! — Легко и просто #1"
+    },
+    {
+      "slug": "pfemcg_A",
+      "title": "Джуманджи: Большой побег — на украинском языке"
+    },
+    {
+      "slug": "OKA1IXLl",
+      "title": "Джуманджи: Большой побег — на украинском языке"
+    },
+    {
+      "slug": "IeWLvzPy",
+      "title": "Джуманджи: Большой побег — на украинском языке"
+    },
+    {
+      "slug": "GnRa2MRh",
+      "title": "Джуманджи: Большой побег — на украинском языке"
+    },
+    {
+      "slug": "XQKKXmnz",
+      "title": "Джуманджи: Большой побег — на украинском языке"
+    },
+    {
+      "slug": "NeIAaA4-",
+      "title": "Джуманджи: Большой побег — на украинском языке"
+    },
+    {
+      "slug": "qvIPjJ4E",
+      "title": "Джуманджи: Большой побег — на украинском языке"
+    },
+    {
+      "slug": "NNEyPi9K",
+      "title": "Джуманджи: Большой побег — на украинском языке"
+    },
+    {
+      "slug": "MgtxiGYm",
+      "title": "Джуманджи: Большой побег — на украинском языке"
+    },
+    {
+      "slug": "8Vpxni6Q",
+      "title": "Джуманджи: Большой побег — на украинском языке"
+    },
+    {
+      "slug": "Lr7M7fGB",
+      "title": "Джуманджи: Большой побег — на украинском языке"
+    },
+    {
+      "slug": "ilt0gzP5",
+      "title": "Джуманджи: Большой побег — на украинском языке"
+    },
+    {
+      "slug": "2XYXErbo",
+      "title": "Катерина Мамчур — «Украинское возрождение: язык интимности»"
+    },
+    {
+      "slug": "zgqhHghX",
+      "title": "Релакс-рисование в ARTIZO"
+    },
+    {
+      "slug": "Kj2u9Xd3",
+      "title": "Релакс-рисование в ARTIZO"
+    },
+    {
+      "slug": "lJi1FKy8",
+      "title": "Акриловый вечер в ARTIZO"
+    },
+    {
+      "slug": "Rw_YZCOA",
+      "title": "Акриловый вечер в ARTIZO"
+    },
+    {
+      "slug": "F8vPpsO7",
+      "title": "Акриловый вечер в ARTIZO"
+    },
+    {
+      "slug": "eVeOROxl",
+      "title": "Акриловый вечер в ARTIZO"
+    },
+    {
+      "slug": "2xVxbD1O",
+      "title": "Роспись гипсового подсвечника в ARTIZO"
+    },
+    {
+      "slug": "rq_qEvXg",
+      "title": "Роспись гипсового подсвечника в ARTIZO"
+    },
+    {
+      "slug": "0ekms2Ck",
+      "title": "Роспись гипсового подсвечника в ARTIZO"
+    },
+    {
+      "slug": "okRsPInu",
+      "title": "Мастер-класс по эпоксидной смоле в ARTIZO"
+    },
+    {
+      "slug": "SDuH_x7t",
+      "title": "Мастер-класс по эпоксидной смоле в ARTIZO"
+    },
+    {
+      "slug": "5B-nm9Ub",
+      "title": "Мастер-класс по эпоксидной смоле в ARTIZO"
+    },
+    {
+      "slug": "tFQkKMi-",
+      "title": "Мастер-класс по эпоксидной смоле в ARTIZO"
+    },
+    {
+      "slug": "Llb13GMH",
+      "title": "Акварельный скетчинг в ARTIZO"
+    },
+    {
+      "slug": "qLe0IkBk",
+      "title": "Акварельный скетчинг в ARTIZO"
+    },
+    {
+      "slug": "cb-FnYeo",
+      "title": "Акварельный скетчинг в ARTIZO"
+    },
+    {
+      "slug": "iVK1WDrH",
+      "title": "Акварельный скетчинг в ARTIZO"
+    },
+    {
+      "slug": "VIYztpgp",
+      "title": "P!MPRO — новогоднее импровизационное шоу и вечеринка"
+    },
+    {
+      "slug": "jcUzpGCr",
+      "title": "Дима Нарышкин — финальный концерт года"
+    },
+    {
+      "slug": "VAWlpFQn",
+      "title": "Дима Нарышкин — «Пластмассовый мир»"
+    },
+    {
+      "slug": "cbgGIuLw",
+      "title": "Актёрское мастерство — пробное занятие Popular Poet"
+    },
+    {
+      "slug": "_vK9Tdot",
+      "title": "Актёрское мастерство — пробное занятие Popular Poet"
+    },
+    {
+      "slug": "jvploi28",
+      "title": "Актёрское мастерство — пробное занятие Popular Poet"
+    },
+    {
+      "slug": "pyEZ9lQR",
+      "title": "Импровизация — пробное занятие Popular Poet"
+    },
+    {
+      "slug": "MUFmpHtU",
+      "title": "Импровизация — пробное занятие Popular Poet"
+    },
+    {
+      "slug": "uaeHOVJB",
+      "title": "Импровизация — пробное занятие Popular Poet"
+    },
+    {
+      "slug": "CpWOFpMy",
+      "title": "Импровизация — пробное занятие Popular Poet"
+    },
+    {
+      "slug": "597Ua2tr",
+      "title": "Импровизация — пробное занятие Popular Poet"
+    },
+    {
+      "slug": "pS7dc5f4",
+      "title": "Скажи Паляниця — украинский разговорный клуб"
+    },
+    {
+      "slug": "tXtcqkTD",
+      "title": "Низкие умы — Паша Кривец и Идрак"
+    },
+    {
+      "slug": "AnUfAhQJ",
+      "title": "Предновогодний стендап"
+    },
+    {
+      "slug": "gn4snqxF",
+      "title": "Шоу свиданий вслепую"
+    },
+    {
+      "slug": "3t-cIcGx",
+      "title": "Смотрим Reels — Паша Кривец и Ян Липай"
+    },
+    {
+      "slug": "kNC5jeUR",
+      "title": "Друзья по переписке — Костя Широков и Идрак"
+    },
+    {
+      "slug": "igxZ2CnQ",
+      "title": "Серьёзный разговор — Костя Широков"
+    },
+    {
+      "slug": "nqGfhw-Z",
+      "title": "Андрей Вороной и Макс Канавал — «Лучшее за 2026»"
+    }
+  ],
+  "kayfun": {
+    "slug": "2xK2eysi",
+    "before": "2026-12-25 17:00:00",
+    "after": "2026-12-25 13:00",
+    "end_date": null
+  }
+}

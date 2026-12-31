@@ -1,0 +1,268 @@
+{
+const IG=u=>'https://www.instagram.com/'+u+'/';
+const EV=[
+ {id:'trap-night',date:'2026-12-05',time:'22:00',end:'04:00+',t:'TRAP NIGHT',g:'Trap & Hip Hop',p:'The Pitch Club',map:'https://maps.app.goo.gl/sREmTZZ7JFu87QH3A',img:'trap-night.jpg',pr:[250,350],c:['#ff8a00','#1b0608'],
+  desc:`
+TRAP NIGHT
+VYSKA X 951.PROJECT
+THE PITCH CLUB
+друзья готовы к предпоследней незабываемой ночи в этом году, делаем аперитив перед кое чем большим.
+3 приглашенных начинающих артиста
+lilsveezy
+soudjanami
+wey_spotify
+за дж стойкой
+veneron4ik
+даже при этом цена та же
+250 с репостом афиши в историю
+350 без репоста
+=>
+instagram
+дресс код: будьте на хайпе
+05.12
+время 22-4+
+вход 18+ с возможностью покупки алко
+18- другой браслет и кола со льдом в руках
+давайте оторвемся, начинаем провожать старый год
+`},
+ {id:'christmas-party',date:'2026-12-26',time:'22:00',t:'CHRISTMAS PARTY',p:'Distrikt',map:'https://www.google.com/maps/search/?api=1&query=Distrikt%2C%20Tachovsk%C3%A9%20n%C3%A1m%C4%9Bst%C3%AD%20290%2F5%2C%20Praha',lineup:'LIL FLASH$ · ONYX DIO · MARKENLY · DJ LORUZ',img:'christmas-party-2.jpg',plain:true,c:['#cfd8e3','#111'],
+  desc:`
+CHRISTMAS PARTY🎄
+САМАЯ МАСШТАБНАЯ ВЕЧЕРИНКА ЭТОГО ГОДА В ПРАГЕ
+26 декабря в клубе
+DISTRIKT
+, мы проведем заключительную вечеринку на 800 человек. Вас ждут артисты, призы, декорации, интерактивы и незабываемый вечер
+А главным нашим подарком для вас станет РОЗЫГРЫШ МАШИНЫ!
+LIL FLASH$ · ONYX DIO · MARKENLY · DJ LORUZ
+🎟️ Билеты —
+купить тут
+`}
+];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&
+<
+>"']/g,c=>({'&':'&','
+<
+':'<','>':'>','"':'"',"'":'''}[c]));
+const MONG=['янв','фев','мар','апр','мая','июн','июл','авг','сен','окт','ноя','дек'];
+const DOW=['вс','пн','вт','ср','чт','пт','сб'];
+const dt=e=>new Date(e.date+'T'+(e.time||'00:00'));
+const dd=e=>{const d=dt(e);return String(d.getDate()).padStart(2,'0')+'.'+String(d.getMonth()+1).padStart(2,'0')};
+const SECRET='ЗАСЕКРЕЧЕНО';
+const TN=['С репостом афиши в историю','Без репоста'];
+const upcoming=EV.filter(e=>new Date(e.date+'T00:00').getTime()+30*3600e3>Date.now());
+
+/* nearest party + countdown */
+const nx=upcoming[0];
+function tick(){
+  if(!nx){$('#next').innerHTML='
+Скоро новые даты
+';return}
+  if(nx.secret){$('#next').innerHTML=`
+⚠ Ближайшая вечеринка
+${SECRET}
+${dd(nx)}
+Купить билет
+`;return}
+  if(!nx.time){const days=Math.max(0,Math.ceil((dt(nx)-new Date())/864e5));
+    $('#next').innerHTML=`
+⚠ Ближайшая вечеринка
+${esc(nx.t)}
+${dd(nx)}
+${days===0?'сегодня':days===1?'завтра':'через '+days+' дн.'}
+Купить билет
+`;return}
+  const s=Math.max(0,(dt(nx)-new Date())/1000),p=[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60)];
+  $('#next').innerHTML=`
+⚠ Ближайшая вечеринка · ${dd(nx)}
+${esc(nx.t)}
+${p.map((v,i)=>`
+${String(v).padStart(2,'0')}
+${['дней','часов','минут'][i]}
+`).join('')}
+Купить билет
+`;
+}
+tick();setInterval(tick,30000);
+
+/* schedule */
+$('#list').innerHTML=upcoming.length?upcoming.map(e=>{const d=dt(e);return e.secret?`
+${dd(e)}
+${DOW[d.getDay()]}
+${SECRET}
+Купить билет
+`:`
+${dd(e)}
+${DOW[d.getDay()]}${e.time?`, ${e.time}${e.end?'–'+e.end:''}`:''}
+${esc(e.t)}
+${e.map?`
+${esc(e.p)}
+`:esc(e.p)}
+${e.g?`
+${esc(e.g)}
+`:''}${e.lineup?`
+${esc(e.lineup)}
+`:''}
+Подробнее
+${e.pr?`
+${e.pr[0]} Kč с репостом · ${e.pr[1]} Kč без
+`:''}
+Купить билет
+`}).join(''):'
+Скоро новые даты.
+';
+
+/* posters */
+function poster(e,i){
+  if(e.img&&e.plain)return `
+`;
+  if(e.img){const d=dt(e);return `
+${String(d.getDate()).padStart(2,'0')}
+${MONG[d.getMonth()].toUpperCase()} ${d.getFullYear()}
+${esc(e.t)}
+${esc(e.p)} · ${esc(e.g)}
+VYSKA.CZ
+`}
+  const d=dt(e),[a,b]=e.c,floors=Array.from({length:14},(_,k)=>{const w=200-k*11,y=470-k*24;
+    return `
+`}).join('');
+  const title=e.secret?SECRET:e.t;
+  return `
+${floors}
+${String(d.getDate()).padStart(2,'0')}
+${MONG[d.getMonth()].toUpperCase()} ${d.getFullYear()}
+${esc(title)}
+VYSKA.CZ
+`;
+}
+const rail=$('#rail');
+rail.innerHTML=upcoming.map(poster).join('');
+const step=dir=>rail.scrollBy({left:dir*((rail.firstElementChild?.offsetWidth||300)+24),behavior:'smooth'});
+$('#prev').onclick=()=>step(-1);$('#nextp').onclick=()=>step(1);
+rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+rail.addEventListener('pointermove',e=>{const p=e.target.closest('.poster');if(!p)return;const r=p.getBoundingClientRect();
+  p.style.transform=`rotateY(${((e.clientX-r.left)/r.width-.5)*16}deg) rotateX(${-((e.clientY-r.top)/r.height-.5)*12}deg) translateZ(20px)`});
+rail.addEventListener('pointerout',e=>{const p=e.target.closest('.poster');if(p)p.style.transform=''});
+
+/* event details */
+const info=$('#info');
+function openInfo(id){const e=EV.find(x=>x.id===id&&!x.secret);if(!e)return;
+  $('#infobody').innerHTML=`${e.img?`
+`:''}
+${e.desc}
+Купить билет
+`;
+  info.showModal()}
+info.addEventListener('click',e=>{if(e.target===info)info.close()});
+
+/* tickets: every "Купить билет" leads to the BOOM Events checkout in #tickets */
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-buy]');
+  if(b){e.preventDefault();if(info.open)info.close();document.getElementById('tickets').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});return}
+  const m=e.target.closest('[data-info]');if(m)openInfo(m.dataset.info)});
+
+
+/* photo collage: random order, every photo once per round, no repeats on screen */
+{
+const PHOTOS=Array.from({length:20},(_,i)=>'photos/p'+String(i+1).padStart(2,'0')+'.jpg');
+const tiles=[...document.querySelectorAll('#collage .ph')];
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const shown=new Map();let round=shuffle(PHOTOS),last=-1,timer=null;
+const onScreen=()=>[...shown.values()];
+function next(){
+  if(!round.length)round=shuffle(PHOTOS.filter(p=>!onScreen().includes(p)));
+  return round.shift();
+}
+function put(tile,src){
+  const img=new Image();img.alt='Фото с вечеринки VYSKA';img.decoding='async';
+  img.onload=()=>{tile.appendChild(img);requestAnimationFrame(()=>requestAnimationFrame(()=>img.classList.add('on')));
+    const old=[...tile.querySelectorAll('img')].slice(0,-1);setTimeout(()=>old.forEach(o=>o.remove()),1100)};
+  img.src=src;shown.set(tile,src);
+}
+tiles.forEach(t=>put(t,next()));
+const visible=()=>tiles.filter(t=>t.offsetParent!==null);
+function swap(){
+  const v=visible();if(!v.length)return;
+  let k;do{k=Math.floor(Math.random()*v.length)}while(v.length>1&&k===last);
+  last=k;put(v[k],next());
+}
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const start=()=>{if(!timer&&!still)timer=setInterval(swap,2600)},stop=()=>{clearInterval(timer);timer=null};
+let inView=false;
+const io=new IntersectionObserver(es=>{inView=es[0].isIntersecting;inView&&!document.hidden?start():stop()});
+io.observe(document.getElementById('collage'));
+document.addEventListener('visibilitychange',()=>document.hidden?stop():inView&&start());
+}
+
+/* 3D: hazard sign under a truss at the top; glowing tower takes over as you scroll */
+const cv=$('#scene'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let ok=false;
+try{if(window.THREE){
+  const R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+  R.setPixelRatio(Math.min(devicePixelRatio,2));R.outputEncoding=THREE.sRGBEncoding;
+  const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(42,1,.1,100);
+  S.add(new THREE.AmbientLight(0xffffff,.55));
+  const key=new THREE.PointLight(0xffd9a0,1.4,30);key.position.set(3,5,6);S.add(key);
+  const rim=new THREE.PointLight(0xff8a00,1.2,30);rim.position.set(-5,-1,3);S.add(rim);
+  const stage=new THREE.Group();S.add(stage);
+
+  /* sign, shaped in the logo image's 0..1 space so the face UVs match the picture */
+  const A=[.493,.968],L=[.012,.022],Rt=[.988,.022],lerp=(p,q,t)=>[p[0]+(q[0]-p[0])*t,p[1]+(q[1]-p[1])*t],k=.06;
+  const sh=new THREE.Shape(),pts=[A,Rt,L];
+  for(let i=0;i
+<
+3;i++){const P=pts[i],N=pts[(i+1)%3],Pr=pts[(i+2)%3],a=lerp(P,Pr,k),b=lerp(P,N,k);
+    i===0?sh.moveTo(...a):sh.lineTo(...a);sh.quadraticCurveTo(P[0],P[1],...b)}
+  sh.closePath();
+  const geo=new THREE.ExtrudeGeometry(sh,{depth:.035,bevelEnabled:true,bevelThickness:.012,bevelSize:.01,bevelSegments:4,curveSegments:10});
+  geo.translate(-.5,-.5,-.02);
+  const tex=new THREE.TextureLoader().load('logo.jpg',()=>{if(still)R.render(S,C)});tex.encoding=THREE.sRGBEncoding;tex.anisotropy=8;
+  const sign=new THREE.Mesh(geo,[new THREE.MeshStandardMaterial({map:tex,roughness:.25,metalness:.15}),new THREE.MeshStandardMaterial({color:0xff8a00,roughness:.3,metalness:.4})]);
+  sign.scale.set(3,3*611/720,3);
+  const signG=new THREE.Group();signG.add(sign);stage.add(signG);
+
+  /* truss */
+  const tg=[],W=10,y0=4.1;
+  for(const z of[-.2,.2])for(const yy of[0,.4])tg.push(-W/2,yy,z,W/2,yy,z);
+  for(let x=-W/2;x
+{
+    const g=new THREE.Group();g.position.set(x,y0,0);
+    const head=new THREE.Mesh(new THREE.CylinderGeometry(.22,.3,.45,16),new THREE.MeshStandardMaterial({color:0x222222,metalness:.6,roughness:.4}));head.position.y=-.3;g.add(head);
+    const m=new THREE.MeshBasicMaterial({color:0xffd52e,transparent:true,opacity:.11,blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.DoubleSide});coneMats.push(m);
+    const cone=new THREE.Mesh(new THREE.ConeGeometry(1.6,9,32,1,true),m);cone.position.y=-4.8;g.add(cone);stage.add(g);return g});rig.push(...beams);
+
+  /* tower (from the first version), appears lower down */
+  const tower=new THREE.Group();tower.position.y=-26;S.add(tower);
+  const floors=[];
+  for(let i=0;i
+<
+30;i++){const w=3.4-i*.075,red=i%5===0;
+    const m=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(w,.12,w)),new THREE.LineBasicMaterial({color:red?0xd7262e:0xece6dc,transparent:true,opacity:red?1:.5}));
+    m.position.y=i*.6;tower.add(m);floors.push(m)}
+
+  /* dust */
+  const PN=900,pos=new Float32Array(PN*3);
+  for(let i=0;i
+{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+  const size=()=>{R.setSize(innerWidth,innerHeight,false);C.aspect=innerWidth/innerHeight;narrow=innerWidth
+<
+700;C.position.z=narrow?14:10;C.updateProjectionMatrix();rig.forEach(o=>o.position.y=narrow?3.7:3.3)};
+  addEventListener('resize',size);size();
+  const t0=performance.now();
+  function frame(){
+    const t=(performance.now()-t0)/1000,max=document.body.scrollHeight-innerHeight;
+    sp+=((max>0?scrollY/max:0)-sp)*.07;
+    signG.position.y=(narrow?1.9:1.45)+Math.sin(t*1.2)*.08;
+    signG.rotation.y=mx*.7+Math.sin(t*.5)*.15;signG.rotation.x=my*.3;
+    beams[0].rotation.z=-.35+Math.sin(t*.8)*.3;beams[1].rotation.z=.35+Math.sin(t*.8+2)*.3;
+    floors.forEach((f,i)=>{f.rotation.y=i*.11+Math.sin(t*.6+i*.25)*.35});tower.rotation.y=t*.12;
+    const a=pg.attributes.position.array;for(let i=1;i
+10)a[i]=-30}pg.attributes.position.needsUpdate=true;
+    const camY=.6-sp*24;
+    C.position.x+=(mx*1.2-C.position.x)*.05;C.position.y=camY-my*.6;C.lookAt(0,camY,0);
+    R.render(S,C);if(!still)requestAnimationFrame(frame);
+  }
+  frame();ok=true;
+}}catch(err){ok=false}
+if(!ok)document.body.classList.add('no3d');
+}

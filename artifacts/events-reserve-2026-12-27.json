@@ -1,0 +1,102 @@
+[
+  {
+    "source_url": "https://www.threads.com/@quietartist.studio/post/DhYAZKQHlTN",
+    "title": "Январское расписание Quiet Artist",
+    "reason": "Резерв пользователя: язык мастер-классов не подтверждён; адрес YORI для 19 января требует проверки.",
+    "default_venue": "SoDaze Studio",
+    "default_address": "Slezská 2125/140",
+    "lang": "und",
+    "sessions": [
+      {
+        "title": "Кинцуги и чай",
+        "date": "2027-01-05 18:00",
+        "price_range": [
+          1620,
+          1800
+        ],
+        "venue": null
+      },
+      {
+        "title": "Кинцуги и чай",
+        "date": "2027-01-16 12:00",
+        "price_range": [
+          1620,
+          1800
+        ],
+        "venue": null
+      },
+      {
+        "title": "Кинцуги и свеча",
+        "date": "2027-01-09 12:00",
+        "price_range": [
+          1620,
+          1800
+        ],
+        "venue": null
+      },
+      {
+        "title": "Кинцуги и свеча",
+        "date": "2027-01-19 18:00",
+        "price_range": [
+          1620,
+          1800
+        ],
+        "venue": "YORI"
+      },
+      {
+        "title": "Японские лампы",
+        "date": "2027-01-14 18:00",
+        "price_range": [
+          1440,
+          1600
+        ],
+        "venue": null
+      },
+      {
+        "title": "Японские лампы",
+        "date": "2027-01-24 11:00",
+        "price_range": [
+          1440,
+          1600
+        ],
+        "venue": null
+      },
+      {
+        "title": "Тиффани — за двоих",
+        "date": "2027-01-23 11:00",
+        "price_range": [
+          2500,
+          2500
+        ],
+        "venue": null
+      },
+      {
+        "title": "Мозаика",
+        "date": "2027-01-27 18:00",
+        "price_range": [
+          1520,
+          1690
+        ],
+        "venue": null
+      },
+      {
+        "title": "Резьба",
+        "date": "2027-01-30 11:00",
+        "price_range": [
+          1990,
+          1990
+        ],
+        "venue": null
+      },
+      {
+        "title": "Кинусайга",
+        "date": "2027-01-31 11:00",
+        "price_range": [
+          1590,
+          1590
+        ],
+        "venue": null
+      }
+    ]
+  }
+]

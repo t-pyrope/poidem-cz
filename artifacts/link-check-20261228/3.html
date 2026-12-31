@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="favicon.png">
+<title>ARTME Studio Brno</title>
+<style>
+/* Базовые стили */
+html { scroll-behavior: smooth; }
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #e8e8e8;
+    color: #080f2e;
+    text-align: center;
+}
+
+/* Хедер */
+header {
+    background: url('header-image.png') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #f5e8df;
+    min-height: 40vh;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+/* Навигация */
+.text-nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-weight: 700;
+    position: sticky; 
+    top: 0; 
+    background:white;
+    padding: 10px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+.text-nav a {
+    text-decoration: none;
+    font-weight: 500;
+    color: #110a38;
+    transition: color 0.3s;
+}
+.text-nav a:hover { color: #415463; }
+
+/* Контент */
+.content {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+/* Карточки мастер-классов и курсов */
+.workshop, .course {
+    background-color: #ebe9e6;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    text-align: center;
+}
+.workshop img, .course img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover; /* предотвращает растяжение */
+    border-radius: 70%;
+    margin-bottom: 12px;
+    flex-shrink: 0;
+}
+.workshop h3, .course h3 { margin: 10px 0; color: #110a38; }
+.price {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 10px 0;
+    color: #33384a;
+}
+
+/* Кнопки */
+.btn {
+    display: inline-block;
+    background-color: #65939e;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+.btn:hover { background-color: #75b3c7; }
+
+/* Футер */
+footer {
+    margin-top: 30px;
+    padding: 20px;
+    background: #77b2bf;
+    border-top: 2px solid #ddd;
+}
+
+/* Контактная карточка */
+.contact-card {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 30px;
+  border: 2px solid #e8e8e8;
+  border-radius: 18px;
+  background: #fafafa;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  line-height: 1.5;
+}
+.contact-card h2 { margin-bottom: 20px; font-size: 20px; }
+.contact-item { margin: 15px 0; font-size: 15px; }
+.contact-item img {
+  width: 20px;
+  object-fit: cover;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+.contact-item a {
+  text-decoration: none;
+  color: #333;
+}
+.contact-item a:hover { text-decoration: underline; }
+
+/* About section */
+.about-section {
+    background-color: #f8f8f8;
+    padding: 50px 20px;
+    border-radius: 12px;
+    margin: 40px auto;
+    max-width: 900px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    text-align: center;
+}
+.about-section h1 { font-size: 36px; color: #161445; margin-bottom: 10px; }
+.about-section .subtitle { font-size: 20px; color: #608c91; margin-bottom: 25px; font-weight: 500; }
+.about-section p { font-size: 16px; line-height: 1.7; color: #161445; margin-bottom: 18px; }
+
+/* Reviews section */
+.reviews-section { max-width: 900px; margin: 80px auto; text-align: center; font-family: 'Poppins', sans-serif; }
+.reviews-section h2 { font-size: 28px; margin-bottom: 20px; }
+.reviews-section p { margin-bottom: 30px; font-size: 18px; }
+
+/* Медиа */
+@media (max-width: 768px) {
+    header { min-height: 25vh; padding: 25px 15px; }
+    .logo-artme { font-size: 60px; letter-spacing: 5px; }
+    .logo-brno { font-size: 18px; letter-spacing: 3px; }
+    .logo-sub { font-size: 16px; }
+}
+</style>
+</head>
+
+<body>
+<header>
+    <div class="logo-sub"></div>
+</header>
+
+<div class="text-nav">
+    <a href="#workshops">🎨Workshops</a>
+    <a href="#courses">🖌️Courses</a>
+    <a href="blog-en.html">✍️Blog</a>
+    <a href="#contact">🌍Contact</a>
+</div>
+
+<!-- About -->
+<section id="about-studio" class="content about-section">
+    <h1>Your Creative Studio in Brno</h1>
+    <h2 class="subtitle">Workshops, Parties, and Creative Celebrations for Everyone</h2>
+    <p>ARTME Brno is a creative studio located in a multicultural center "Brusinka", welcoming locals, expats, and international visitors. 
+        We offer hands-on workshops in alcohol ink, fluid art, resin, Jesmonite, candle making, and vitrail painting. 
+        Each session is designed to be fun and inspiring. You’ll leave with a unique artwork created by your own hands.</p>
+    <p>We also host creative parties and celebrations for adults and children — including birthdays, bachelor and bachelorette parties, and team-building events. 
+        Our team helps you choose the perfect workshop to make your event engaging.</p>
+</section>
+<!-- ====== YULIA GLASS CARD ====== -->
+<div class="yulia-wrap" style="margin: 40px auto;">
+  <div class="yulia-card" id="yuliaCard">
+    <img src="yulia.jpg" alt="ARTME Studio Brno" class="yulia-photo">
+
+    <div class="yulia-overlay">
+      <div class="yulia-preview">
+        HELLO, MY NAME IS JULIA. Yes, you’re probably wondering… why is my face on this website? Well…
+      </div>
+    </div>
+  </div>
+
+  <!-- POPUP -->
+  <div class="yulia-popup" id="yuliaPopup">
+    <div class="yulia-popup-inner">
+      <button class="yulia-close" id="yuliaClose">×</button>
+
+      <h2>Welcome to my cozy Art-Studio in the heart of Brno!</h2>
+      <p>I’ve been running hands-on creative workshops for over six years, teaching both adults and children. From fun fluid acrylic painting to epoxy resin creations and eco-friendly Jesmonite crafts, I make sure every session is inspiring, relaxed, and full of laughter.
+       We also host creative parties, birthdays, and special events, turning any gathering into a colorful and memorable experience. And here’s a little secret — I speak five languages! That means I can guide your “wow” workshop in Russian, Ukrainian, English, Czech, or Hebrew — making it easy for everyone to join in the fun.
+      </p>
+      <p>
+       No boring lectures, no “find yourself” clichés — just good vibes, music, laughter, and the joy of creating something you’ll take home. Whether you’re with friends, family, or planning a special gift, you’ll leave with something truly unique… and probably a smile on your face too.
+      </p>
+
+      <a href="/workshops" class="yulia-btn">Chose your workshop</a>
+    </div>
+  </div>
+</div>
+
+<!-- ====== YULIA CARD STYLES ====== -->
+<style>
+.yulia-wrap{position:relative;width:320px;margin:40px auto;}
+.yulia-card{position:relative;height:380px;border-radius:28px;overflow:hidden;cursor:pointer;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.8,.2,1), box-shadow .6s;animation:floatCard 6s ease-in-out infinite;box-shadow:0 20px 50px rgba(0,0,0,.25);}
+@keyframes floatCard{0%,100%{ transform: translateY(0px); }50%{ transform: translateY(-12px); }}
+.yulia-card:hover{transform: scale(1.03) rotateX(2deg) rotateY(-2deg);box-shadow:0 30px 70px rgba(0,0,0,.35);}
+.yulia-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.yulia-overlay{
+  position:absolute;
+  inset:0;
+  display:flex;
+  align-items:flex-end;
+  padding:22px;
+  background: linear-gradient(to top, rgba(0,0,0,0.4), rgba(0,0,0,0.05)); /* чуть меньше тёмного */
+  /* убрали backdrop-filter: blur(6px); чтобы фото было чётким */
+}
+.yulia-preview{color:#fff;font-size:18px;font-weight:600;line-height:1.4;opacity:0;transform: translateY(15px);transition: all .6s ease;}
+.yulia-card:hover .yulia-preview{opacity:1;transform: translateY(0);}
+.yulia-popup{position: fixed; inset:0; display:flex; align-items:center; justify-content:center; background: rgba(0,0,0,.45); backdrop-filter: blur(4px); opacity:0; pointer-events:none; transition: opacity .35s ease; z-index:9999;}
+.yulia-popup.show{opacity:1;pointer-events:auto;}
+.yulia-popup-inner{width:520px;max-width:92%;background:#fff;border-radius:24px;padding:40px 36px;box-shadow:0 40px 100px rgba(0,0,0,.35);transform: translateY(40px) scale(.95);transition: all .45s cubic-bezier(.2,.8,.2,1);position:relative;}
+.yulia-popup.show .yulia-popup-inner{transform: translateY(0) scale(1);}
+.yulia-close{position:absolute;top:14px;right:18px;font-size:26px;border:none;background:none;cursor:pointer;}
+.yulia-btn{display:inline-block;margin-top:18px;padding:12px 22px;border-radius:10px;background:#8fcfca;color:#fff;text-decoration:none;font-weight:600;transition:.3s;}
+.yulia-btn:hover{transform: translateY(-2px);box-shadow:0 10px 25px rgba(0,0,0,.2);}
+</style>
+
+<!-- ====== YULIA CARD JS ====== -->
+<script>
+const yCard = document.getElementById('yuliaCard');
+const yPopup = document.getElementById('yuliaPopup');
+const yClose = document.getElementById('yuliaClose');
+
+yCard.addEventListener('click', () => { yPopup.classList.add('show'); });
+yClose.addEventListener('click', () => { yPopup.classList.remove('show'); });
+yPopup.addEventListener('click', (e) => { if(e.target === yPopup){ yPopup.classList.remove('show'); } });
+</script>
+
+
+</p> </section> <div id="workshops" class="content"> <article class="workshop" itemscope itemtype="https://schema.org/Event"> <img src="alcohol-ink-icon.png" alt="Alcohol Ink Workshop - abstract painting with alcohol ink" itemprop="image"> <h3 itemprop="name">Alcohol Ink</h3> <p itemprop="description">Alcohol ink art workshop in Brno where you create abstract paintings with flowing color effects. A relaxing creative experience for beginners and art lovers. No drawing skills needed.</p> <p>Duration: <span itemprop="duration">up to 3 hours</span></p> <p>Take your painting home immediately</p> <p>Size 30x20 cm (size change +300 CZK)</p> <p class="price"> Price: <span itemprop="offers" itemscope itemtype="https://schema.org/Offer"> <span itemprop="price">from 900</span> CZK </span> </p> <a href="https://docs.google.com/forms/d/e/1FAIpQLSck9dgTfFJgkBlWK52cjWR77WX-V-O9YQx4jvffpmLApjBt0Q/viewform" class="btn" itemprop="url">Book now</a> </article> <article class="workshop" itemscope itemtype="https://schema.org/Event"> <img src="fluid-art-icon.jpg" alt="Fluid Art Workshop - color mixing and abstract patterns" itemprop="image"> <h3 itemprop="name">Fluid Art</h3> <p itemprop="description">Fluid art (acrylic pouring) workshop in Brno where you create abstract paintings by pouring liquid acrylic paint and watching colors form natural patterns. A calming art experience for beginners, friends and couples.</p> <p>Size 30x40 (possible to change size for extra)</p> <p>Duration: <span itemprop="duration">2 hours</span></p> <p>Painting dries for 72h + varnish coating</p> <p class="price"> Price: <span itemprop="offers" itemscope itemtype="https://schema.org/Offer"> <span itemprop="price"> from 900</span> CZK </span> </p> <a href="https://docs.google.com/forms/d/e/1FAIpQLSck9dgTfFJgkBlWK52cjWR77WX-V-O9YQx4jvffpmLApjBt0Q/viewform" class="btn" itemprop="url">Book now</a> </article> <article class="workshop" itemscope itemtype="https://schema.org/Event"> <img src="resin-art-icon.jpg" alt="Resin Art Workshop - create paintings, decor, coasters" itemprop="image"> <h3 itemprop="name">Resin Art</h3> <p itemprop="description">Epoxy resin art workshop in Brno where you work with resin to create coasters, trays, wall decor and abstract art pieces. A hands-on creative experience for beginners with a large selection of molds and design options..</p> <p>Duration: <span itemprop="duration">2 hours</span></p> <p>Drying time:72 hours</p> <p class="price"> Price: <span itemprop="offers" itemscope itemtype="https://schema.org/Offer"> <span itemprop="price">from 900</span> CZK </span> </p> <a href="https://docs.google.com/forms/d/e/1FAIpQLSck9dgTfFJgkBlWK52cjWR77WX-V-O9YQx4jvffpmLApjBt0Q/viewform" class="btn" itemprop="url">Book now</a> </article> <article class="workshop" itemscope itemtype="https://schema.org/Event"> <img src="jesmonite.avif" alt="Jesmonite Workshop - eco-friendly decorative elements" itemprop="image"> <h3 itemprop="name">Jesmonite</h3> <p itemprop="description">Jesmonite art workshop in Brno where you work with an eco-friendly casting material to create modern decor pieces using a wide selection of molds and forms. A hands-on creative experience for adults, children and beginners. No experience needed.</p> <p>Duration: <span itemprop="duration">up to 2.5 hours</span></p> <p class="top-badge">MOST POPULAR WORKSHOP OF 2025</p> <p class="price"> Price: <span itemprop="offers" itemscope itemtype="https://schema.org/Offer"> <span itemprop="price">900</span> CZK </span> </p> <a href="https://docs.google.com/forms/d/e/1FAIpQLSck9dgTfFJgkBlWK52cjWR77WX-V-O9YQx4jvffpmLApjBt0Q/viewform" class="btn" itemprop="url">Book now</a> </article> <article class="workshop" itemscope itemtype="https://schema.org/Event"> <img src="candle.jpg" alt="Jesmonite Aroma Candle Workshop - create your own candle" itemprop="image"> <h3 itemprop="name">Jesmonite & Scented Candle</h3> <p itemprop="description">Soy wax candle making workshop in Brno where you first create a handmade Jesmonite container and then pour your own scented candle using natural soy wax and essential oils. A unique two-step creative class for adults, children and beginners. No experience needed.</p> <p>Duration: <span itemprop="duration">3 hours</span></p> <p class="price"> Price: <span itemprop="offers" itemscope itemtype="https://schema.org/Offer"> <span itemprop="price">900</span> CZK </span> </p> <a href="https://docs.google.com/forms/d/e/1FAIpQLSck9dgTfFJgkBlWK52cjWR77WX-V-O9YQx4jvffpmLApjBt0Q/viewform" class="btn" itemprop="url">Book now</a> </article> <article class="workshop" itemscope itemtype="https://schema.org/Event"> <img src="seasonal-workshop-icon.jpg" alt="Your own art event" itemprop="image"> <h3 itemprop="name">Vitrail painting</h3> <p itemprop="description">Vitrail (stained glass style) painting workshop in Brno where you decorate glass objects with vibrant colors and outlines to mimic traditional stained-glass art. A fun, hands-on creative experience suitable for adults, children and beginners. No glass cutting skills needed.</p> <p>Duration: <span itemprop="duration">2 hours</span></p> <p class="price"> Price: <span itemprop="offers" itemscope itemtype="https://schema.org/Offer"> <span itemprop="price">from 900</span> CZK </span> </p> <a href="https://docs.google.com/forms/d/e/1FAIpQLSck9dgTfFJgkBlWK52cjWR77WX-V-O9YQx4jvffpmLApjBt0Q/viewform" class="btn" itemprop="url">Book now</a> </article> </article> <div id="courses" class="content"> <div class="course"> <img src="draw-icon.png" alt="Drawing course"> <h3>Drawing & Painting Class for begginers</h3> <p>Step into the world of drawing with our structured beginner drawing course in Brno. Learn essential techniques, understand composition, and create your own artworks under professional guidance in a calm and inspiring studio atmosphere.</p> <p>This art class for beginners is perfect for adults who want to start drawing from scratch or improve their basic skills.</p> <p>Individual sessions or small groups up to 6 people.<p> <a href="https://www.brusinkabrno.cz/vytvarka" class="btn" target="_blank" rel="noopener noreferrer">More info</a> </div> </div> </article> <div id="courses" class="content"> <div class="course"> <img src="balagan.jpg" alt="Art&creative courses for kids"> <h3>Art & creative courses for kids</h3> <p>Looking for fun and creative activities for children in Brno?</p> <p>Saturday, 11:00 – 1 hour</p> <p>Art Class: create, experiment with colors and materials, and let imagination run wild!</p> <p>Monday, 16:30 – 1,5 hours</p> <p>Art-Balagan Club: fun games, crafts, mini-projects, and lots of inspiration!</p> <a href="https://www.instagram.com/artbalagan_brno" class="btn" target="_blank" rel="noopener noreferrer">Our Instagram</a> <a href="https://www.brusinkabrno.cz/vytvarka" class="btn" target="_blank" rel="noopener noreferrer">More info</a> </div> <section class="reviews-section"> <!-- Elfsight Google Reviews | Untitled Google Reviews --> <script src="https://elfsightcdn.com/platform.js" async></script> <div class="elfsight-app-802555cc-5624-4383-b934-a29398a4a408" data-elfsight-app-lazy></div> </section> <footer> <div id="contact" class="contact-card"> <h2>Contact ArtMe Studio</h2> <div class="contact-item"> <img src="instagram-icon.png" alt="ArtMe Brno Instagram"> <a href="https://instagram.com/artme_brno" target="_blank"> Follow us on Instagram </a> </div> <div class="contact-item"> 📍 <a href="https://g.page/artme-brno?share" target="_blank"> Konečného náměstí 2, Brno </a> </div> <div class="contact-item"> 📧 <a href="mailto:REVERSEEYOU@gmail.com"> REVERSEEYOU@gmail.com </a> </div> <div class="contact-item"> 📞 +420 777 927 737 </div> </div> </footer> <script type="application/ld+json"> { "@context": "https://schema.org", "@type": "ArtGallery", "name": "ARTME", "address": { "@type": "PostalAddress", "addressLocality": "Brno", "addressCountry": "CZ" }, "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5", "reviewCount": "9" } } </script> </body> </html>

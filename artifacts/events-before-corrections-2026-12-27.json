@@ -1,0 +1,39 @@
+{
+  "event": {
+    "id": "19c52a0c-a7ec-496b-a4fc-131c78487426",
+    "title": "Квиз «Советское кино»",
+    "link": "https://livenout.com/ru/event-details/kviz-sovetskoe-kino",
+    "date": "2027-01-14T18:00:00.000Z",
+    "created_at": "2026-12-17T08:05:26.599Z",
+    "tags": [
+      "quiz"
+    ],
+    "organization": null,
+    "address": "Świętokrzyska 18, Warszawa",
+    "lang": "ru",
+    "organizer": null,
+    "description": "Игра пройдёт в CHILLIN Party House.",
+    "slug": "WutJXsrx",
+    "city": "warsaw",
+    "summary": "Тематический квиз «Советское кино» на русском языке.",
+    "participation_info": "Стоимость участия — 40 PLN.",
+    "source_url": "https://livenout.com/ru/event-details/kviz-sovetskoe-kino",
+    "source_checked_at": null,
+    "venue_name": "CHILLIN Party House",
+    "latitude": null,
+    "longitude": null,
+    "performer": null,
+    "end_date": null,
+    "image_url": null,
+    "organizer_url": null,
+    "event_status": "EventScheduled",
+    "local_date": "2027-01-14 19:00:00",
+    "local_end_date": null
+  },
+  "prices": [
+    {
+      "label": "",
+      "amount": 40
+    }
+  ]
+}

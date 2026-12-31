@@ -1,0 +1,771 @@
+{
+  "added": [
+    {
+      "id": "0d144f0e-a563-4942-9a1c-eb36c94c045f",
+      "slug": "UB49paWr",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2027-01-03 11:00",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/UB49paWr"
+    },
+    {
+      "id": "c73ecbb9-32e0-4486-a9fd-2aaccbab5dca",
+      "slug": "sgw7vZ-m",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-03 12:40",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/sgw7vZ-m"
+    },
+    {
+      "id": "ccc81041-8d08-46f6-9448-7dd7ba89a591",
+      "slug": "_e1DGOzX",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2027-01-03 13:50",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/_e1DGOzX"
+    },
+    {
+      "id": "1f513afd-775d-4ed4-a07e-782d188383bf",
+      "slug": "REEVDgkc",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-03 15:50",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/REEVDgkc"
+    },
+    {
+      "id": "77f23411-9ec4-47a7-b286-2e35179c1a14",
+      "slug": "ik49Cnx0",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2027-01-03 16:00",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/ik49Cnx0"
+    },
+    {
+      "id": "a5cd702e-9b67-4c3d-877d-eb22252a089a",
+      "slug": "qSVhIgT8",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2027-01-03 20:00",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/qSVhIgT8"
+    },
+    {
+      "id": "50bf8bdd-c711-4283-b6f7-b109575b8317",
+      "slug": "nYak9UkN",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-03 21:30",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/nYak9UkN"
+    },
+    {
+      "id": "b6050666-a3e6-432c-825d-c388460496cb",
+      "slug": "q1eMK9f4",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-04 12:40",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/q1eMK9f4"
+    },
+    {
+      "id": "bdc6f24a-c3cf-410c-9539-cb0a93aa48ec",
+      "slug": "wcZB-7l3",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2027-01-04 14:00",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/wcZB-7l3"
+    },
+    {
+      "id": "17f39e58-88b5-4c2c-94bc-391418f5db7d",
+      "slug": "S3E3_LB-",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-04 15:50",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/S3E3_LB-"
+    },
+    {
+      "id": "cf66ba25-12f7-4ace-a64f-5093059d45c6",
+      "slug": "-P0Ja6cX",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2027-01-04 16:00",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/-P0Ja6cX"
+    },
+    {
+      "id": "5f003e53-c790-45aa-90ed-81e568e8bd0c",
+      "slug": "fGMwjqrR",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-04 22:00",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/fGMwjqrR"
+    },
+    {
+      "id": "8d6f37bc-c526-4bad-8677-bf01670f5400",
+      "slug": "evR8YCA1",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-05 12:40",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/evR8YCA1"
+    },
+    {
+      "id": "67693597-3b8e-40ca-a962-2859b0edd930",
+      "slug": "Fu7BMDPJ",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2027-01-05 14:00",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/Fu7BMDPJ"
+    },
+    {
+      "id": "20d9f60b-8edd-43c1-ab53-e153aec3f022",
+      "slug": "G9bDgzov",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-05 15:50",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/G9bDgzov"
+    },
+    {
+      "id": "39d6ffc0-013e-4428-ba80-5a5640883d8c",
+      "slug": "-Xns-5cq",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2027-01-05 16:00",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/-Xns-5cq"
+    },
+    {
+      "id": "c86b2c0d-898e-4ee9-878c-8a6fec8c7260",
+      "slug": "CSrqKDDv",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-05 22:00",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/CSrqKDDv"
+    },
+    {
+      "id": "638ef9b3-7b4d-45c0-8648-59ccbda439e0",
+      "slug": "3845_fIM",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-06 12:40",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/3845_fIM"
+    },
+    {
+      "id": "6b10a7e9-6248-49a1-9bda-050e2acc6a78",
+      "slug": "WzTY-4hZ",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-06 15:50",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/WzTY-4hZ"
+    },
+    {
+      "id": "45537171-e032-4db0-b9ef-438e9c7054bc",
+      "slug": "1BE6p2Cv",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2027-01-06 16:00",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/1BE6p2Cv"
+    },
+    {
+      "id": "744dcd54-4ca7-457b-af26-74084164fdca",
+      "slug": "S5QzC2FX",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-06 22:00",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/S5QzC2FX"
+    },
+    {
+      "id": "9252b79a-b62f-4b38-b916-bcbbae6ebe4a",
+      "slug": "Tsc2v9Fk",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-03 14:20",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/Tsc2v9Fk"
+    },
+    {
+      "id": "e85c7ca0-ff6c-4af4-af66-98616bf9fed4",
+      "slug": "0JcYrzuE",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2027-01-03 17:30",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/0JcYrzuE"
+    },
+    {
+      "id": "833eb5f8-746c-4075-a877-3dda0db9b9a1",
+      "slug": "jDEk3hz5",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-03 17:30",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/jDEk3hz5"
+    },
+    {
+      "id": "8f65ba66-ba43-40f9-b8eb-edc9f3e5df3f",
+      "slug": "J3I7_OFe",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2027-01-03 20:10",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/J3I7_OFe"
+    },
+    {
+      "id": "dff94c37-14a5-4e66-a643-ca90f38eab73",
+      "slug": "pzoNyhZl",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-04 14:20",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/pzoNyhZl"
+    },
+    {
+      "id": "71b47b65-b71d-4507-a204-802eba6b6e2e",
+      "slug": "SWTRok3q",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2027-01-04 17:30",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/SWTRok3q"
+    },
+    {
+      "id": "2ef48935-6e2b-48e2-bcce-b72847b035a3",
+      "slug": "TyMECNpY",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-04 17:30",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/TyMECNpY"
+    },
+    {
+      "id": "5b2ec64e-16ad-44cd-9fb5-f15967d64ff7",
+      "slug": "BezLaGWU",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2027-01-04 20:10",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/BezLaGWU"
+    },
+    {
+      "id": "2bc52e1c-da80-4068-842b-eb80065272df",
+      "slug": "UpHrQCHw",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-05 14:20",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/UpHrQCHw"
+    },
+    {
+      "id": "d9f6c155-bd76-4fb3-b2ed-727563588575",
+      "slug": "WDkqDxNW",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2027-01-05 17:30",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/WDkqDxNW"
+    },
+    {
+      "id": "a0f74180-e53b-4c36-8041-00fe88d40881",
+      "slug": "QPJ9pYX7",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-05 17:30",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/QPJ9pYX7"
+    },
+    {
+      "id": "3201c4eb-613d-4d27-aab3-4fd6339664fa",
+      "slug": "3l66Bg6e",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2027-01-05 20:10",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/3l66Bg6e"
+    },
+    {
+      "id": "43295b00-b603-4417-b1d3-f976657989f6",
+      "slug": "-zIZ8FRN",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-06 14:20",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/-zIZ8FRN"
+    },
+    {
+      "id": "a9b6ee52-d366-4094-918b-13e7abc23d5e",
+      "slug": "31LDUWuQ",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2027-01-06 17:30",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/31LDUWuQ"
+    },
+    {
+      "id": "e4710563-8479-4d69-916c-f285ea301d2a",
+      "slug": "GYSZcH89",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-06 17:30",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/GYSZcH89"
+    },
+    {
+      "id": "aff79ba0-7226-4389-8300-a706cf2b456b",
+      "slug": "bQaZHPP6",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2027-01-06 20:10",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/bQaZHPP6"
+    },
+    {
+      "id": "4ba6b9b4-d56f-421a-b6b8-60ad5bd9fbfe",
+      "slug": "0B7rwHT8",
+      "title": "Семейные праздники",
+      "city": "brno",
+      "date": "2026-12-30 17:30",
+      "address": "Mečová 2",
+      "url": "https://poidem.cz/events/0B7rwHT8"
+    },
+    {
+      "id": "06f57a29-5a68-4335-a5c1-1153e7014ba5",
+      "slug": "qd8RW2RC",
+      "title": "Мстители: Судный день",
+      "city": "bratislava",
+      "date": "2026-12-30 16:50",
+      "address": "Einsteinova 20",
+      "url": "https://poidem.cz/events/qd8RW2RC"
+    },
+    {
+      "id": "6f7a5551-66e6-4caf-9c9e-2fa1a07980f4",
+      "slug": "8OQb0JaX",
+      "title": "Дюна: часть третья",
+      "city": "bratislava",
+      "date": "2026-12-30 20:00",
+      "address": "Einsteinova 20",
+      "url": "https://poidem.cz/events/8OQb0JaX"
+    },
+    {
+      "id": "875a6fb3-1055-406b-8744-391b4b04ca72",
+      "slug": "I7Che8wV",
+      "title": "Мстители: Судный день",
+      "city": "bratislava",
+      "date": "2027-01-01 14:00",
+      "address": "Einsteinova 20",
+      "url": "https://poidem.cz/events/I7Che8wV"
+    },
+    {
+      "id": "074f49f1-196d-4dc7-81f6-dca5e74d048f",
+      "slug": "YlrtUeSx",
+      "title": "Дюна: часть третья",
+      "city": "bratislava",
+      "date": "2027-01-01 17:10",
+      "address": "Einsteinova 20",
+      "url": "https://poidem.cz/events/YlrtUeSx"
+    },
+    {
+      "id": "ea3f8f6b-22f5-435b-abce-3e1cb073e52d",
+      "slug": "Cy3v785V",
+      "title": "Мстители: Судный день",
+      "city": "bratislava",
+      "date": "2027-01-02 15:40",
+      "address": "Einsteinova 20",
+      "url": "https://poidem.cz/events/Cy3v785V"
+    },
+    {
+      "id": "905d7114-ad84-4d4f-8470-efa1f2117518",
+      "slug": "lhbOScHo",
+      "title": "Мстители: Судный день",
+      "city": "bratislava",
+      "date": "2027-01-03 13:40",
+      "address": "Einsteinova 20",
+      "url": "https://poidem.cz/events/lhbOScHo"
+    },
+    {
+      "id": "fb8743d6-f1e0-4383-87ab-85df499bdd5a",
+      "slug": "SoFFsgw5",
+      "title": "Дюна: часть третья",
+      "city": "bratislava",
+      "date": "2027-01-03 16:50",
+      "address": "Einsteinova 20",
+      "url": "https://poidem.cz/events/SoFFsgw5"
+    },
+    {
+      "id": "270ff588-5b8c-4e0e-916d-c6350295b258",
+      "slug": "aU5kTbi-",
+      "title": "Мстители: Судный день",
+      "city": "bratislava",
+      "date": "2027-01-04 13:40",
+      "address": "Einsteinova 20",
+      "url": "https://poidem.cz/events/aU5kTbi-"
+    },
+    {
+      "id": "af0546f1-eaea-49bf-b7c2-80b1b3de8442",
+      "slug": "VHzGNS4B",
+      "title": "Дюна: часть третья",
+      "city": "bratislava",
+      "date": "2027-01-04 16:50",
+      "address": "Einsteinova 20",
+      "url": "https://poidem.cz/events/VHzGNS4B"
+    },
+    {
+      "id": "d6d68b4f-8b2b-4048-87f7-04b377501baa",
+      "slug": "eSPcAAbT",
+      "title": "Мстители: Судный день",
+      "city": "bratislava",
+      "date": "2027-01-05 13:40",
+      "address": "Einsteinova 20",
+      "url": "https://poidem.cz/events/eSPcAAbT"
+    },
+    {
+      "id": "ca26d1b9-dccb-405b-8ec7-9980697783c0",
+      "slug": "Q2l73Seo",
+      "title": "Дюна: часть третья",
+      "city": "bratislava",
+      "date": "2027-01-05 16:50",
+      "address": "Einsteinova 20",
+      "url": "https://poidem.cz/events/Q2l73Seo"
+    },
+    {
+      "id": "3a58f0f9-722e-44b3-9bc8-3717dfd15143",
+      "slug": "unZ7S0US",
+      "title": "Мстители: Судный день",
+      "city": "bratislava",
+      "date": "2027-01-06 13:40",
+      "address": "Einsteinova 20",
+      "url": "https://poidem.cz/events/unZ7S0US"
+    },
+    {
+      "id": "20190a1e-4095-43de-ac30-82cba304aec5",
+      "slug": "lZye096p",
+      "title": "Дюна: часть третья",
+      "city": "bratislava",
+      "date": "2027-01-06 16:50",
+      "address": "Einsteinova 20",
+      "url": "https://poidem.cz/events/lZye096p"
+    },
+    {
+      "id": "e2e3cf06-4c24-432a-9d20-f87556d8a52a",
+      "slug": "mvwReO1B",
+      "title": "Мстители: Судный день",
+      "city": "bratislava",
+      "date": "2026-12-30 19:10",
+      "address": "Vajnorská 100",
+      "url": "https://poidem.cz/events/mvwReO1B"
+    },
+    {
+      "id": "3a829a65-fa6d-460d-bbf1-6927ec7c741a",
+      "slug": "vCphbM_l",
+      "title": "Дюна: часть третья",
+      "city": "bratislava",
+      "date": "2026-12-30 19:50",
+      "address": "Vajnorská 100",
+      "url": "https://poidem.cz/events/vCphbM_l"
+    },
+    {
+      "id": "53bf937f-e078-4f3c-9989-7272690d80c4",
+      "slug": "CGCT08L8",
+      "title": "Мстители: Судный день",
+      "city": "bratislava",
+      "date": "2027-01-01 20:10",
+      "address": "Vajnorská 100",
+      "url": "https://poidem.cz/events/CGCT08L8"
+    },
+    {
+      "id": "3dbb5549-ff4d-469f-9d0f-3f058a6c76ca",
+      "slug": "Ot9dpPaY",
+      "title": "Мстители: Судный день",
+      "city": "bratislava",
+      "date": "2027-01-03 20:00",
+      "address": "Vajnorská 100",
+      "url": "https://poidem.cz/events/Ot9dpPaY"
+    },
+    {
+      "id": "d4142c50-b298-4600-8aad-1c6efe52be44",
+      "slug": "T7mdTNQi",
+      "title": "Дюна: часть третья",
+      "city": "bratislava",
+      "date": "2027-01-04 17:10",
+      "address": "Vajnorská 100",
+      "url": "https://poidem.cz/events/T7mdTNQi"
+    },
+    {
+      "id": "97fb8ae5-5e72-4fb7-8ecb-9080435abc68",
+      "slug": "3EOiv07p",
+      "title": "Мстители: Судный день",
+      "city": "bratislava",
+      "date": "2027-01-04 20:10",
+      "address": "Vajnorská 100",
+      "url": "https://poidem.cz/events/3EOiv07p"
+    },
+    {
+      "id": "e47f806e-b7c7-43a1-8595-1afd6d5e66a5",
+      "slug": "x-fiafno",
+      "title": "Дюна: часть третья",
+      "city": "bratislava",
+      "date": "2027-01-05 17:10",
+      "address": "Vajnorská 100",
+      "url": "https://poidem.cz/events/x-fiafno"
+    },
+    {
+      "id": "fdd7afaa-a864-450a-9acd-d250e2d2bdc1",
+      "slug": "bwaBwDwY",
+      "title": "Мстители: Судный день",
+      "city": "bratislava",
+      "date": "2027-01-05 20:10",
+      "address": "Vajnorská 100",
+      "url": "https://poidem.cz/events/bwaBwDwY"
+    },
+    {
+      "id": "a45b0c1a-5d4d-4b66-aaf6-763e44a77dfd",
+      "slug": "Ayuaja9V",
+      "title": "Дюна: часть третья",
+      "city": "bratislava",
+      "date": "2027-01-06 17:10",
+      "address": "Vajnorská 100",
+      "url": "https://poidem.cz/events/Ayuaja9V"
+    },
+    {
+      "id": "ef1cb572-22fc-4b6d-ad34-a20b6dbd7398",
+      "slug": "-A--nHzu",
+      "title": "Мстители: Судный день",
+      "city": "bratislava",
+      "date": "2027-01-06 20:10",
+      "address": "Vajnorská 100",
+      "url": "https://poidem.cz/events/-A--nHzu"
+    },
+    {
+      "id": "3c84e1db-0db4-48f6-814f-c22c3b40a73c",
+      "slug": "03KbiwBc",
+      "title": "Angry Birds 3",
+      "city": "warsaw",
+      "date": "2027-01-08 16:10",
+      "address": "al. Jana Pawła II 82",
+      "url": "https://poidem.cz/events/03KbiwBc"
+    },
+    {
+      "id": "6f4bbe56-436b-4124-8edf-71378b285dc6",
+      "slug": "hd6HkY9o",
+      "title": "Werwulf",
+      "city": "warsaw",
+      "date": "2027-01-08 18:30",
+      "address": "al. Jana Pawła II 82",
+      "url": "https://poidem.cz/events/hd6HkY9o"
+    },
+    {
+      "id": "67d7d1bc-babf-410f-92fa-2e80c3b06407",
+      "slug": "kPaUvedd",
+      "title": "Angry Birds 3",
+      "city": "warsaw",
+      "date": "2027-01-09 16:10",
+      "address": "al. Jana Pawła II 82",
+      "url": "https://poidem.cz/events/kPaUvedd"
+    },
+    {
+      "id": "33fbd655-e79e-4c22-9ad6-18ca4c6d5c5c",
+      "slug": "VoKGMLKN",
+      "title": "Werwulf",
+      "city": "warsaw",
+      "date": "2027-01-09 18:30",
+      "address": "al. Jana Pawła II 82",
+      "url": "https://poidem.cz/events/VoKGMLKN"
+    },
+    {
+      "id": "0675260e-5e58-47cc-8946-be3b8a6a36cc",
+      "slug": "cn9khzts",
+      "title": "Angry Birds 3",
+      "city": "warsaw",
+      "date": "2027-01-10 16:10",
+      "address": "al. Jana Pawła II 82",
+      "url": "https://poidem.cz/events/cn9khzts"
+    },
+    {
+      "id": "7623c0b5-6aba-4223-8440-0e2e199d6f6d",
+      "slug": "Z3HYgoRC",
+      "title": "Werwulf",
+      "city": "warsaw",
+      "date": "2027-01-10 18:30",
+      "address": "al. Jana Pawła II 82",
+      "url": "https://poidem.cz/events/Z3HYgoRC"
+    },
+    {
+      "id": "027684da-599a-4dd6-b293-744680ee309f",
+      "slug": "-gd82ZXm",
+      "title": "Angry Birds 3",
+      "city": "warsaw",
+      "date": "2027-01-08 16:00",
+      "address": "Światowida 17",
+      "url": "https://poidem.cz/events/-gd82ZXm"
+    },
+    {
+      "id": "401763c3-59e2-439e-9d13-e0cf1d9fb253",
+      "slug": "vBF0kh_d",
+      "title": "Werwulf",
+      "city": "warsaw",
+      "date": "2027-01-08 18:20",
+      "address": "Światowida 17",
+      "url": "https://poidem.cz/events/vBF0kh_d"
+    },
+    {
+      "id": "a583b289-4813-4027-8585-e3630b1c3a7e",
+      "slug": "HJoSzn7Q",
+      "title": "Angry Birds 3",
+      "city": "warsaw",
+      "date": "2027-01-09 16:00",
+      "address": "Światowida 17",
+      "url": "https://poidem.cz/events/HJoSzn7Q"
+    },
+    {
+      "id": "dc32ef72-141c-4b0c-a090-293b8746e224",
+      "slug": "h5dGhUs9",
+      "title": "Werwulf",
+      "city": "warsaw",
+      "date": "2027-01-09 18:20",
+      "address": "Światowida 17",
+      "url": "https://poidem.cz/events/h5dGhUs9"
+    },
+    {
+      "id": "feac9cc8-d832-41f9-b878-61b0bcd5a0e5",
+      "slug": "32Vwav9r",
+      "title": "Angry Birds 3",
+      "city": "warsaw",
+      "date": "2027-01-10 16:00",
+      "address": "Światowida 17",
+      "url": "https://poidem.cz/events/32Vwav9r"
+    },
+    {
+      "id": "e8eec0b0-2576-4321-86a4-eebc3937e677",
+      "slug": "Jmtzyh_u",
+      "title": "Werwulf",
+      "city": "warsaw",
+      "date": "2027-01-10 18:20",
+      "address": "Światowida 17",
+      "url": "https://poidem.cz/events/Jmtzyh_u"
+    },
+    {
+      "id": "e90109b3-6a62-4ccc-8753-f05af9afdc98",
+      "slug": "BCZ7qQsF",
+      "title": "Angry Birds 3",
+      "city": "warsaw",
+      "date": "2027-01-08 15:30",
+      "address": "Wołoska 12",
+      "url": "https://poidem.cz/events/BCZ7qQsF"
+    },
+    {
+      "id": "5b02d1d8-1f96-4760-a479-3408d7a51d79",
+      "slug": "SNCx_vjM",
+      "title": "Werwulf",
+      "city": "warsaw",
+      "date": "2027-01-08 17:50",
+      "address": "Wołoska 12",
+      "url": "https://poidem.cz/events/SNCx_vjM"
+    },
+    {
+      "id": "4d42c789-5367-4dbe-acfb-91af92f3c8e9",
+      "slug": "lcYu8SBN",
+      "title": "Angry Birds 3",
+      "city": "warsaw",
+      "date": "2027-01-09 15:30",
+      "address": "Wołoska 12",
+      "url": "https://poidem.cz/events/lcYu8SBN"
+    },
+    {
+      "id": "90d10fd8-db3b-4026-90d3-ae86a9792df4",
+      "slug": "pi2_J3Cs",
+      "title": "Werwulf",
+      "city": "warsaw",
+      "date": "2027-01-09 17:50",
+      "address": "Wołoska 12",
+      "url": "https://poidem.cz/events/pi2_J3Cs"
+    },
+    {
+      "id": "cc6dec02-88ab-4c47-9fca-aeae4eda8fac",
+      "slug": "Xp9zvGhb",
+      "title": "Angry Birds 3",
+      "city": "warsaw",
+      "date": "2027-01-10 15:30",
+      "address": "Wołoska 12",
+      "url": "https://poidem.cz/events/Xp9zvGhb"
+    },
+    {
+      "id": "9f998e15-8183-4f92-8acd-5e47d0ccbafa",
+      "slug": "1e5H4OYM",
+      "title": "Werwulf",
+      "city": "warsaw",
+      "date": "2027-01-10 17:50",
+      "address": "Wołoska 12",
+      "url": "https://poidem.cz/events/1e5H4OYM"
+    },
+    {
+      "id": "5bc79198-9f4b-4f44-aafa-c0550c1954b6",
+      "slug": "eAJBsuwc",
+      "title": "Старый Новый год",
+      "city": "prague",
+      "date": "2027-01-12 17:00",
+      "address": "Na Zátorce 16",
+      "url": "https://poidem.cz/events/eAJBsuwc"
+    },
+    {
+      "id": "9e9c7894-98e5-4526-a1dc-29a5206760be",
+      "slug": "SPGwf4lv",
+      "title": "Православная литургия на украинском языке",
+      "city": "brno",
+      "date": "2027-01-03 14:00",
+      "address": "Jílkova 1655/74",
+      "url": "https://poidem.cz/events/SPGwf4lv"
+    },
+    {
+      "id": "c01145c1-ce7a-4f1c-9df1-5c1edc1c48d8",
+      "slug": "zq_ApIj8",
+      "title": "Стендап: открытый микрофон",
+      "city": "warsaw",
+      "date": "2027-01-06 19:00",
+      "address": "Żurawia 22",
+      "url": "https://poidem.cz/events/zq_ApIj8"
+    },
+    {
+      "id": "9497215e-092e-47e8-86f5-ed55602d3c06",
+      "slug": "ok9HkJXd",
+      "title": "Вечори на хуторі біля Диканьки — дополнительный показ",
+      "city": "warsaw",
+      "date": "2027-01-17 17:00",
+      "address": "Taśmowa 1",
+      "url": "https://poidem.cz/events/ok9HkJXd"
+    },
+    {
+      "id": "5fe7d68b-ae27-484f-844f-be949426adb6",
+      "slug": "Y3eT8tJy",
+      "title": "THIS MUST BE THE PLACE — творческие мастерские для школьников",
+      "city": "warsaw",
+      "date": "2027-01-21 09:00",
+      "address": "Reja 9",
+      "url": "https://poidem.cz/events/Y3eT8tJy"
+    },
+    {
+      "id": "829e1cbe-b015-48c0-8a8a-521f9cb72281",
+      "slug": "pINTGYBG",
+      "title": "Январский Кубок Варшавы по юмору",
+      "city": "warsaw",
+      "date": "2027-01-30 20:00",
+      "address": "Zielna 39",
+      "url": "https://poidem.cz/events/pINTGYBG"
+    }
+  ],
+  "skipped": [],
+  "corrected": []
+}

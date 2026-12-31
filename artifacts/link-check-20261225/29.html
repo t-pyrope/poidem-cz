@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="description" content="">
+    <meta name="keywords" content="" />
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="copyright" content="Perfect System, s.r.o.">
+    <meta name="author" content="Jaroslav Pribyl, Lukas Hartmann">
+
+    <title>
+ </title>
+
+    <!-- core CSS -->
+    <link href="/Areas/General/Views/Themes/0/css/style-system.css" rel="stylesheet"/>
+<link href="/Areas/General/Views/Themes/0/css/style-customer.css" rel="stylesheet"/>
+
+
+    <script>var dataLayer = dataLayer || []; // Google Tag Manager</script>
+    <script>var languageRFC = "cs-CZ";</script>
+
+    <!--[if lt IE 9]>
+      <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+    <![endif]-->
+
+    <link href="/Areas/General/Views/Themes/0/images/ico/favicon.ico?version=18.0.3.26045" rel="shortcut icon" type="image/x-icon" />
+
+
+    <!-- jquery -->
+    <script src="/Scripts/jquery-3.2.1.min.js"></script>
+<script src="/Scripts/Application/Layout.js"></script>
+
+
+    <!-- bootstrap -->
+    <script src="/Scripts/popper.min.js"></script>
+<script src="/Scripts/bootstrap4.min.js"></script>
+<script src="/Scripts/bootstrap-number-input.js"></script>
+<script src="/Scripts/bootstrap-tabcollapse.js"></script>
+<script src="/Scripts/respond.min.js"></script>
+
+
+    <script src="/Scripts/Application/Common.js?version=18.0.3.26045" type="text/javascript"></script>
+
+
+
+
+    <!-- Custom JS -->
+    <script src="/Scripts/Application/custom.js?version=18.0.3.26045" type="text/javascript"></script>
+
+    <!-- Customer JS -->
+    <script src="/Areas/General/Views/Themes/0/js/customer.js?version=18.0.3.26045" type="text/javascript"></script>
+
+
+    <!--
+    <script>
+        // Define dataLayer and the gtag function.
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+
+        // Default ad_storage to 'denied'.
+        gtag('consent', 'default', {
+            'ad_storage': 'denied'
+        });
+    </script>
+        -->
+    <!-- Google Tag Manager (ID GTM-MNP9ZL pouze pro šablony na centrále bez vlastního GTM) -->
+    <!-- GTM se bere z nastavení přes Model.GTMCode -->
+    <script>
+            (function (w, d, s, l, i) {
+                w[l] = w[l] || [];
+                w[l].push({
+                    'gtm.start': new Date().getTime(),
+                    event: 'gtm.js'
+                });
+                var f = d.getElementsByTagName(s)[0],
+                    j = d.createElement(s),
+                    dl = l != 'dataLayer' ? '&l=' + l : '';
+                j.async = true;
+                j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+                f.parentNode.insertBefore(j, f);
+            })(window, document, 'script', 'dataLayer', '');
+    </script>
+
+    <!-- End Google Tag Manager -->
+    <!--
+    <script>
+        function consentGranted() {
+            gtag('consent', 'update', {
+                'ad_storage': 'granted'
+            });
+            console.log("gtag consentGranted setted");
+        }
+    </script>
+        -->
+
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) (ID GTM-MNP9ZL pouze pro šablony na centrále bez vlastního GTM) -->
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id="
+                height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <form action="ValidatorFor" method="post">
+
+        <input name="PageId" type="hidden" value="message-contentexpired" />
+    </form>
+
+    <!-- helper partial views -->
+    <script type="text/javascript">
+    $(document).ready(function () {
+        $("body").on("click", "#btCookieYes", function () {
+
+            if (typeof consentGranted === 'function') {
+                consentGranted();
+                console.log("GTM consent update granted.");
+            } else {
+                console.log("function consentGranted not exists -> check Site.Master theme file!");
+            }
+
+            var url = $("#cookiesUrlYes").val();
+            $.ajax({
+                type: "POST",
+                url: url,
+                data: $("#frmCookieYes").serialize(),
+                success: function (data) {
+                    $("#divCookiesConfirmation").hide();
+                }
+            });
+        });
+    });
+</script>
+
+<input id="cookiesUrlYes" name="cookiesUrlYes" type="hidden" value="/SERVER/cookies" />        <div id="divCookiesConfirmation" class="fixed">
+            <div id="divCookieConfirmationInner">
+                <span class="cookie__text">
+                    Tato str&#225;nka použ&#237;v&#225; cookies.
+
+                    <a id="cookiesInformation" href="http://cs.wikipedia.org/wiki/HTTP_cookie" target="_blank">V&#237;ce info</a>
+                </span>
+
+<form action="/SERVER/cookies" id="frmCookieYes" method="get">                    <button type="button" class="btn default-btn btn-sm m-0" id="btCookieYes">Souhlas&#237;m</button>
+</form>            </div>
+        </div>
+
+    
+
+    <script>
+/*
+    $(document).ready(function () {
+        var showConfirmUnload = false;
+        var isHall = false;
+        var isCart = false;
+        var isConfirmation = false;
+        var isPayment = false;
+        var seatsSelected = false;
+        var failedRedirect = $("#brwFailedRedirect").val();
+        var backPreventEnabled = true;
+
+        if ($("#frmHallConfig").length) {
+            isHall = true;
+        }
+
+        if ($("#isMCart").length) {
+            isCart = true;
+        }
+
+        if ($("#isConfirmation").length) {
+            isConfirmation = true;
+        }
+
+        if ($("#isPayment").length) {
+            isConfirmation = true;
+        }
+
+        $("a").bind("click", function () {
+            backPreventEnabled = false;
+        });
+
+        $("form").bind("submit", function () {
+            backPreventEnabled = false;
+        });
+
+        $("input[type=submit]").bind("click", function () {
+            backPreventEnabled = false;
+        });
+
+        $("button[type=submit]").bind("click", function () {
+            backPreventEnabled = false;
+        });
+
+
+        $("body").on("click", "button", function () {
+            showConfirmUnload = false;
+        });
+
+        // JP for dynamic content
+        $(document).on("click", 'a', function (event) {
+            backPreventEnabled = false;
+        });
+
+        $(document).on("click", 'button', function (event) {
+            backPreventEnabled = false;
+        });
+
+        $(document).on("click", 'input[type=submit]', function (event) {
+            backPreventEnabled = false;
+        });
+
+        $(document).on("click", 'button[type=submit]', function (event) {
+            backPreventEnabled = false;
+        });
+
+        $(document).on("submit", 'form', function (event) {
+            backPreventEnabled = false;
+        });
+
+        // main functionality
+        if
+        (
+            ((isCart) || (isHall) || (isConfirmation) || (isPayment))
+        ) {
+            history.pushState(null, null, location.href);
+            window.onpopstate = function () {
+
+                if (isHall) {
+                    showConfirmUnload = false;
+                }
+
+                if ((isCart) || (isConfirmation) || (isPayment)) {
+                    showConfirmUnload = true;
+                }
+
+                // must be last!
+                if (!backPreventEnabled) {
+                    showConfirmUnload = false;
+                }
+
+                if (showConfirmUnload) {
+                    var txtDialog = $("#brwBackButtonDialog").val()+ " ...";
+
+                    alert(txtDialog);
+                }
+
+                if (isHall) {
+                    window.location.href = failedRedirect;
+                } else {
+                    history.go(1);
+                } 
+
+            };
+        }
+
+    });
+*/
+</script>
+
+<form action="validatorFor" method="post">
+    <input id="brwBackButtonDialog" name="brwBackButtonDialog" type="hidden" value="Použitím navigačních funkcí v prohlížeči, můžete nepříznivě ovlivnit proces nákupu." />
+    <input id="brwFailedRedirect" name="brwFailedRedirect" type="hidden" value="https://vstupenky.ticbrno.cz" />
+</form>
+
+<!-- modal for delete item -->
+<div class="modal fade" id="backButtonModal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <i class="fas fa-times"></i>
+                </button>
+                <h4 class="modal-title" id="myModalLabel">Varov&#225;n&#237; ...</h4>
+            </div>
+            <div class="modal-body">
+                Použit&#237;m navigačn&#237;ch funkc&#237; v prohl&#237;žeči, můžete nepř&#237;znivě ovlivnit proces n&#225;kupu. ...
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-link btn-sm mr-2" data-dismiss="modal">Zpět</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    <div id="wrapper">
+        <!-- Site Header -->
+        <div class="site-header">
+    <!-- Main Container -->
+    <div class="container-md container-customer py-3">
+        <div class="row align-items-center">
+            <div class="col-12 col-lg-3">
+                <!-- Logo -->
+                <div class="logo">
+                    <a href="https://predprodej.ticbrno.cz/SERVER/standard/Home/Start" class="logo-link d-flex flex-row">
+                        <span class="logo-text text-white">colosseum</span>
+                        <span class="logo-text color-primary ml-2">websale</span>
+                        <img src="/Areas/General/Views/Themes/0/images/ps-logo-white.svg" alt="" class="logo-img">
+                    </a>
+                </div>
+                <!-- Nav Toggler -->
+                <div id="hambBox" class="navbar-toggler hambBox" data-toggle="collapse" data-target="#main-menu">
+                    <div class="hamburger"></div>
+                    <div class="hamburger-text">Hlavní menu</div>
+                </div>
+            </div>
+            <div class="col-12 col-lg-9">
+                <!-- Main menu -->
+                <div id="main-menu" class="navbar-collapse collapse">
+                    <div class="nav justify-content-between justify-content-sm-end align-items-md-center w-100 mt-3 mt-lg-0">
+                        <!-- Login -->
+                        <div class="login login-box">
+                            <!-- User Name -->
+                            <a href="https://predprodej.ticbrno.cz/SERVER/General/MyAccount?mrsid=0" class="login__user-name mr-3">
+                                <span class="btn-text text-uppercase"></span>
+                            </a>
+                            <!-- Login btn -->
+                            <a href="https://predprodej.ticbrno.cz/SERVER/General/MyAccount?mrsid=0" id="AccountHeaderLogin" class="login__btn btn btn-primary mr-3">
+                                <i class="fa fa-user"></i>
+                                <span class="btn-text ml-2">Můj účet</span>
+                            </a>
+                            <!-- Cart btn -->
+                            <a href="https://predprodej.ticbrno.cz/SERVER/General/General/Cart?mrsid=0" class="btn__cart btn btn-primary mr-3">
+                                <i class="fa fa-shopping-cart"></i>
+                                <span class="btn-text ml-2">Košík</span>
+                                <span class="cart-qty">0</span>
+                            </a>
+                        </div>
+                        <!-- Languages -->
+                        <div id="languageSelect" class="languages column ml-3">
+                            <a href="/language?languageId=3" class="lang-link lang-link--img">
+                                <img src="/Areas/General/Views/Themes/0/images/flags/de-DE.svg" class="" alt="DE"/>
+                            </a>
+                            <a href="/language?languageId=2" class="lang-link lang-link--img">
+                                <img src="/Areas/General/Views/Themes/0/images/flags/en-GB.svg" class="" alt="ENG" />
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+        <!-- Main Content -->
+        <section id="main-section" class="">
+            <div class="container-md container-customer main-bg"> 
+                <div class="row">
+                    <div class="col-12">
+
+
+                        
+
+                        
+
+
+<div class="errorPage">
+
+    <div class="errorIcon text-center mb-5">
+        <i class="fa fa-exclamation-triangle" aria-hidden="true"></i>
+    </div>
+
+    <div class="errorMessage pt-4 text-center">
+        <div class="errorMessage-text">Platnost obsahu str&#225;nky vypršela.</div>
+        <div class="font-weight-bold mt-3">Možn&#233; důvody pro vypršen&#237; platnosti obsahu str&#225;nky:</div>
+        <div class="">
+            Použit&#237; tlač&#237;tka zpět v prohl&#237;žeči.
+        </div>
+    </div>
+
+    <div class="button-back text-left button-error">
+        <form action="https://vstupenky.ticbrno.cz" method="get" class="text-center">
+            <button type="submit" class="btn btn btn-transparent btn-icon-left text--shown" id="btErrorSubmit">
+                <span class="btn-icon-wrap">
+                    <i class="btn-icon fas fa-chevron-left" aria-hidden="true"></i>
+                </span>
+                <span class="btn-text">Zpět na program</span>
+            </button>
+        </form>
+    </div>
+
+</div>
+
+<!-- page_expired tu je jako identifikace pro javascriptovou funkci cartChange aby poznala, ze se vraci neco jineho nez obsah kosiku  -->
+<!-- for usage in javascript function cartChange -->
+<input name="message" type="hidden" value="page_expired" />
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Site footer -->
+        <div id="main-footer" class="footer">
+    <div class="container">
+        <div class="footer-content text-small text-center py-2">        
+            <span class="">Zapojeno v síti</span> <a target="_blank" href="https://colosseumticket.cz/">ColosseumTicket</a> | 
+            <span class="">Copyright &copy; <script>var CurrentYear = new Date().getFullYear(); document.write(CurrentYear)</script>,</span> <a target="_blank" href="http://www.colosseum.eu/">vstupenkový systém Colosseum </a>
+        </div>
+    </div>
+</div>
+    </div>
+
+    <!-- configuration don't delete -->
+    <form action="ValidatorOK" method="post">
+        <input id="CurrentLanguage" name="CurrentLanguage" type="hidden" value="cs-CZ" />
+        <input id="CurrentLanguage2Digits" name="CurrentLanguage2Digits" type="hidden" value="cs" />
+    </form>
+</body>
+</html>

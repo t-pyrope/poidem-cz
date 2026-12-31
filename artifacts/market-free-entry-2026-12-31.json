@@ -1,0 +1,433 @@
+{
+  "checks": [
+    {
+      "url": "https://www.guideofprague.com/christmas-markets-in-prague/",
+      "finalUrl": "https://www.guideofprague.com/christmas-markets-in-prague/",
+      "status": 200
+    },
+    {
+      "url": "https://theexpatcity.com/prague/events/andel-christmas-market-2026",
+      "finalUrl": "https://theexpatcity.com/prague/events/andel-christmas-market-2026",
+      "status": 200
+    },
+    {
+      "url": "https://thingstodo.cz/cs/event/old-town-square-christmas-market-2026/",
+      "finalUrl": "https://thingstodo.cz/cs/event/old-town-square-christmas-market-2026/",
+      "status": 200
+    },
+    {
+      "url": "https://prague.eu/cs/akce/vanocni-trhy-na-andelu/",
+      "finalUrl": "https://prague.eu/cs/akce/vanocni-trhy-na-andelu/",
+      "status": 200
+    },
+    {
+      "url": "https://trhypraha.cz/",
+      "finalUrl": "https://trhypraha.cz/",
+      "status": 200
+    },
+    {
+      "url": "https://www.praha1.cz/udalosti/vanoce-s-vecernickem-na-marianskem/",
+      "finalUrl": "https://www.praha1.cz/udalosti/vanoce-s-vecernickem-na-marianskem/",
+      "status": 200
+    }
+  ],
+  "changes": [
+    {
+      "key": "andel",
+      "id": "fa166fbc-62e2-413c-85bb-87484ce68a33",
+      "slug": "L9fiAsCB",
+      "city": "prague",
+      "date": "2026-12-30 08:00",
+      "title": "Рождественский рынок Anděl",
+      "url": "https://poidem.cz/events/L9fiAsCB"
+    },
+    {
+      "key": "andel",
+      "id": "42ca074e-6c3e-45ca-8c7c-d5e1124d20f2",
+      "slug": "xyvRbALx",
+      "city": "prague",
+      "date": "2026-12-31 08:00",
+      "title": "Рождественский рынок Anděl",
+      "url": "https://poidem.cz/events/xyvRbALx"
+    },
+    {
+      "key": "oldtown",
+      "id": "2417a4c9-dac8-4754-82d1-c1ee574dae4d",
+      "slug": "BI5_YCEH",
+      "city": "prague",
+      "date": "2026-12-30 10:00",
+      "title": "Рождественская ярмарка на Староместской площади",
+      "url": "https://poidem.cz/events/BI5_YCEH"
+    },
+    {
+      "key": "oldtown",
+      "id": "3d1d7c5f-0e5d-445d-8cc5-a32c7ccf4a62",
+      "slug": "2Zqd-X9f",
+      "city": "prague",
+      "date": "2026-12-31 10:00",
+      "title": "Рождественская ярмарка на Староместской площади",
+      "url": "https://poidem.cz/events/2Zqd-X9f"
+    },
+    {
+      "key": "oldtown",
+      "id": "b32c691b-4c52-4dfa-813e-f30e5a95a9cc",
+      "slug": "2PKTcWpo",
+      "city": "prague",
+      "date": "2027-01-01 10:00",
+      "title": "Рождественская ярмарка на Староместской площади",
+      "url": "https://poidem.cz/events/2PKTcWpo"
+    },
+    {
+      "key": "oldtown",
+      "id": "87f99794-706f-40fc-91e9-7dda0c6db7eb",
+      "slug": "gHixvI9i",
+      "city": "prague",
+      "date": "2027-01-02 10:00",
+      "title": "Рождественская ярмарка на Староместской площади",
+      "url": "https://poidem.cz/events/gHixvI9i"
+    },
+    {
+      "key": "oldtown",
+      "id": "ab7c649a-fb46-47ad-a276-0db7e5d885d3",
+      "slug": "QM6pa-K_",
+      "city": "prague",
+      "date": "2027-01-03 10:00",
+      "title": "Рождественская ярмарка на Староместской площади",
+      "url": "https://poidem.cz/events/QM6pa-K_"
+    },
+    {
+      "key": "oldtown",
+      "id": "19b36f6d-26a9-48c0-aa0d-8031dfef3fd6",
+      "slug": "0G1PXRAb",
+      "city": "prague",
+      "date": "2027-01-04 10:00",
+      "title": "Рождественская ярмарка на Староместской площади",
+      "url": "https://poidem.cz/events/0G1PXRAb"
+    },
+    {
+      "key": "oldtown",
+      "id": "7cd56d0e-421a-4093-a62b-5b7187730de8",
+      "slug": "wARE6zIJ",
+      "city": "prague",
+      "date": "2027-01-05 10:00",
+      "title": "Рождественская ярмарка на Староместской площади",
+      "url": "https://poidem.cz/events/wARE6zIJ"
+    },
+    {
+      "key": "oldtown",
+      "id": "5ded65cd-2254-4c91-a284-8b6f00dec1c4",
+      "slug": "xCckuUIg",
+      "city": "prague",
+      "date": "2027-01-06 10:00",
+      "title": "Рождественская ярмарка на Староместской площади",
+      "url": "https://poidem.cz/events/xCckuUIg"
+    },
+    {
+      "key": "wenceslas",
+      "id": "8b130e1b-c271-4412-a3c1-3638a05460d6",
+      "slug": "hvJcTY-Z",
+      "city": "prague",
+      "date": "2026-12-30 10:00",
+      "title": "Рождественская ярмарка на Вацлавской площади",
+      "url": "https://poidem.cz/events/hvJcTY-Z"
+    },
+    {
+      "key": "wenceslas",
+      "id": "92b088ef-f16f-49e1-84fd-fac0d6473f97",
+      "slug": "gO5skRvH",
+      "city": "prague",
+      "date": "2026-12-31 10:00",
+      "title": "Рождественская ярмарка на Вацлавской площади",
+      "url": "https://poidem.cz/events/gO5skRvH"
+    },
+    {
+      "key": "wenceslas",
+      "id": "83b8612d-6ca3-451d-92d8-8d894db824f6",
+      "slug": "6I3MFI57",
+      "city": "prague",
+      "date": "2027-01-01 10:00",
+      "title": "Рождественская ярмарка на Вацлавской площади",
+      "url": "https://poidem.cz/events/6I3MFI57"
+    },
+    {
+      "key": "wenceslas",
+      "id": "844196ff-7756-496b-81cd-71fab83183db",
+      "slug": "shOqmxiJ",
+      "city": "prague",
+      "date": "2027-01-02 10:00",
+      "title": "Рождественская ярмарка на Вацлавской площади",
+      "url": "https://poidem.cz/events/shOqmxiJ"
+    },
+    {
+      "key": "wenceslas",
+      "id": "0f943f31-15d8-4765-ab5e-78c7658d2d33",
+      "slug": "dFwJZoQd",
+      "city": "prague",
+      "date": "2027-01-03 10:00",
+      "title": "Рождественская ярмарка на Вацлавской площади",
+      "url": "https://poidem.cz/events/dFwJZoQd"
+    },
+    {
+      "key": "wenceslas",
+      "id": "c1dd146a-7c75-481e-919a-2f2aff26161e",
+      "slug": "Tl8y-wKq",
+      "city": "prague",
+      "date": "2027-01-04 10:00",
+      "title": "Рождественская ярмарка на Вацлавской площади",
+      "url": "https://poidem.cz/events/Tl8y-wKq"
+    },
+    {
+      "key": "wenceslas",
+      "id": "bc0ddee4-280a-4714-9ae6-d82d9142443e",
+      "slug": "qyGhkTA0",
+      "city": "prague",
+      "date": "2027-01-05 10:00",
+      "title": "Рождественская ярмарка на Вацлавской площади",
+      "url": "https://poidem.cz/events/qyGhkTA0"
+    },
+    {
+      "key": "wenceslas",
+      "id": "1593d194-554c-4f41-b4a5-ff336ae3d7d4",
+      "slug": "-24zFfWa",
+      "city": "prague",
+      "date": "2027-01-06 10:00",
+      "title": "Рождественская ярмарка на Вацлавской площади",
+      "url": "https://poidem.cz/events/-24zFfWa"
+    },
+    {
+      "key": "vecernicek",
+      "id": "61f81640-93b4-4f9e-8df4-355665112565",
+      "slug": "C02P_CHm",
+      "city": "prague",
+      "date": "2026-12-30 11:00",
+      "title": "Рождество с героями Večerníček на Марианской площади",
+      "url": "https://poidem.cz/events/C02P_CHm"
+    },
+    {
+      "key": "vecernicek",
+      "id": "e0a6a9f1-e52e-43c7-9bc2-c0cbeff9c2ca",
+      "slug": "oY7jLfnn",
+      "city": "prague",
+      "date": "2026-12-31 11:00",
+      "title": "Рождество с героями Večerníček на Марианской площади",
+      "url": "https://poidem.cz/events/oY7jLfnn"
+    },
+    {
+      "key": "vecernicek",
+      "id": "3a47db13-88ac-4172-8197-809bf2d8497e",
+      "slug": "Nx6sucdF",
+      "city": "prague",
+      "date": "2027-01-01 11:00",
+      "title": "Рождество с героями Večerníček на Марианской площади",
+      "url": "https://poidem.cz/events/Nx6sucdF"
+    },
+    {
+      "key": "vecernicek",
+      "id": "20fcccde-b4d9-42cd-aeb0-abfa3a54ee63",
+      "slug": "j_ecKYSI",
+      "city": "prague",
+      "date": "2027-01-02 11:00",
+      "title": "Рождество с героями Večerníček на Марианской площади",
+      "url": "https://poidem.cz/events/j_ecKYSI"
+    },
+    {
+      "key": "vecernicek",
+      "id": "6b372c54-a26c-4ae1-bca2-024684dd46a9",
+      "slug": "v3_OjPlN",
+      "city": "prague",
+      "date": "2027-01-03 11:00",
+      "title": "Рождество с героями Večerníček на Марианской площади",
+      "url": "https://poidem.cz/events/v3_OjPlN"
+    },
+    {
+      "key": "vecernicek",
+      "id": "bfaf0e17-be6d-4e2f-a946-58943d353c38",
+      "slug": "gXokTCuA",
+      "city": "prague",
+      "date": "2027-01-04 11:00",
+      "title": "Рождество с героями Večerníček на Марианской площади",
+      "url": "https://poidem.cz/events/gXokTCuA"
+    },
+    {
+      "key": "vecernicek",
+      "id": "45eb7407-86d1-4694-90b2-7e448bcab3fd",
+      "slug": "2QLR0Izs",
+      "city": "prague",
+      "date": "2027-01-05 11:00",
+      "title": "Рождество с героями Večerníček на Марианской площади",
+      "url": "https://poidem.cz/events/2QLR0Izs"
+    },
+    {
+      "key": "vecernicek",
+      "id": "f771d6a0-d5b8-4054-a1ca-e106500b5e31",
+      "slug": "tNz1xti5",
+      "city": "prague",
+      "date": "2027-01-06 11:00",
+      "title": "Рождество с героями Večerníček на Марианской площади",
+      "url": "https://poidem.cz/events/tNz1xti5"
+    }
+  ],
+  "saved": [],
+  "unconfirmed": [
+    "hermanak",
+    "medlanky"
+  ],
+  "publicChecks": [
+    {
+      "url": "https://poidem.cz/events/L9fiAsCB",
+      "finalUrl": "https://poidem.cz/events/L9fiAsCB",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/xyvRbALx",
+      "finalUrl": "https://poidem.cz/events/xyvRbALx",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/BI5_YCEH",
+      "finalUrl": "https://poidem.cz/events/BI5_YCEH",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/2Zqd-X9f",
+      "finalUrl": "https://poidem.cz/events/2Zqd-X9f",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/2PKTcWpo",
+      "finalUrl": "https://poidem.cz/events/2PKTcWpo",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/gHixvI9i",
+      "finalUrl": "https://poidem.cz/events/gHixvI9i",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/QM6pa-K_",
+      "finalUrl": "https://poidem.cz/events/QM6pa-K_",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/0G1PXRAb",
+      "finalUrl": "https://poidem.cz/events/0G1PXRAb",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/wARE6zIJ",
+      "finalUrl": "https://poidem.cz/events/wARE6zIJ",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/xCckuUIg",
+      "finalUrl": "https://poidem.cz/events/xCckuUIg",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/hvJcTY-Z",
+      "finalUrl": "https://poidem.cz/events/hvJcTY-Z",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/gO5skRvH",
+      "finalUrl": "https://poidem.cz/events/gO5skRvH",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/6I3MFI57",
+      "finalUrl": "https://poidem.cz/events/6I3MFI57",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/shOqmxiJ",
+      "finalUrl": "https://poidem.cz/events/shOqmxiJ",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/dFwJZoQd",
+      "finalUrl": "https://poidem.cz/events/dFwJZoQd",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/Tl8y-wKq",
+      "finalUrl": "https://poidem.cz/events/Tl8y-wKq",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/qyGhkTA0",
+      "finalUrl": "https://poidem.cz/events/qyGhkTA0",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/-24zFfWa",
+      "finalUrl": "https://poidem.cz/events/-24zFfWa",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/C02P_CHm",
+      "finalUrl": "https://poidem.cz/events/C02P_CHm",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/oY7jLfnn",
+      "finalUrl": "https://poidem.cz/events/oY7jLfnn",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/Nx6sucdF",
+      "finalUrl": "https://poidem.cz/events/Nx6sucdF",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/j_ecKYSI",
+      "finalUrl": "https://poidem.cz/events/j_ecKYSI",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/v3_OjPlN",
+      "finalUrl": "https://poidem.cz/events/v3_OjPlN",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/gXokTCuA",
+      "finalUrl": "https://poidem.cz/events/gXokTCuA",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/2QLR0Izs",
+      "finalUrl": "https://poidem.cz/events/2QLR0Izs",
+      "status": 200,
+      "zeroPriceVerified": true
+    },
+    {
+      "url": "https://poidem.cz/events/tNz1xti5",
+      "finalUrl": "https://poidem.cz/events/tNz1xti5",
+      "status": 200,
+      "zeroPriceVerified": true
+    }
+  ]
+}

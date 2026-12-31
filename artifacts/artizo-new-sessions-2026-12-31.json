@@ -1,0 +1,707 @@
+[
+  {
+    "@type": "Event",
+    "@id": "https://artizo.sk/ua/workshop-fimo#t-polymer-0108",
+    "name": "Полімерна глина",
+    "description": "Прикраси, фігурки та дрібний декор, які ми запікаємо на місці й ви забираєте додому.",
+    "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0108",
+    "startDate": "2027-01-08T19:00:00+01:00",
+    "endDate": "2027-01-08T22:00:00+01:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "ARTIZO",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Trenčianska 56B",
+        "postalCode": "821 09",
+        "addressLocality": "Bratislava",
+        "addressRegion": "Bratislavský kraj",
+        "addressCountry": "SK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 48.15265,
+        "longitude": 17.142245
+      }
+    },
+    "image": "https://artizo.sk/assets/photos/workshop-polymer-clay-01.jpg",
+    "organizer": {
+      "@id": "https://artizo.sk/#studio"
+    },
+    "performer": {
+      "@type": "Person",
+      "@id": "https://artizo.sk/#alina",
+      "name": "Alina Koroleva"
+    },
+    "isAccessibleForFree": false,
+    "offers": {
+      "@type": "Offer",
+      "price": 36,
+      "priceCurrency": "EUR",
+      "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0108",
+      "availability": "https://schema.org/InStock",
+      "validFrom": "2026-10-22T00:00:00+02:00"
+    },
+    "inLanguage": "uk"
+  },
+  {
+    "@type": "Event",
+    "@id": "https://artizo.sk/ua/workshop-sadrova-hlava#t-sadrova-0109",
+    "name": "Розпис гіпсової голови",
+    "description": "Власна гіпсова голова, розписана акрилом — у стилі античності, міфології або поп-арту, навіть для початківців з нуля.",
+    "url": "https://artizo.sk/ua/workshop-sadrova-hlava#t-sadrova-0109",
+    "startDate": "2027-01-09T14:00:00+01:00",
+    "endDate": "2027-01-09T16:00:00+01:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "ARTIZO",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Trenčianska 56B",
+        "postalCode": "821 09",
+        "addressLocality": "Bratislava",
+        "addressRegion": "Bratislavský kraj",
+        "addressCountry": "SK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 48.15265,
+        "longitude": 17.142245
+      }
+    },
+    "image": "https://artizo.sk/assets/photos/texture-palette-01.jpg",
+    "organizer": {
+      "@id": "https://artizo.sk/#studio"
+    },
+    "performer": {
+      "@type": "Person",
+      "@id": "https://artizo.sk/#alina",
+      "name": "Alina Koroleva"
+    },
+    "isAccessibleForFree": false,
+    "offers": {
+      "@type": "Offer",
+      "price": 40,
+      "priceCurrency": "EUR",
+      "url": "https://artizo.sk/ua/workshop-sadrova-hlava#t-sadrova-0109",
+      "availability": "https://schema.org/InStock",
+      "validFrom": "2026-10-22T00:00:00+02:00"
+    },
+    "inLanguage": "uk"
+  },
+  {
+    "@type": "Event",
+    "@id": "https://artizo.sk/ua/workshop-fimo#t-polymer-0111",
+    "name": "Полімерна глина",
+    "description": "Прикраси, фігурки та дрібний декор, які ми запікаємо на місці й ви забираєте додому.",
+    "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0111",
+    "startDate": "2027-01-11T17:00:00+01:00",
+    "endDate": "2027-01-11T20:00:00+01:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "ARTIZO",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Trenčianska 56B",
+        "postalCode": "821 09",
+        "addressLocality": "Bratislava",
+        "addressRegion": "Bratislavský kraj",
+        "addressCountry": "SK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 48.15265,
+        "longitude": 17.142245
+      }
+    },
+    "image": "https://artizo.sk/assets/photos/workshop-polymer-clay-01.jpg",
+    "organizer": {
+      "@id": "https://artizo.sk/#studio"
+    },
+    "performer": {
+      "@type": "Person",
+      "@id": "https://artizo.sk/#alina",
+      "name": "Alina Koroleva"
+    },
+    "isAccessibleForFree": false,
+    "offers": {
+      "@type": "Offer",
+      "price": 36,
+      "priceCurrency": "EUR",
+      "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0111",
+      "availability": "https://schema.org/InStock",
+      "validFrom": "2026-10-22T00:00:00+02:00"
+    },
+    "inLanguage": "uk"
+  },
+  {
+    "@type": "Event",
+    "@id": "https://artizo.sk/ua/workshop-fimo#t-polymer-0112",
+    "name": "Полімерна глина",
+    "description": "Прикраси, фігурки та дрібний декор, які ми запікаємо на місці й ви забираєте додому.",
+    "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0112",
+    "startDate": "2027-01-12T17:00:00+01:00",
+    "endDate": "2027-01-12T20:00:00+01:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "ARTIZO",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Trenčianska 56B",
+        "postalCode": "821 09",
+        "addressLocality": "Bratislava",
+        "addressRegion": "Bratislavský kraj",
+        "addressCountry": "SK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 48.15265,
+        "longitude": 17.142245
+      }
+    },
+    "image": "https://artizo.sk/assets/photos/workshop-polymer-clay-01.jpg",
+    "organizer": {
+      "@id": "https://artizo.sk/#studio"
+    },
+    "performer": {
+      "@type": "Person",
+      "@id": "https://artizo.sk/#alina",
+      "name": "Alina Koroleva"
+    },
+    "isAccessibleForFree": false,
+    "offers": {
+      "@type": "Offer",
+      "price": 36,
+      "priceCurrency": "EUR",
+      "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0112",
+      "availability": "https://schema.org/InStock",
+      "validFrom": "2026-10-22T00:00:00+02:00"
+    },
+    "inLanguage": "uk"
+  },
+  {
+    "@type": "Event",
+    "@id": "https://artizo.sk/ua/workshop-fimo#t-polymer-0113",
+    "name": "Полімерна глина",
+    "description": "Прикраси, фігурки та дрібний декор, які ми запікаємо на місці й ви забираєте додому.",
+    "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0113",
+    "startDate": "2027-01-13T18:00:00+01:00",
+    "endDate": "2027-01-13T21:00:00+01:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "ARTIZO",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Trenčianska 56B",
+        "postalCode": "821 09",
+        "addressLocality": "Bratislava",
+        "addressRegion": "Bratislavský kraj",
+        "addressCountry": "SK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 48.15265,
+        "longitude": 17.142245
+      }
+    },
+    "image": "https://artizo.sk/assets/photos/workshop-polymer-clay-01.jpg",
+    "organizer": {
+      "@id": "https://artizo.sk/#studio"
+    },
+    "performer": {
+      "@type": "Person",
+      "@id": "https://artizo.sk/#alina",
+      "name": "Alina Koroleva"
+    },
+    "isAccessibleForFree": false,
+    "offers": {
+      "@type": "Offer",
+      "price": 36,
+      "priceCurrency": "EUR",
+      "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0113",
+      "availability": "https://schema.org/InStock",
+      "validFrom": "2026-10-22T00:00:00+02:00"
+    },
+    "inLanguage": "uk"
+  },
+  {
+    "@type": "Event",
+    "@id": "https://artizo.sk/ua/workshop-fimo#t-polymer-0115",
+    "name": "Полімерна глина",
+    "description": "Прикраси, фігурки та дрібний декор, які ми запікаємо на місці й ви забираєте додому.",
+    "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0115",
+    "startDate": "2027-01-15T19:00:00+01:00",
+    "endDate": "2027-01-15T22:00:00+01:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "ARTIZO",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Trenčianska 56B",
+        "postalCode": "821 09",
+        "addressLocality": "Bratislava",
+        "addressRegion": "Bratislavský kraj",
+        "addressCountry": "SK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 48.15265,
+        "longitude": 17.142245
+      }
+    },
+    "image": "https://artizo.sk/assets/photos/workshop-polymer-clay-01.jpg",
+    "organizer": {
+      "@id": "https://artizo.sk/#studio"
+    },
+    "performer": {
+      "@type": "Person",
+      "@id": "https://artizo.sk/#alina",
+      "name": "Alina Koroleva"
+    },
+    "isAccessibleForFree": false,
+    "offers": {
+      "@type": "Offer",
+      "price": 36,
+      "priceCurrency": "EUR",
+      "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0115",
+      "availability": "https://schema.org/InStock",
+      "validFrom": "2026-10-22T00:00:00+02:00"
+    },
+    "inLanguage": "uk"
+  },
+  {
+    "@type": "Event",
+    "@id": "https://artizo.sk/ua/workshop-fimo#t-polymer-0118",
+    "name": "Полімерна глина",
+    "description": "Прикраси, фігурки та дрібний декор, які ми запікаємо на місці й ви забираєте додому.",
+    "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0118",
+    "startDate": "2027-01-18T17:00:00+01:00",
+    "endDate": "2027-01-18T20:00:00+01:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "ARTIZO",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Trenčianska 56B",
+        "postalCode": "821 09",
+        "addressLocality": "Bratislava",
+        "addressRegion": "Bratislavský kraj",
+        "addressCountry": "SK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 48.15265,
+        "longitude": 17.142245
+      }
+    },
+    "image": "https://artizo.sk/assets/photos/workshop-polymer-clay-01.jpg",
+    "organizer": {
+      "@id": "https://artizo.sk/#studio"
+    },
+    "performer": {
+      "@type": "Person",
+      "@id": "https://artizo.sk/#alina",
+      "name": "Alina Koroleva"
+    },
+    "isAccessibleForFree": false,
+    "offers": {
+      "@type": "Offer",
+      "price": 36,
+      "priceCurrency": "EUR",
+      "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0118",
+      "availability": "https://schema.org/InStock",
+      "validFrom": "2026-10-22T00:00:00+02:00"
+    },
+    "inLanguage": "uk"
+  },
+  {
+    "@type": "Event",
+    "@id": "https://artizo.sk/ua/workshop-fimo#t-polymer-0119",
+    "name": "Полімерна глина",
+    "description": "Прикраси, фігурки та дрібний декор, які ми запікаємо на місці й ви забираєте додому.",
+    "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0119",
+    "startDate": "2027-01-19T17:00:00+01:00",
+    "endDate": "2027-01-19T20:00:00+01:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "ARTIZO",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Trenčianska 56B",
+        "postalCode": "821 09",
+        "addressLocality": "Bratislava",
+        "addressRegion": "Bratislavský kraj",
+        "addressCountry": "SK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 48.15265,
+        "longitude": 17.142245
+      }
+    },
+    "image": "https://artizo.sk/assets/photos/workshop-polymer-clay-01.jpg",
+    "organizer": {
+      "@id": "https://artizo.sk/#studio"
+    },
+    "performer": {
+      "@type": "Person",
+      "@id": "https://artizo.sk/#alina",
+      "name": "Alina Koroleva"
+    },
+    "isAccessibleForFree": false,
+    "offers": {
+      "@type": "Offer",
+      "price": 36,
+      "priceCurrency": "EUR",
+      "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0119",
+      "availability": "https://schema.org/InStock",
+      "validFrom": "2026-10-22T00:00:00+02:00"
+    },
+    "inLanguage": "uk"
+  },
+  {
+    "@type": "Event",
+    "@id": "https://artizo.sk/ua/workshop-fimo#t-polymer-0120",
+    "name": "Полімерна глина",
+    "description": "Прикраси, фігурки та дрібний декор, які ми запікаємо на місці й ви забираєте додому.",
+    "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0120",
+    "startDate": "2027-01-20T18:00:00+01:00",
+    "endDate": "2027-01-20T21:00:00+01:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "ARTIZO",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Trenčianska 56B",
+        "postalCode": "821 09",
+        "addressLocality": "Bratislava",
+        "addressRegion": "Bratislavský kraj",
+        "addressCountry": "SK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 48.15265,
+        "longitude": 17.142245
+      }
+    },
+    "image": "https://artizo.sk/assets/photos/workshop-polymer-clay-01.jpg",
+    "organizer": {
+      "@id": "https://artizo.sk/#studio"
+    },
+    "performer": {
+      "@type": "Person",
+      "@id": "https://artizo.sk/#alina",
+      "name": "Alina Koroleva"
+    },
+    "isAccessibleForFree": false,
+    "offers": {
+      "@type": "Offer",
+      "price": 36,
+      "priceCurrency": "EUR",
+      "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0120",
+      "availability": "https://schema.org/InStock",
+      "validFrom": "2026-10-22T00:00:00+02:00"
+    },
+    "inLanguage": "uk"
+  },
+  {
+    "@type": "Event",
+    "@id": "https://artizo.sk/ua/workshop-fimo#t-polymer-0122",
+    "name": "Полімерна глина",
+    "description": "Прикраси, фігурки та дрібний декор, які ми запікаємо на місці й ви забираєте додому.",
+    "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0122",
+    "startDate": "2027-01-22T19:00:00+01:00",
+    "endDate": "2027-01-22T22:00:00+01:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "ARTIZO",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Trenčianska 56B",
+        "postalCode": "821 09",
+        "addressLocality": "Bratislava",
+        "addressRegion": "Bratislavský kraj",
+        "addressCountry": "SK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 48.15265,
+        "longitude": 17.142245
+      }
+    },
+    "image": "https://artizo.sk/assets/photos/workshop-polymer-clay-01.jpg",
+    "organizer": {
+      "@id": "https://artizo.sk/#studio"
+    },
+    "performer": {
+      "@type": "Person",
+      "@id": "https://artizo.sk/#alina",
+      "name": "Alina Koroleva"
+    },
+    "isAccessibleForFree": false,
+    "offers": {
+      "@type": "Offer",
+      "price": 36,
+      "priceCurrency": "EUR",
+      "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0122",
+      "availability": "https://schema.org/InStock",
+      "validFrom": "2026-10-22T00:00:00+02:00"
+    },
+    "inLanguage": "uk"
+  },
+  {
+    "@type": "Event",
+    "@id": "https://artizo.sk/ua/workshop-sadrova-hlava#t-sadrova-0123",
+    "name": "Розпис гіпсової голови",
+    "description": "Власна гіпсова голова, розписана акрилом — у стилі античності, міфології або поп-арту, навіть для початківців з нуля.",
+    "url": "https://artizo.sk/ua/workshop-sadrova-hlava#t-sadrova-0123",
+    "startDate": "2027-01-23T14:00:00+01:00",
+    "endDate": "2027-01-23T16:00:00+01:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "ARTIZO",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Trenčianska 56B",
+        "postalCode": "821 09",
+        "addressLocality": "Bratislava",
+        "addressRegion": "Bratislavský kraj",
+        "addressCountry": "SK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 48.15265,
+        "longitude": 17.142245
+      }
+    },
+    "image": "https://artizo.sk/assets/photos/texture-palette-01.jpg",
+    "organizer": {
+      "@id": "https://artizo.sk/#studio"
+    },
+    "performer": {
+      "@type": "Person",
+      "@id": "https://artizo.sk/#alina",
+      "name": "Alina Koroleva"
+    },
+    "isAccessibleForFree": false,
+    "offers": {
+      "@type": "Offer",
+      "price": 40,
+      "priceCurrency": "EUR",
+      "url": "https://artizo.sk/ua/workshop-sadrova-hlava#t-sadrova-0123",
+      "availability": "https://schema.org/InStock",
+      "validFrom": "2026-10-22T00:00:00+02:00"
+    },
+    "inLanguage": "uk"
+  },
+  {
+    "@type": "Event",
+    "@id": "https://artizo.sk/ua/workshop-fimo#t-polymer-0125",
+    "name": "Полімерна глина",
+    "description": "Прикраси, фігурки та дрібний декор, які ми запікаємо на місці й ви забираєте додому.",
+    "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0125",
+    "startDate": "2027-01-25T17:00:00+01:00",
+    "endDate": "2027-01-25T20:00:00+01:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "ARTIZO",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Trenčianska 56B",
+        "postalCode": "821 09",
+        "addressLocality": "Bratislava",
+        "addressRegion": "Bratislavský kraj",
+        "addressCountry": "SK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 48.15265,
+        "longitude": 17.142245
+      }
+    },
+    "image": "https://artizo.sk/assets/photos/workshop-polymer-clay-01.jpg",
+    "organizer": {
+      "@id": "https://artizo.sk/#studio"
+    },
+    "performer": {
+      "@type": "Person",
+      "@id": "https://artizo.sk/#alina",
+      "name": "Alina Koroleva"
+    },
+    "isAccessibleForFree": false,
+    "offers": {
+      "@type": "Offer",
+      "price": 36,
+      "priceCurrency": "EUR",
+      "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0125",
+      "availability": "https://schema.org/InStock",
+      "validFrom": "2026-10-22T00:00:00+02:00"
+    },
+    "inLanguage": "uk"
+  },
+  {
+    "@type": "Event",
+    "@id": "https://artizo.sk/ua/workshop-fimo#t-polymer-0126",
+    "name": "Полімерна глина",
+    "description": "Прикраси, фігурки та дрібний декор, які ми запікаємо на місці й ви забираєте додому.",
+    "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0126",
+    "startDate": "2027-01-26T17:00:00+01:00",
+    "endDate": "2027-01-26T20:00:00+01:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "ARTIZO",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Trenčianska 56B",
+        "postalCode": "821 09",
+        "addressLocality": "Bratislava",
+        "addressRegion": "Bratislavský kraj",
+        "addressCountry": "SK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 48.15265,
+        "longitude": 17.142245
+      }
+    },
+    "image": "https://artizo.sk/assets/photos/workshop-polymer-clay-01.jpg",
+    "organizer": {
+      "@id": "https://artizo.sk/#studio"
+    },
+    "performer": {
+      "@type": "Person",
+      "@id": "https://artizo.sk/#alina",
+      "name": "Alina Koroleva"
+    },
+    "isAccessibleForFree": false,
+    "offers": {
+      "@type": "Offer",
+      "price": 36,
+      "priceCurrency": "EUR",
+      "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0126",
+      "availability": "https://schema.org/InStock",
+      "validFrom": "2026-10-22T00:00:00+02:00"
+    },
+    "inLanguage": "uk"
+  },
+  {
+    "@type": "Event",
+    "@id": "https://artizo.sk/ua/workshop-fimo#t-polymer-0127",
+    "name": "Полімерна глина",
+    "description": "Прикраси, фігурки та дрібний декор, які ми запікаємо на місці й ви забираєте додому.",
+    "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0127",
+    "startDate": "2027-01-27T18:00:00+01:00",
+    "endDate": "2027-01-27T21:00:00+01:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "ARTIZO",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Trenčianska 56B",
+        "postalCode": "821 09",
+        "addressLocality": "Bratislava",
+        "addressRegion": "Bratislavský kraj",
+        "addressCountry": "SK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 48.15265,
+        "longitude": 17.142245
+      }
+    },
+    "image": "https://artizo.sk/assets/photos/workshop-polymer-clay-01.jpg",
+    "organizer": {
+      "@id": "https://artizo.sk/#studio"
+    },
+    "performer": {
+      "@type": "Person",
+      "@id": "https://artizo.sk/#alina",
+      "name": "Alina Koroleva"
+    },
+    "isAccessibleForFree": false,
+    "offers": {
+      "@type": "Offer",
+      "price": 36,
+      "priceCurrency": "EUR",
+      "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0127",
+      "availability": "https://schema.org/InStock",
+      "validFrom": "2026-10-22T00:00:00+02:00"
+    },
+    "inLanguage": "uk"
+  },
+  {
+    "@type": "Event",
+    "@id": "https://artizo.sk/ua/workshop-fimo#t-polymer-0129",
+    "name": "Полімерна глина",
+    "description": "Прикраси, фігурки та дрібний декор, які ми запікаємо на місці й ви забираєте додому.",
+    "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0129",
+    "startDate": "2027-01-29T19:00:00+01:00",
+    "endDate": "2027-01-29T22:00:00+01:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "ARTIZO",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Trenčianska 56B",
+        "postalCode": "821 09",
+        "addressLocality": "Bratislava",
+        "addressRegion": "Bratislavský kraj",
+        "addressCountry": "SK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 48.15265,
+        "longitude": 17.142245
+      }
+    },
+    "image": "https://artizo.sk/assets/photos/workshop-polymer-clay-01.jpg",
+    "organizer": {
+      "@id": "https://artizo.sk/#studio"
+    },
+    "performer": {
+      "@type": "Person",
+      "@id": "https://artizo.sk/#alina",
+      "name": "Alina Koroleva"
+    },
+    "isAccessibleForFree": false,
+    "offers": {
+      "@type": "Offer",
+      "price": 36,
+      "priceCurrency": "EUR",
+      "url": "https://artizo.sk/ua/workshop-fimo#t-polymer-0129",
+      "availability": "https://schema.org/InStock",
+      "validFrom": "2026-10-22T00:00:00+02:00"
+    },
+    "inLanguage": "uk"
+  }
+]

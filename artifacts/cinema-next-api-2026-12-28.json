@@ -1,0 +1,290 @@
+[
+  {
+    "url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/film-events/in-cinema/1031/at-date/2027-01-03?attr=&lang=cz_CZ",
+    "index": 70,
+    "checked_at": "2026-12-30T13:06:55.397833+00:00",
+    "status": 200,
+    "final_url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/film-events/in-cinema/1031/at-date/2027-01-03?attr=&lang=cz_CZ",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/film-events/in-cinema/1031/at-date/2027-01-04?attr=&lang=cz_CZ",
+    "index": 71,
+    "checked_at": "2026-12-30T13:06:55.398060+00:00",
+    "status": 200,
+    "final_url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/film-events/in-cinema/1031/at-date/2027-01-04?attr=&lang=cz_CZ",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/film-events/in-cinema/1031/at-date/2027-01-05?attr=&lang=cz_CZ",
+    "index": 72,
+    "checked_at": "2026-12-30T13:06:55.398109+00:00",
+    "status": 200,
+    "final_url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/film-events/in-cinema/1031/at-date/2027-01-05?attr=&lang=cz_CZ",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/film-events/in-cinema/1031/at-date/2027-01-06?attr=&lang=cz_CZ",
+    "index": 73,
+    "checked_at": "2026-12-30T13:06:55.398163+00:00",
+    "status": 200,
+    "final_url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/film-events/in-cinema/1031/at-date/2027-01-06?attr=&lang=cz_CZ",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/film-events/in-cinema/1033/at-date/2027-01-03?attr=&lang=cz_CZ",
+    "index": 74,
+    "checked_at": "2026-12-30T13:06:55.398215+00:00",
+    "status": 200,
+    "final_url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/film-events/in-cinema/1033/at-date/2027-01-03?attr=&lang=cz_CZ",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/film-events/in-cinema/1033/at-date/2027-01-04?attr=&lang=cz_CZ",
+    "index": 75,
+    "checked_at": "2026-12-30T13:06:55.398250+00:00",
+    "status": 200,
+    "final_url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/film-events/in-cinema/1033/at-date/2027-01-04?attr=&lang=cz_CZ",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/film-events/in-cinema/1033/at-date/2027-01-05?attr=&lang=cz_CZ",
+    "index": 76,
+    "checked_at": "2026-12-30T13:06:55.398313+00:00",
+    "status": 200,
+    "final_url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/film-events/in-cinema/1033/at-date/2027-01-05?attr=&lang=cz_CZ",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/film-events/in-cinema/1033/at-date/2027-01-06?attr=&lang=cz_CZ",
+    "index": 77,
+    "checked_at": "2026-12-30T13:06:55.398354+00:00",
+    "status": 200,
+    "final_url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/film-events/in-cinema/1033/at-date/2027-01-06?attr=&lang=cz_CZ",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/film-events/in-cinema/1035/at-date/2026-12-30?attr=&lang=cz_CZ",
+    "index": 78,
+    "checked_at": "2026-12-30T13:06:55.398411+00:00",
+    "status": 200,
+    "final_url": "https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/10101/film-events/in-cinema/1035/at-date/2026-12-30?attr=&lang=cz_CZ",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1010/at-date/2026-12-30?attr=&lang=sk_SK",
+    "index": 79,
+    "checked_at": "2026-12-30T13:06:55.398445+00:00",
+    "status": 200,
+    "final_url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1010/at-date/2026-12-30?attr=&lang=sk_SK",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1010/at-date/2027-01-01?attr=&lang=sk_SK",
+    "index": 80,
+    "checked_at": "2026-12-30T13:06:55.473667+00:00",
+    "status": 200,
+    "final_url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1010/at-date/2027-01-01?attr=&lang=sk_SK",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1010/at-date/2027-01-02?attr=&lang=sk_SK",
+    "index": 81,
+    "checked_at": "2026-12-30T13:06:55.485327+00:00",
+    "status": 200,
+    "final_url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1010/at-date/2027-01-02?attr=&lang=sk_SK",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1010/at-date/2027-01-03?attr=&lang=sk_SK",
+    "index": 82,
+    "checked_at": "2026-12-30T13:06:55.486874+00:00",
+    "status": 200,
+    "final_url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1010/at-date/2027-01-03?attr=&lang=sk_SK",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1010/at-date/2027-01-04?attr=&lang=sk_SK",
+    "index": 83,
+    "checked_at": "2026-12-30T13:06:55.494148+00:00",
+    "status": 200,
+    "final_url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1010/at-date/2027-01-04?attr=&lang=sk_SK",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1010/at-date/2027-01-05?attr=&lang=sk_SK",
+    "index": 84,
+    "checked_at": "2026-12-30T13:06:55.495215+00:00",
+    "status": 200,
+    "final_url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1010/at-date/2027-01-05?attr=&lang=sk_SK",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1010/at-date/2027-01-06?attr=&lang=sk_SK",
+    "index": 85,
+    "checked_at": "2026-12-30T13:06:55.496942+00:00",
+    "status": 200,
+    "final_url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1010/at-date/2027-01-06?attr=&lang=sk_SK",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1011/at-date/2026-12-30?attr=&lang=sk_SK",
+    "index": 86,
+    "checked_at": "2026-12-30T13:06:55.558565+00:00",
+    "status": 200,
+    "final_url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1011/at-date/2026-12-30?attr=&lang=sk_SK",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1011/at-date/2027-01-01?attr=&lang=sk_SK",
+    "index": 87,
+    "checked_at": "2026-12-30T13:06:55.562198+00:00",
+    "status": 200,
+    "final_url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1011/at-date/2027-01-01?attr=&lang=sk_SK",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1011/at-date/2027-01-02?attr=&lang=sk_SK",
+    "index": 88,
+    "checked_at": "2026-12-30T13:06:55.563421+00:00",
+    "status": 200,
+    "final_url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1011/at-date/2027-01-02?attr=&lang=sk_SK",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1011/at-date/2027-01-03?attr=&lang=sk_SK",
+    "index": 89,
+    "checked_at": "2026-12-30T13:06:55.565456+00:00",
+    "status": 200,
+    "final_url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1011/at-date/2027-01-03?attr=&lang=sk_SK",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1011/at-date/2027-01-04?attr=&lang=sk_SK",
+    "index": 90,
+    "checked_at": "2026-12-30T13:06:55.566763+00:00",
+    "status": 200,
+    "final_url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1011/at-date/2027-01-04?attr=&lang=sk_SK",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1011/at-date/2027-01-05?attr=&lang=sk_SK",
+    "index": 91,
+    "checked_at": "2026-12-30T13:06:55.573270+00:00",
+    "status": 200,
+    "final_url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1011/at-date/2027-01-05?attr=&lang=sk_SK",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1011/at-date/2027-01-06?attr=&lang=sk_SK",
+    "index": 92,
+    "checked_at": "2026-12-30T13:06:55.577234+00:00",
+    "status": 200,
+    "final_url": "https://www.cinemacity.sk/sk/data-api-service/v1/quickbook/10105/film-events/in-cinema/1011/at-date/2027-01-06?attr=&lang=sk_SK",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinema-city.pl/pl/data-api-service/v1/quickbook/10103/film-events/in-cinema/1074/at-date/2027-01-08?attr=&lang=pl_PL",
+    "index": 93,
+    "checked_at": "2026-12-30T13:06:55.590468+00:00",
+    "status": 200,
+    "final_url": "https://www.cinema-city.pl/pl/data-api-service/v1/quickbook/10103/film-events/in-cinema/1074/at-date/2027-01-08?attr=&lang=pl_PL",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinema-city.pl/pl/data-api-service/v1/quickbook/10103/film-events/in-cinema/1074/at-date/2027-01-09?attr=&lang=pl_PL",
+    "index": 94,
+    "checked_at": "2026-12-30T13:06:55.616411+00:00",
+    "status": 200,
+    "final_url": "https://www.cinema-city.pl/pl/data-api-service/v1/quickbook/10103/film-events/in-cinema/1074/at-date/2027-01-09?attr=&lang=pl_PL",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinema-city.pl/pl/data-api-service/v1/quickbook/10103/film-events/in-cinema/1074/at-date/2027-01-10?attr=&lang=pl_PL",
+    "index": 95,
+    "checked_at": "2026-12-30T13:06:55.630629+00:00",
+    "status": 200,
+    "final_url": "https://www.cinema-city.pl/pl/data-api-service/v1/quickbook/10103/film-events/in-cinema/1074/at-date/2027-01-10?attr=&lang=pl_PL",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinema-city.pl/pl/data-api-service/v1/quickbook/10103/film-events/in-cinema/1096/at-date/2027-01-08?attr=&lang=pl_PL",
+    "index": 96,
+    "checked_at": "2026-12-30T13:06:55.635633+00:00",
+    "status": 200,
+    "final_url": "https://www.cinema-city.pl/pl/data-api-service/v1/quickbook/10103/film-events/in-cinema/1096/at-date/2027-01-08?attr=&lang=pl_PL",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinema-city.pl/pl/data-api-service/v1/quickbook/10103/film-events/in-cinema/1096/at-date/2027-01-09?attr=&lang=pl_PL",
+    "index": 97,
+    "checked_at": "2026-12-30T13:06:55.637979+00:00",
+    "status": 200,
+    "final_url": "https://www.cinema-city.pl/pl/data-api-service/v1/quickbook/10103/film-events/in-cinema/1096/at-date/2027-01-09?attr=&lang=pl_PL",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinema-city.pl/pl/data-api-service/v1/quickbook/10103/film-events/in-cinema/1096/at-date/2027-01-10?attr=&lang=pl_PL",
+    "index": 98,
+    "checked_at": "2026-12-30T13:06:55.730784+00:00",
+    "status": 200,
+    "final_url": "https://www.cinema-city.pl/pl/data-api-service/v1/quickbook/10103/film-events/in-cinema/1096/at-date/2027-01-10?attr=&lang=pl_PL",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinema-city.pl/pl/data-api-service/v1/quickbook/10103/film-events/in-cinema/1070/at-date/2027-01-08?attr=&lang=pl_PL",
+    "index": 99,
+    "checked_at": "2026-12-30T13:06:55.732583+00:00",
+    "status": 200,
+    "final_url": "https://www.cinema-city.pl/pl/data-api-service/v1/quickbook/10103/film-events/in-cinema/1070/at-date/2027-01-08?attr=&lang=pl_PL",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinema-city.pl/pl/data-api-service/v1/quickbook/10103/film-events/in-cinema/1070/at-date/2027-01-09?attr=&lang=pl_PL",
+    "index": 100,
+    "checked_at": "2026-12-30T13:06:55.734165+00:00",
+    "status": 200,
+    "final_url": "https://www.cinema-city.pl/pl/data-api-service/v1/quickbook/10103/film-events/in-cinema/1070/at-date/2027-01-09?attr=&lang=pl_PL",
+    "title": [],
+    "links": []
+  },
+  {
+    "url": "https://www.cinema-city.pl/pl/data-api-service/v1/quickbook/10103/film-events/in-cinema/1070/at-date/2027-01-10?attr=&lang=pl_PL",
+    "index": 101,
+    "checked_at": "2026-12-30T13:06:55.736364+00:00",
+    "status": 200,
+    "final_url": "https://www.cinema-city.pl/pl/data-api-service/v1/quickbook/10103/film-events/in-cinema/1070/at-date/2027-01-10?attr=&lang=pl_PL",
+    "title": [],
+    "links": []
+  }
+]

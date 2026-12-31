@@ -1,0 +1,6281 @@
+[
+  {
+    "index": 70,
+    "event": {
+      "id": "309088",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-03",
+      "eventDateTime": "2027-01-03T11:00:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/309088?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/309088",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/309088?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/309088?lang=en",
+      "presentationCode": "309088",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 11",
+      "auditoriumTinyName": "11"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Open World UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-24T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ]
+    }
+  },
+  {
+    "index": 70,
+    "event": {
+      "id": "307993",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-03",
+      "eventDateTime": "2027-01-03T12:40:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/307993?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/307993",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/307993?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/307993?lang=en",
+      "presentationCode": "307993",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 70,
+    "event": {
+      "id": "309064",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-03",
+      "eventDateTime": "2027-01-03T13:50:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/309064?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/309064",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/309064?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/309064?lang=en",
+      "presentationCode": "309064",
+      "soldOut": false,
+      "availabilityRatio": 0.9645,
+      "auditorium": "Sál 09",
+      "auditoriumTinyName": "9"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Open World UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-24T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ]
+    }
+  },
+  {
+    "index": 70,
+    "event": {
+      "id": "308037",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-03",
+      "eventDateTime": "2027-01-03T15:50:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308037?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308037",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308037?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/308037?lang=en",
+      "presentationCode": "308037",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 70,
+    "event": {
+      "id": "308053",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-03",
+      "eventDateTime": "2027-01-03T16:00:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308053?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308053",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308053?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/308053?lang=en",
+      "presentationCode": "308053",
+      "soldOut": false,
+      "availabilityRatio": 0.9448,
+      "auditorium": "Sál 11",
+      "auditoriumTinyName": "11"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Open World UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-24T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ]
+    }
+  },
+  {
+    "index": 70,
+    "event": {
+      "id": "309089",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-03",
+      "eventDateTime": "2027-01-03T20:00:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/309089?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/309089",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/309089?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/309089?lang=en",
+      "presentationCode": "309089",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 09",
+      "auditoriumTinyName": "9"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Open World UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-24T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ]
+    }
+  },
+  {
+    "index": 70,
+    "event": {
+      "id": "308045",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-03",
+      "eventDateTime": "2027-01-03T21:30:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308045?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308045",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308045?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/308045?lang=en",
+      "presentationCode": "308045",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 71,
+    "event": {
+      "id": "307994",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-04",
+      "eventDateTime": "2027-01-04T12:40:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/307994?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/307994",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/307994?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/307994?lang=en",
+      "presentationCode": "307994",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 71,
+    "event": {
+      "id": "309066",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-04",
+      "eventDateTime": "2027-01-04T14:00:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/309066?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/309066",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/309066?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/309066?lang=en",
+      "presentationCode": "309066",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 09",
+      "auditoriumTinyName": "9"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Open World UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-24T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ]
+    }
+  },
+  {
+    "index": 71,
+    "event": {
+      "id": "308038",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-04",
+      "eventDateTime": "2027-01-04T15:50:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308038?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308038",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308038?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/308038?lang=en",
+      "presentationCode": "308038",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 71,
+    "event": {
+      "id": "308054",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-04",
+      "eventDateTime": "2027-01-04T16:00:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308054?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308054",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308054?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/308054?lang=en",
+      "presentationCode": "308054",
+      "soldOut": false,
+      "availabilityRatio": 0.9834,
+      "auditorium": "Sál 11",
+      "auditoriumTinyName": "11"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Open World UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-24T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ]
+    }
+  },
+  {
+    "index": 71,
+    "event": {
+      "id": "308165",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-04",
+      "eventDateTime": "2027-01-04T22:00:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308165?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308165",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308165?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/308165?lang=en",
+      "presentationCode": "308165",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 72,
+    "event": {
+      "id": "309060",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-05",
+      "eventDateTime": "2027-01-05T12:40:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/309060?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/309060",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/309060?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/309060?lang=en",
+      "presentationCode": "309060",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 72,
+    "event": {
+      "id": "309067",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-05",
+      "eventDateTime": "2027-01-05T14:00:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/309067?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/309067",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/309067?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/309067?lang=en",
+      "presentationCode": "309067",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 09",
+      "auditoriumTinyName": "9"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Open World UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-24T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ]
+    }
+  },
+  {
+    "index": 72,
+    "event": {
+      "id": "308039",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-05",
+      "eventDateTime": "2027-01-05T15:50:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308039?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308039",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308039?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/308039?lang=en",
+      "presentationCode": "308039",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 72,
+    "event": {
+      "id": "308055",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-05",
+      "eventDateTime": "2027-01-05T16:00:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308055?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308055",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308055?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/308055?lang=en",
+      "presentationCode": "308055",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 11",
+      "auditoriumTinyName": "11"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Open World UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-24T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ]
+    }
+  },
+  {
+    "index": 72,
+    "event": {
+      "id": "308047",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-05",
+      "eventDateTime": "2027-01-05T22:00:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308047?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308047",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308047?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/308047?lang=en",
+      "presentationCode": "308047",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 73,
+    "event": {
+      "id": "307996",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-06",
+      "eventDateTime": "2027-01-06T12:40:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/307996?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/307996",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/307996?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/307996?lang=en",
+      "presentationCode": "307996",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 73,
+    "event": {
+      "id": "308040",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-06",
+      "eventDateTime": "2027-01-06T15:50:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308040?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308040",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308040?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/308040?lang=en",
+      "presentationCode": "308040",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 73,
+    "event": {
+      "id": "308056",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-06",
+      "eventDateTime": "2027-01-06T16:00:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308056?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308056",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308056?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/308056?lang=en",
+      "presentationCode": "308056",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 11",
+      "auditoriumTinyName": "11"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Open World UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-24T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ]
+    }
+  },
+  {
+    "index": 73,
+    "event": {
+      "id": "308048",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-06",
+      "eventDateTime": "2027-01-06T22:00:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308048?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308048",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308048?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/308048?lang=en",
+      "presentationCode": "308048",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 74,
+    "event": {
+      "id": "308239",
+      "filmId": "7879s2r1",
+      "cinemaId": "1033",
+      "businessDay": "2027-01-03",
+      "eventDateTime": "2027-01-03T14:20:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308239?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308239",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308239?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308239?lang=en",
+      "presentationCode": "308239",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 74,
+    "event": {
+      "id": "308152",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1033",
+      "businessDay": "2027-01-03",
+      "eventDateTime": "2027-01-03T17:30:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308152?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308152",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308152?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308152?lang=en",
+      "presentationCode": "308152",
+      "soldOut": false,
+      "availabilityRatio": 0.9775,
+      "auditorium": "Sál 07",
+      "auditoriumTinyName": "7"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Open World UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-24T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    }
+  },
+  {
+    "index": 74,
+    "event": {
+      "id": "308244",
+      "filmId": "7879s2r1",
+      "cinemaId": "1033",
+      "businessDay": "2027-01-03",
+      "eventDateTime": "2027-01-03T17:30:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308244?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308244",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308244?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308244?lang=en",
+      "presentationCode": "308244",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 74,
+    "event": {
+      "id": "308157",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1033",
+      "businessDay": "2027-01-03",
+      "eventDateTime": "2027-01-03T20:10:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308157?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308157",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308157?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308157?lang=en",
+      "presentationCode": "308157",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 07",
+      "auditoriumTinyName": "7"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Open World UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-24T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    }
+  },
+  {
+    "index": 75,
+    "event": {
+      "id": "308240",
+      "filmId": "7879s2r1",
+      "cinemaId": "1033",
+      "businessDay": "2027-01-04",
+      "eventDateTime": "2027-01-04T14:20:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308240?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308240",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308240?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308240?lang=en",
+      "presentationCode": "308240",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 75,
+    "event": {
+      "id": "308153",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1033",
+      "businessDay": "2027-01-04",
+      "eventDateTime": "2027-01-04T17:30:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308153?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308153",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308153?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308153?lang=en",
+      "presentationCode": "308153",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 07",
+      "auditoriumTinyName": "7"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Open World UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-24T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    }
+  },
+  {
+    "index": 75,
+    "event": {
+      "id": "308245",
+      "filmId": "7879s2r1",
+      "cinemaId": "1033",
+      "businessDay": "2027-01-04",
+      "eventDateTime": "2027-01-04T17:30:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308245?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308245",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308245?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308245?lang=en",
+      "presentationCode": "308245",
+      "soldOut": false,
+      "availabilityRatio": 0.975,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 75,
+    "event": {
+      "id": "308158",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1033",
+      "businessDay": "2027-01-04",
+      "eventDateTime": "2027-01-04T20:10:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308158?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308158",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308158?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308158?lang=en",
+      "presentationCode": "308158",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 07",
+      "auditoriumTinyName": "7"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Open World UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-24T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    }
+  },
+  {
+    "index": 76,
+    "event": {
+      "id": "308241",
+      "filmId": "7879s2r1",
+      "cinemaId": "1033",
+      "businessDay": "2027-01-05",
+      "eventDateTime": "2027-01-05T14:20:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308241?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308241",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308241?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308241?lang=en",
+      "presentationCode": "308241",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 76,
+    "event": {
+      "id": "308154",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1033",
+      "businessDay": "2027-01-05",
+      "eventDateTime": "2027-01-05T17:30:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308154?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308154",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308154?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308154?lang=en",
+      "presentationCode": "308154",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 07",
+      "auditoriumTinyName": "7"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Open World UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-24T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    }
+  },
+  {
+    "index": 76,
+    "event": {
+      "id": "308246",
+      "filmId": "7879s2r1",
+      "cinemaId": "1033",
+      "businessDay": "2027-01-05",
+      "eventDateTime": "2027-01-05T17:30:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308246?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308246",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308246?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308246?lang=en",
+      "presentationCode": "308246",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 76,
+    "event": {
+      "id": "308159",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1033",
+      "businessDay": "2027-01-05",
+      "eventDateTime": "2027-01-05T20:10:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308159?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308159",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308159?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308159?lang=en",
+      "presentationCode": "308159",
+      "soldOut": false,
+      "availabilityRatio": 0.9551,
+      "auditorium": "Sál 07",
+      "auditoriumTinyName": "7"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Open World UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-24T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    }
+  },
+  {
+    "index": 77,
+    "event": {
+      "id": "308242",
+      "filmId": "7879s2r1",
+      "cinemaId": "1033",
+      "businessDay": "2027-01-06",
+      "eventDateTime": "2027-01-06T14:20:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308242?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308242",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308242?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308242?lang=en",
+      "presentationCode": "308242",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 77,
+    "event": {
+      "id": "308155",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1033",
+      "businessDay": "2027-01-06",
+      "eventDateTime": "2027-01-06T17:30:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308155?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308155",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308155?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308155?lang=en",
+      "presentationCode": "308155",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 07",
+      "auditoriumTinyName": "7"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Open World UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-24T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    }
+  },
+  {
+    "index": 77,
+    "event": {
+      "id": "308247",
+      "filmId": "7879s2r1",
+      "cinemaId": "1033",
+      "businessDay": "2027-01-06",
+      "eventDateTime": "2027-01-06T17:30:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308247?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308247",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308247?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308247?lang=en",
+      "presentationCode": "308247",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 77,
+    "event": {
+      "id": "308160",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1033",
+      "businessDay": "2027-01-06",
+      "eventDateTime": "2027-01-06T20:10:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308160?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308160",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308160?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308160?lang=en",
+      "presentationCode": "308160",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 07",
+      "auditoriumTinyName": "7"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Open World UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-24T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    }
+  },
+  {
+    "index": 78,
+    "event": {
+      "id": "303458",
+      "filmId": "0828d2sx1",
+      "cinemaId": "1035",
+      "businessDay": "2026-12-30",
+      "eventDateTime": "2026-12-30T17:30:00",
+      "attributeIds": [
+        "2d",
+        "comedy",
+        "family",
+        "first-subbed-lang-cs",
+        "subbed",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "uk"
+        ],
+        "dubbed": [],
+        "voiceover": [],
+        "subtitles": [
+          "cs"
+        ]
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/303458?lang=en",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/303458",
+          "params": {
+            "lang": "en-GB"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/303458?lang=en",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1035/303458?lang=en",
+      "presentationCode": "303458",
+      "soldOut": false,
+      "availabilityRatio": 0.7265,
+      "auditorium": "Sál 07",
+      "auditoriumTinyName": "7"
+    },
+    "film": {
+      "id": "0828d2sx1",
+      "name": "Rodinné svátky",
+      "length": 95,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/0828D2SX1.jpg",
+      "videoLink": null,
+      "link": "https://www.cinemacity.cz/films/rodinne-svatky/0828d2sx1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-24T00:00:00",
+      "languages": {
+        "original": [
+          "uk"
+        ],
+        "dubbed": [],
+        "voiceover": [],
+        "subtitles": [
+          "cs"
+        ]
+      },
+      "attributeIds": [
+        "2d",
+        "comedy",
+        "family",
+        "first-subbed-lang-cs",
+        "subbed",
+        "suitable-for-all"
+      ]
+    }
+  },
+  {
+    "index": 79,
+    "event": {
+      "id": "114190",
+      "filmId": "7879s2r1",
+      "cinemaId": "1010",
+      "businessDay": "2026-12-30",
+      "eventDateTime": "2026-12-30T16:50:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114190?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114190",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114190?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1010/114190?lang=sk",
+      "presentationCode": "114190",
+      "soldOut": false,
+      "availabilityRatio": 0.8987,
+      "auditorium": "Sala 12",
+      "auditoriumTinyName": "12"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Zrod Doctora Dooma UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=Wn-W7UsTdXQ",
+      "link": "https://www.cinemacity.sk/films/avengers-zrod-doctora-dooma-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 79,
+    "event": {
+      "id": "114146",
+      "filmId": "8105s2r1",
+      "cinemaId": "1010",
+      "businessDay": "2026-12-30",
+      "eventDateTime": "2026-12-30T20:00:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114146?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114146",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114146?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1010/114146?lang=sk",
+      "presentationCode": "114146",
+      "soldOut": false,
+      "availabilityRatio": 0.8734,
+      "auditorium": "Sala 12",
+      "auditoriumTinyName": "12"
+    },
+    "film": {
+      "id": "8105s2r1",
+      "name": "Duna: Část tretia UKR",
+      "length": 150,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/8105S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=1DK2prdrZIE",
+      "link": "https://www.cinemacity.sk/films/duna-cast-tretia-ukr/8105s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ]
+    }
+  },
+  {
+    "index": 80,
+    "event": {
+      "id": "115437",
+      "filmId": "7879s2r1",
+      "cinemaId": "1010",
+      "businessDay": "2027-01-01",
+      "eventDateTime": "2027-01-01T14:00:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/115437?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/115437",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/115437?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1010/115437?lang=sk",
+      "presentationCode": "115437",
+      "soldOut": false,
+      "availabilityRatio": 0.9873,
+      "auditorium": "Sala 12",
+      "auditoriumTinyName": "12"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Zrod Doctora Dooma UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=Wn-W7UsTdXQ",
+      "link": "https://www.cinemacity.sk/films/avengers-zrod-doctora-dooma-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 80,
+    "event": {
+      "id": "115438",
+      "filmId": "8105s2r1",
+      "cinemaId": "1010",
+      "businessDay": "2027-01-01",
+      "eventDateTime": "2027-01-01T17:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/115438?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/115438",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/115438?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1010/115438?lang=sk",
+      "presentationCode": "115438",
+      "soldOut": false,
+      "availabilityRatio": 0.962,
+      "auditorium": "Sala 12",
+      "auditoriumTinyName": "12"
+    },
+    "film": {
+      "id": "8105s2r1",
+      "name": "Duna: Část tretia UKR",
+      "length": 150,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/8105S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=1DK2prdrZIE",
+      "link": "https://www.cinemacity.sk/films/duna-cast-tretia-ukr/8105s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ]
+    }
+  },
+  {
+    "index": 81,
+    "event": {
+      "id": "115287",
+      "filmId": "7879s2r1",
+      "cinemaId": "1010",
+      "businessDay": "2027-01-02",
+      "eventDateTime": "2027-01-02T15:40:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/115287?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/115287",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/115287?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1010/115287?lang=sk",
+      "presentationCode": "115287",
+      "soldOut": false,
+      "availabilityRatio": 0.9494,
+      "auditorium": "Sala 12",
+      "auditoriumTinyName": "12"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Zrod Doctora Dooma UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=Wn-W7UsTdXQ",
+      "link": "https://www.cinemacity.sk/films/avengers-zrod-doctora-dooma-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 82,
+    "event": {
+      "id": "115148",
+      "filmId": "7879s2r1",
+      "cinemaId": "1010",
+      "businessDay": "2027-01-03",
+      "eventDateTime": "2027-01-03T13:40:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/115148?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/115148",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/115148?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1010/115148?lang=sk",
+      "presentationCode": "115148",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 12",
+      "auditoriumTinyName": "12"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Zrod Doctora Dooma UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=Wn-W7UsTdXQ",
+      "link": "https://www.cinemacity.sk/films/avengers-zrod-doctora-dooma-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 82,
+    "event": {
+      "id": "115151",
+      "filmId": "8105s2r1",
+      "cinemaId": "1010",
+      "businessDay": "2027-01-03",
+      "eventDateTime": "2027-01-03T16:50:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/115151?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/115151",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/115151?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1010/115151?lang=sk",
+      "presentationCode": "115151",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 12",
+      "auditoriumTinyName": "12"
+    },
+    "film": {
+      "id": "8105s2r1",
+      "name": "Duna: Část tretia UKR",
+      "length": 150,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/8105S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=1DK2prdrZIE",
+      "link": "https://www.cinemacity.sk/films/duna-cast-tretia-ukr/8105s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ]
+    }
+  },
+  {
+    "index": 83,
+    "event": {
+      "id": "115257",
+      "filmId": "7879s2r1",
+      "cinemaId": "1010",
+      "businessDay": "2027-01-04",
+      "eventDateTime": "2027-01-04T13:40:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/115257?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/115257",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/115257?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1010/115257?lang=sk",
+      "presentationCode": "115257",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 12",
+      "auditoriumTinyName": "12"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Zrod Doctora Dooma UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=Wn-W7UsTdXQ",
+      "link": "https://www.cinemacity.sk/films/avengers-zrod-doctora-dooma-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 83,
+    "event": {
+      "id": "115258",
+      "filmId": "8105s2r1",
+      "cinemaId": "1010",
+      "businessDay": "2027-01-04",
+      "eventDateTime": "2027-01-04T16:50:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/115258?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/115258",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/115258?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1010/115258?lang=sk",
+      "presentationCode": "115258",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 12",
+      "auditoriumTinyName": "12"
+    },
+    "film": {
+      "id": "8105s2r1",
+      "name": "Duna: Část tretia UKR",
+      "length": 150,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/8105S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=1DK2prdrZIE",
+      "link": "https://www.cinemacity.sk/films/duna-cast-tretia-ukr/8105s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ]
+    }
+  },
+  {
+    "index": 84,
+    "event": {
+      "id": "115352",
+      "filmId": "7879s2r1",
+      "cinemaId": "1010",
+      "businessDay": "2027-01-05",
+      "eventDateTime": "2027-01-05T13:40:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/115352?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/115352",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/115352?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1010/115352?lang=sk",
+      "presentationCode": "115352",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 12",
+      "auditoriumTinyName": "12"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Zrod Doctora Dooma UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=Wn-W7UsTdXQ",
+      "link": "https://www.cinemacity.sk/films/avengers-zrod-doctora-dooma-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 84,
+    "event": {
+      "id": "115351",
+      "filmId": "8105s2r1",
+      "cinemaId": "1010",
+      "businessDay": "2027-01-05",
+      "eventDateTime": "2027-01-05T16:50:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/115351?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/115351",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/115351?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1010/115351?lang=sk",
+      "presentationCode": "115351",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 12",
+      "auditoriumTinyName": "12"
+    },
+    "film": {
+      "id": "8105s2r1",
+      "name": "Duna: Část tretia UKR",
+      "length": 150,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/8105S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=1DK2prdrZIE",
+      "link": "https://www.cinemacity.sk/films/duna-cast-tretia-ukr/8105s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ]
+    }
+  },
+  {
+    "index": 85,
+    "event": {
+      "id": "115393",
+      "filmId": "7879s2r1",
+      "cinemaId": "1010",
+      "businessDay": "2027-01-06",
+      "eventDateTime": "2027-01-06T13:40:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/115393?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/115393",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/115393?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1010/115393?lang=sk",
+      "presentationCode": "115393",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 12",
+      "auditoriumTinyName": "12"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Zrod Doctora Dooma UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=Wn-W7UsTdXQ",
+      "link": "https://www.cinemacity.sk/films/avengers-zrod-doctora-dooma-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 85,
+    "event": {
+      "id": "115392",
+      "filmId": "8105s2r1",
+      "cinemaId": "1010",
+      "businessDay": "2027-01-06",
+      "eventDateTime": "2027-01-06T16:50:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/115392?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/115392",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/115392?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1010/115392?lang=sk",
+      "presentationCode": "115392",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 12",
+      "auditoriumTinyName": "12"
+    },
+    "film": {
+      "id": "8105s2r1",
+      "name": "Duna: Část tretia UKR",
+      "length": 150,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/8105S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=1DK2prdrZIE",
+      "link": "https://www.cinemacity.sk/films/duna-cast-tretia-ukr/8105s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ]
+    }
+  },
+  {
+    "index": 86,
+    "event": {
+      "id": "113802",
+      "filmId": "7879s2r1",
+      "cinemaId": "1011",
+      "businessDay": "2026-12-30",
+      "eventDateTime": "2026-12-30T19:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/113802?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/113802",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/113802?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1011/113802?lang=sk",
+      "presentationCode": "113802",
+      "soldOut": false,
+      "availabilityRatio": 0.956,
+      "auditorium": "Sala 2",
+      "auditoriumTinyName": "2"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Zrod Doctora Dooma UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=Wn-W7UsTdXQ",
+      "link": "https://www.cinemacity.sk/films/avengers-zrod-doctora-dooma-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 86,
+    "event": {
+      "id": "113822",
+      "filmId": "8105s2r1",
+      "cinemaId": "1011",
+      "businessDay": "2026-12-30",
+      "eventDateTime": "2026-12-30T19:50:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/113822?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/113822",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/113822?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1011/113822?lang=sk",
+      "presentationCode": "113822",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 1",
+      "auditoriumTinyName": "1"
+    },
+    "film": {
+      "id": "8105s2r1",
+      "name": "Duna: Část tretia UKR",
+      "length": 150,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/8105S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=1DK2prdrZIE",
+      "link": "https://www.cinemacity.sk/films/duna-cast-tretia-ukr/8105s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ]
+    }
+  },
+  {
+    "index": 87,
+    "event": {
+      "id": "114498",
+      "filmId": "7879s2r1",
+      "cinemaId": "1011",
+      "businessDay": "2027-01-01",
+      "eventDateTime": "2027-01-01T20:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114498?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114498",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114498?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1011/114498?lang=sk",
+      "presentationCode": "114498",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 2",
+      "auditoriumTinyName": "2"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Zrod Doctora Dooma UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=Wn-W7UsTdXQ",
+      "link": "https://www.cinemacity.sk/films/avengers-zrod-doctora-dooma-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 89,
+    "event": {
+      "id": "114662",
+      "filmId": "7879s2r1",
+      "cinemaId": "1011",
+      "businessDay": "2027-01-03",
+      "eventDateTime": "2027-01-03T20:00:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114662?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114662",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114662?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1011/114662?lang=sk",
+      "presentationCode": "114662",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 2",
+      "auditoriumTinyName": "2"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Zrod Doctora Dooma UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=Wn-W7UsTdXQ",
+      "link": "https://www.cinemacity.sk/films/avengers-zrod-doctora-dooma-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 90,
+    "event": {
+      "id": "114667",
+      "filmId": "8105s2r1",
+      "cinemaId": "1011",
+      "businessDay": "2027-01-04",
+      "eventDateTime": "2027-01-04T17:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114667?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114667",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114667?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1011/114667?lang=sk",
+      "presentationCode": "114667",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 2",
+      "auditoriumTinyName": "2"
+    },
+    "film": {
+      "id": "8105s2r1",
+      "name": "Duna: Část tretia UKR",
+      "length": 150,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/8105S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=1DK2prdrZIE",
+      "link": "https://www.cinemacity.sk/films/duna-cast-tretia-ukr/8105s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ]
+    }
+  },
+  {
+    "index": 90,
+    "event": {
+      "id": "114668",
+      "filmId": "7879s2r1",
+      "cinemaId": "1011",
+      "businessDay": "2027-01-04",
+      "eventDateTime": "2027-01-04T20:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114668?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114668",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114668?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1011/114668?lang=sk",
+      "presentationCode": "114668",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 2",
+      "auditoriumTinyName": "2"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Zrod Doctora Dooma UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=Wn-W7UsTdXQ",
+      "link": "https://www.cinemacity.sk/films/avengers-zrod-doctora-dooma-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 91,
+    "event": {
+      "id": "114703",
+      "filmId": "8105s2r1",
+      "cinemaId": "1011",
+      "businessDay": "2027-01-05",
+      "eventDateTime": "2027-01-05T17:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114703?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114703",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114703?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1011/114703?lang=sk",
+      "presentationCode": "114703",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 2",
+      "auditoriumTinyName": "2"
+    },
+    "film": {
+      "id": "8105s2r1",
+      "name": "Duna: Část tretia UKR",
+      "length": 150,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/8105S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=1DK2prdrZIE",
+      "link": "https://www.cinemacity.sk/films/duna-cast-tretia-ukr/8105s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ]
+    }
+  },
+  {
+    "index": 91,
+    "event": {
+      "id": "114701",
+      "filmId": "7879s2r1",
+      "cinemaId": "1011",
+      "businessDay": "2027-01-05",
+      "eventDateTime": "2027-01-05T20:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114701?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114701",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114701?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1011/114701?lang=sk",
+      "presentationCode": "114701",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 2",
+      "auditoriumTinyName": "2"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Zrod Doctora Dooma UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=Wn-W7UsTdXQ",
+      "link": "https://www.cinemacity.sk/films/avengers-zrod-doctora-dooma-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 92,
+    "event": {
+      "id": "114704",
+      "filmId": "8105s2r1",
+      "cinemaId": "1011",
+      "businessDay": "2027-01-06",
+      "eventDateTime": "2027-01-06T17:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114704?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114704",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114704?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1011/114704?lang=sk",
+      "presentationCode": "114704",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 2",
+      "auditoriumTinyName": "2"
+    },
+    "film": {
+      "id": "8105s2r1",
+      "name": "Duna: Část tretia UKR",
+      "length": 150,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/8105S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=1DK2prdrZIE",
+      "link": "https://www.cinemacity.sk/films/duna-cast-tretia-ukr/8105s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ]
+    }
+  },
+  {
+    "index": 92,
+    "event": {
+      "id": "114702",
+      "filmId": "7879s2r1",
+      "cinemaId": "1011",
+      "businessDay": "2027-01-06",
+      "eventDateTime": "2027-01-06T20:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114702?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114702",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114702?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1011/114702?lang=sk",
+      "presentationCode": "114702",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 2",
+      "auditoriumTinyName": "2"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Zrod Doctora Dooma UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=Wn-W7UsTdXQ",
+      "link": "https://www.cinemacity.sk/films/avengers-zrod-doctora-dooma-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    }
+  },
+  {
+    "index": 93,
+    "event": {
+      "id": "1882422",
+      "filmId": "8392d2r1",
+      "cinemaId": "1074",
+      "businessDay": "2027-01-08",
+      "eventDateTime": "2027-01-08T16:10:00",
+      "attributeIds": [
+        "2d",
+        "adventure",
+        "animation",
+        "dubbed",
+        "dubbed-lang-uk",
+        "family",
+        "na"
+      ],
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinema-city.pl/api/order/1882422?lang=pl",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinema-city.pl/api/order/1882422",
+          "params": {
+            "lang": "pl-PL"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinema-city.pl/api/order/1882422?lang=pl",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinema-city.pl/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinema-city.pl/pl/booking-router/launch/1074/1882422?lang=pl",
+      "presentationCode": "1882422",
+      "soldOut": false,
+      "availabilityRatio": 0.9856,
+      "auditorium": "Sala 4 - Familijne",
+      "auditoriumTinyName": "S04"
+    },
+    "film": {
+      "id": "8392d2r1",
+      "name": "Angry Birds 3 Film ukraiński dubbing",
+      "length": 97,
+      "posterLink": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8392D2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=waUfa7UHHKM",
+      "link": "https://www.cinema-city.pl/filmy/angry-birds-3-film-ukrainski-dubbing/8392d2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2027-01-08T00:00:00",
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "adventure",
+        "animation",
+        "dubbed",
+        "dubbed-lang-uk",
+        "family",
+        "na"
+      ]
+    }
+  },
+  {
+    "index": 93,
+    "event": {
+      "id": "1873584",
+      "filmId": "8414s2r1",
+      "cinemaId": "1074",
+      "businessDay": "2027-01-08",
+      "eventDateTime": "2027-01-08T18:30:00",
+      "attributeIds": [
+        "2d",
+        "dubbed",
+        "dubbed-lang-uk",
+        "horror",
+        "na"
+      ],
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinema-city.pl/api/order/1873584?lang=pl",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinema-city.pl/api/order/1873584",
+          "params": {
+            "lang": "pl-PL"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinema-city.pl/api/order/1873584?lang=pl",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinema-city.pl/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinema-city.pl/pl/booking-router/launch/1074/1873584?lang=pl",
+      "presentationCode": "1873584",
+      "soldOut": false,
+      "availabilityRatio": 0.9568,
+      "auditorium": "Sala 4 - Familijne",
+      "auditoriumTinyName": "S04"
+    },
+    "film": {
+      "id": "8414s2r1",
+      "name": "Werwulf ukraiński dubbing",
+      "length": 120,
+      "posterLink": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8414S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=IiFZCHjujw4",
+      "link": "https://www.cinema-city.pl/filmy/werwulf-ukrainski-dubbing/8414s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2027-01-08T00:00:00",
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "dubbed",
+        "dubbed-lang-uk",
+        "horror",
+        "na"
+      ]
+    }
+  },
+  {
+    "index": 94,
+    "event": {
+      "id": "1882423",
+      "filmId": "8392d2r1",
+      "cinemaId": "1074",
+      "businessDay": "2027-01-09",
+      "eventDateTime": "2027-01-09T16:10:00",
+      "attributeIds": [
+        "2d",
+        "adventure",
+        "animation",
+        "dubbed",
+        "dubbed-lang-uk",
+        "family",
+        "na"
+      ],
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinema-city.pl/api/order/1882423?lang=pl",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinema-city.pl/api/order/1882423",
+          "params": {
+            "lang": "pl-PL"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinema-city.pl/api/order/1882423?lang=pl",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinema-city.pl/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinema-city.pl/pl/booking-router/launch/1074/1882423?lang=pl",
+      "presentationCode": "1882423",
+      "soldOut": false,
+      "availabilityRatio": 0.9712,
+      "auditorium": "Sala 4 - Familijne",
+      "auditoriumTinyName": "S04"
+    },
+    "film": {
+      "id": "8392d2r1",
+      "name": "Angry Birds 3 Film ukraiński dubbing",
+      "length": 97,
+      "posterLink": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8392D2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=waUfa7UHHKM",
+      "link": "https://www.cinema-city.pl/filmy/angry-birds-3-film-ukrainski-dubbing/8392d2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2027-01-08T00:00:00",
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "adventure",
+        "animation",
+        "dubbed",
+        "dubbed-lang-uk",
+        "family",
+        "na"
+      ]
+    }
+  },
+  {
+    "index": 94,
+    "event": {
+      "id": "1873594",
+      "filmId": "8414s2r1",
+      "cinemaId": "1074",
+      "businessDay": "2027-01-09",
+      "eventDateTime": "2027-01-09T18:30:00",
+      "attributeIds": [
+        "2d",
+        "dubbed",
+        "dubbed-lang-uk",
+        "horror",
+        "na"
+      ],
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinema-city.pl/api/order/1873594?lang=pl",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinema-city.pl/api/order/1873594",
+          "params": {
+            "lang": "pl-PL"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinema-city.pl/api/order/1873594?lang=pl",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinema-city.pl/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinema-city.pl/pl/booking-router/launch/1074/1873594?lang=pl",
+      "presentationCode": "1873594",
+      "soldOut": false,
+      "availabilityRatio": 0.9712,
+      "auditorium": "Sala 4 - Familijne",
+      "auditoriumTinyName": "S04"
+    },
+    "film": {
+      "id": "8414s2r1",
+      "name": "Werwulf ukraiński dubbing",
+      "length": 120,
+      "posterLink": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8414S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=IiFZCHjujw4",
+      "link": "https://www.cinema-city.pl/filmy/werwulf-ukrainski-dubbing/8414s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2027-01-08T00:00:00",
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "dubbed",
+        "dubbed-lang-uk",
+        "horror",
+        "na"
+      ]
+    }
+  },
+  {
+    "index": 95,
+    "event": {
+      "id": "1882424",
+      "filmId": "8392d2r1",
+      "cinemaId": "1074",
+      "businessDay": "2027-01-10",
+      "eventDateTime": "2027-01-10T16:10:00",
+      "attributeIds": [
+        "2d",
+        "adventure",
+        "animation",
+        "dubbed",
+        "dubbed-lang-uk",
+        "family",
+        "na"
+      ],
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinema-city.pl/api/order/1882424?lang=pl",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinema-city.pl/api/order/1882424",
+          "params": {
+            "lang": "pl-PL"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinema-city.pl/api/order/1882424?lang=pl",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinema-city.pl/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinema-city.pl/pl/booking-router/launch/1074/1882424?lang=pl",
+      "presentationCode": "1882424",
+      "soldOut": false,
+      "availabilityRatio": 0.8849,
+      "auditorium": "Sala 4 - Familijne",
+      "auditoriumTinyName": "S04"
+    },
+    "film": {
+      "id": "8392d2r1",
+      "name": "Angry Birds 3 Film ukraiński dubbing",
+      "length": 97,
+      "posterLink": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8392D2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=waUfa7UHHKM",
+      "link": "https://www.cinema-city.pl/filmy/angry-birds-3-film-ukrainski-dubbing/8392d2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2027-01-08T00:00:00",
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "adventure",
+        "animation",
+        "dubbed",
+        "dubbed-lang-uk",
+        "family",
+        "na"
+      ]
+    }
+  },
+  {
+    "index": 95,
+    "event": {
+      "id": "1873595",
+      "filmId": "8414s2r1",
+      "cinemaId": "1074",
+      "businessDay": "2027-01-10",
+      "eventDateTime": "2027-01-10T18:30:00",
+      "attributeIds": [
+        "2d",
+        "dubbed",
+        "dubbed-lang-uk",
+        "horror",
+        "na"
+      ],
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinema-city.pl/api/order/1873595?lang=pl",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinema-city.pl/api/order/1873595",
+          "params": {
+            "lang": "pl-PL"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinema-city.pl/api/order/1873595?lang=pl",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinema-city.pl/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinema-city.pl/pl/booking-router/launch/1074/1873595?lang=pl",
+      "presentationCode": "1873595",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 4 - Familijne",
+      "auditoriumTinyName": "S04"
+    },
+    "film": {
+      "id": "8414s2r1",
+      "name": "Werwulf ukraiński dubbing",
+      "length": 120,
+      "posterLink": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8414S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=IiFZCHjujw4",
+      "link": "https://www.cinema-city.pl/filmy/werwulf-ukrainski-dubbing/8414s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2027-01-08T00:00:00",
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "dubbed",
+        "dubbed-lang-uk",
+        "horror",
+        "na"
+      ]
+    }
+  },
+  {
+    "index": 96,
+    "event": {
+      "id": "1881792",
+      "filmId": "8392d2r1",
+      "cinemaId": "1096",
+      "businessDay": "2027-01-08",
+      "eventDateTime": "2027-01-08T16:00:00",
+      "attributeIds": [
+        "2d",
+        "adventure",
+        "animation",
+        "dubbed",
+        "dubbed-lang-uk",
+        "family",
+        "na"
+      ],
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinema-city.pl/api/order/1881792?lang=pl",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinema-city.pl/api/order/1881792",
+          "params": {
+            "lang": "pl-PL"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinema-city.pl/api/order/1881792?lang=pl",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinema-city.pl/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinema-city.pl/pl/booking-router/launch/1096/1881792?lang=pl",
+      "presentationCode": "1881792",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 4",
+      "auditoriumTinyName": "S04"
+    },
+    "film": {
+      "id": "8392d2r1",
+      "name": "Angry Birds 3 Film ukraiński dubbing",
+      "length": 97,
+      "posterLink": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8392D2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=waUfa7UHHKM",
+      "link": "https://www.cinema-city.pl/filmy/angry-birds-3-film-ukrainski-dubbing/8392d2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2027-01-08T00:00:00",
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "adventure",
+        "animation",
+        "dubbed",
+        "dubbed-lang-uk",
+        "family",
+        "na"
+      ]
+    }
+  },
+  {
+    "index": 96,
+    "event": {
+      "id": "1873561",
+      "filmId": "8414s2r1",
+      "cinemaId": "1096",
+      "businessDay": "2027-01-08",
+      "eventDateTime": "2027-01-08T18:20:00",
+      "attributeIds": [
+        "2d",
+        "dubbed",
+        "dubbed-lang-uk",
+        "horror",
+        "na"
+      ],
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinema-city.pl/api/order/1873561?lang=pl",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinema-city.pl/api/order/1873561",
+          "params": {
+            "lang": "pl-PL"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinema-city.pl/api/order/1873561?lang=pl",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinema-city.pl/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinema-city.pl/pl/booking-router/launch/1096/1873561?lang=pl",
+      "presentationCode": "1873561",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 4",
+      "auditoriumTinyName": "S04"
+    },
+    "film": {
+      "id": "8414s2r1",
+      "name": "Werwulf ukraiński dubbing",
+      "length": 120,
+      "posterLink": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8414S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=IiFZCHjujw4",
+      "link": "https://www.cinema-city.pl/filmy/werwulf-ukrainski-dubbing/8414s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2027-01-08T00:00:00",
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "dubbed",
+        "dubbed-lang-uk",
+        "horror",
+        "na"
+      ]
+    }
+  },
+  {
+    "index": 97,
+    "event": {
+      "id": "1881807",
+      "filmId": "8392d2r1",
+      "cinemaId": "1096",
+      "businessDay": "2027-01-09",
+      "eventDateTime": "2027-01-09T16:00:00",
+      "attributeIds": [
+        "2d",
+        "adventure",
+        "animation",
+        "dubbed",
+        "dubbed-lang-uk",
+        "family",
+        "na"
+      ],
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinema-city.pl/api/order/1881807?lang=pl",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinema-city.pl/api/order/1881807",
+          "params": {
+            "lang": "pl-PL"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinema-city.pl/api/order/1881807?lang=pl",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinema-city.pl/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinema-city.pl/pl/booking-router/launch/1096/1881807?lang=pl",
+      "presentationCode": "1881807",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 4",
+      "auditoriumTinyName": "S04"
+    },
+    "film": {
+      "id": "8392d2r1",
+      "name": "Angry Birds 3 Film ukraiński dubbing",
+      "length": 97,
+      "posterLink": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8392D2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=waUfa7UHHKM",
+      "link": "https://www.cinema-city.pl/filmy/angry-birds-3-film-ukrainski-dubbing/8392d2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2027-01-08T00:00:00",
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "adventure",
+        "animation",
+        "dubbed",
+        "dubbed-lang-uk",
+        "family",
+        "na"
+      ]
+    }
+  },
+  {
+    "index": 97,
+    "event": {
+      "id": "1873573",
+      "filmId": "8414s2r1",
+      "cinemaId": "1096",
+      "businessDay": "2027-01-09",
+      "eventDateTime": "2027-01-09T18:20:00",
+      "attributeIds": [
+        "2d",
+        "dubbed",
+        "dubbed-lang-uk",
+        "horror",
+        "na"
+      ],
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinema-city.pl/api/order/1873573?lang=pl",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinema-city.pl/api/order/1873573",
+          "params": {
+            "lang": "pl-PL"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinema-city.pl/api/order/1873573?lang=pl",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinema-city.pl/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinema-city.pl/pl/booking-router/launch/1096/1873573?lang=pl",
+      "presentationCode": "1873573",
+      "soldOut": false,
+      "availabilityRatio": 0.9931,
+      "auditorium": "Sala 4",
+      "auditoriumTinyName": "S04"
+    },
+    "film": {
+      "id": "8414s2r1",
+      "name": "Werwulf ukraiński dubbing",
+      "length": 120,
+      "posterLink": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8414S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=IiFZCHjujw4",
+      "link": "https://www.cinema-city.pl/filmy/werwulf-ukrainski-dubbing/8414s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2027-01-08T00:00:00",
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "dubbed",
+        "dubbed-lang-uk",
+        "horror",
+        "na"
+      ]
+    }
+  },
+  {
+    "index": 98,
+    "event": {
+      "id": "1881817",
+      "filmId": "8392d2r1",
+      "cinemaId": "1096",
+      "businessDay": "2027-01-10",
+      "eventDateTime": "2027-01-10T16:00:00",
+      "attributeIds": [
+        "2d",
+        "adventure",
+        "animation",
+        "dubbed",
+        "dubbed-lang-uk",
+        "family",
+        "na"
+      ],
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinema-city.pl/api/order/1881817?lang=pl",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinema-city.pl/api/order/1881817",
+          "params": {
+            "lang": "pl-PL"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinema-city.pl/api/order/1881817?lang=pl",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinema-city.pl/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinema-city.pl/pl/booking-router/launch/1096/1881817?lang=pl",
+      "presentationCode": "1881817",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 4",
+      "auditoriumTinyName": "S04"
+    },
+    "film": {
+      "id": "8392d2r1",
+      "name": "Angry Birds 3 Film ukraiński dubbing",
+      "length": 97,
+      "posterLink": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8392D2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=waUfa7UHHKM",
+      "link": "https://www.cinema-city.pl/filmy/angry-birds-3-film-ukrainski-dubbing/8392d2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2027-01-08T00:00:00",
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "adventure",
+        "animation",
+        "dubbed",
+        "dubbed-lang-uk",
+        "family",
+        "na"
+      ]
+    }
+  },
+  {
+    "index": 98,
+    "event": {
+      "id": "1873574",
+      "filmId": "8414s2r1",
+      "cinemaId": "1096",
+      "businessDay": "2027-01-10",
+      "eventDateTime": "2027-01-10T18:20:00",
+      "attributeIds": [
+        "2d",
+        "dubbed",
+        "dubbed-lang-uk",
+        "horror",
+        "na"
+      ],
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinema-city.pl/api/order/1873574?lang=pl",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinema-city.pl/api/order/1873574",
+          "params": {
+            "lang": "pl-PL"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinema-city.pl/api/order/1873574?lang=pl",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinema-city.pl/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinema-city.pl/pl/booking-router/launch/1096/1873574?lang=pl",
+      "presentationCode": "1873574",
+      "soldOut": false,
+      "availabilityRatio": 0.9862,
+      "auditorium": "Sala 4",
+      "auditoriumTinyName": "S04"
+    },
+    "film": {
+      "id": "8414s2r1",
+      "name": "Werwulf ukraiński dubbing",
+      "length": 120,
+      "posterLink": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8414S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=IiFZCHjujw4",
+      "link": "https://www.cinema-city.pl/filmy/werwulf-ukrainski-dubbing/8414s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2027-01-08T00:00:00",
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "dubbed",
+        "dubbed-lang-uk",
+        "horror",
+        "na"
+      ]
+    }
+  },
+  {
+    "index": 99,
+    "event": {
+      "id": "1882387",
+      "filmId": "8392d2r1",
+      "cinemaId": "1070",
+      "businessDay": "2027-01-08",
+      "eventDateTime": "2027-01-08T15:30:00",
+      "attributeIds": [
+        "2d",
+        "adventure",
+        "animation",
+        "dubbed",
+        "dubbed-lang-uk",
+        "family",
+        "laser-barco",
+        "na"
+      ],
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinema-city.pl/api/order/1882387?lang=pl",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinema-city.pl/api/order/1882387",
+          "params": {
+            "lang": "pl-PL"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinema-city.pl/api/order/1882387?lang=pl",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinema-city.pl/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinema-city.pl/pl/booking-router/launch/1070/1882387?lang=pl",
+      "presentationCode": "1882387",
+      "soldOut": false,
+      "availabilityRatio": 0.9873,
+      "auditorium": "Sala 13 - Hot Wheels",
+      "auditoriumTinyName": "13"
+    },
+    "film": {
+      "id": "8392d2r1",
+      "name": "Angry Birds 3 Film ukraiński dubbing",
+      "length": 97,
+      "posterLink": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8392D2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=waUfa7UHHKM",
+      "link": "https://www.cinema-city.pl/filmy/angry-birds-3-film-ukrainski-dubbing/8392d2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2027-01-08T00:00:00",
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "adventure",
+        "animation",
+        "dubbed",
+        "dubbed-lang-uk",
+        "family",
+        "laser-barco",
+        "na"
+      ]
+    }
+  },
+  {
+    "index": 99,
+    "event": {
+      "id": "1873468",
+      "filmId": "8414s2r1",
+      "cinemaId": "1070",
+      "businessDay": "2027-01-08",
+      "eventDateTime": "2027-01-08T17:50:00",
+      "attributeIds": [
+        "2d",
+        "dubbed",
+        "dubbed-lang-uk",
+        "horror",
+        "laser-barco",
+        "na"
+      ],
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinema-city.pl/api/order/1873468?lang=pl",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinema-city.pl/api/order/1873468",
+          "params": {
+            "lang": "pl-PL"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinema-city.pl/api/order/1873468?lang=pl",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinema-city.pl/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinema-city.pl/pl/booking-router/launch/1070/1873468?lang=pl",
+      "presentationCode": "1873468",
+      "soldOut": false,
+      "availabilityRatio": 0.9557,
+      "auditorium": "Sala 13 - Hot Wheels",
+      "auditoriumTinyName": "13"
+    },
+    "film": {
+      "id": "8414s2r1",
+      "name": "Werwulf ukraiński dubbing",
+      "length": 120,
+      "posterLink": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8414S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=IiFZCHjujw4",
+      "link": "https://www.cinema-city.pl/filmy/werwulf-ukrainski-dubbing/8414s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2027-01-08T00:00:00",
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "dubbed",
+        "dubbed-lang-uk",
+        "horror",
+        "laser-barco",
+        "na"
+      ]
+    }
+  },
+  {
+    "index": 100,
+    "event": {
+      "id": "1882398",
+      "filmId": "8392d2r1",
+      "cinemaId": "1070",
+      "businessDay": "2027-01-09",
+      "eventDateTime": "2027-01-09T15:30:00",
+      "attributeIds": [
+        "2d",
+        "adventure",
+        "animation",
+        "dubbed",
+        "dubbed-lang-uk",
+        "family",
+        "laser-barco",
+        "na"
+      ],
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinema-city.pl/api/order/1882398?lang=pl",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinema-city.pl/api/order/1882398",
+          "params": {
+            "lang": "pl-PL"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinema-city.pl/api/order/1882398?lang=pl",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinema-city.pl/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinema-city.pl/pl/booking-router/launch/1070/1882398?lang=pl",
+      "presentationCode": "1882398",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 13 - Hot Wheels",
+      "auditoriumTinyName": "13"
+    },
+    "film": {
+      "id": "8392d2r1",
+      "name": "Angry Birds 3 Film ukraiński dubbing",
+      "length": 97,
+      "posterLink": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8392D2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=waUfa7UHHKM",
+      "link": "https://www.cinema-city.pl/filmy/angry-birds-3-film-ukrainski-dubbing/8392d2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2027-01-08T00:00:00",
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "adventure",
+        "animation",
+        "dubbed",
+        "dubbed-lang-uk",
+        "family",
+        "laser-barco",
+        "na"
+      ]
+    }
+  },
+  {
+    "index": 100,
+    "event": {
+      "id": "1873483",
+      "filmId": "8414s2r1",
+      "cinemaId": "1070",
+      "businessDay": "2027-01-09",
+      "eventDateTime": "2027-01-09T17:50:00",
+      "attributeIds": [
+        "2d",
+        "dubbed",
+        "dubbed-lang-uk",
+        "horror",
+        "laser-barco",
+        "na"
+      ],
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinema-city.pl/api/order/1873483?lang=pl",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinema-city.pl/api/order/1873483",
+          "params": {
+            "lang": "pl-PL"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinema-city.pl/api/order/1873483?lang=pl",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinema-city.pl/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinema-city.pl/pl/booking-router/launch/1070/1873483?lang=pl",
+      "presentationCode": "1873483",
+      "soldOut": false,
+      "availabilityRatio": 0.9937,
+      "auditorium": "Sala 13 - Hot Wheels",
+      "auditoriumTinyName": "13"
+    },
+    "film": {
+      "id": "8414s2r1",
+      "name": "Werwulf ukraiński dubbing",
+      "length": 120,
+      "posterLink": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8414S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=IiFZCHjujw4",
+      "link": "https://www.cinema-city.pl/filmy/werwulf-ukrainski-dubbing/8414s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2027-01-08T00:00:00",
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "dubbed",
+        "dubbed-lang-uk",
+        "horror",
+        "laser-barco",
+        "na"
+      ]
+    }
+  },
+  {
+    "index": 101,
+    "event": {
+      "id": "1882399",
+      "filmId": "8392d2r1",
+      "cinemaId": "1070",
+      "businessDay": "2027-01-10",
+      "eventDateTime": "2027-01-10T15:30:00",
+      "attributeIds": [
+        "2d",
+        "adventure",
+        "animation",
+        "dubbed",
+        "dubbed-lang-uk",
+        "family",
+        "laser-barco",
+        "na"
+      ],
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinema-city.pl/api/order/1882399?lang=pl",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinema-city.pl/api/order/1882399",
+          "params": {
+            "lang": "pl-PL"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinema-city.pl/api/order/1882399?lang=pl",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinema-city.pl/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinema-city.pl/pl/booking-router/launch/1070/1882399?lang=pl",
+      "presentationCode": "1882399",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 13 - Hot Wheels",
+      "auditoriumTinyName": "13"
+    },
+    "film": {
+      "id": "8392d2r1",
+      "name": "Angry Birds 3 Film ukraiński dubbing",
+      "length": 97,
+      "posterLink": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8392D2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=waUfa7UHHKM",
+      "link": "https://www.cinema-city.pl/filmy/angry-birds-3-film-ukrainski-dubbing/8392d2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2027-01-08T00:00:00",
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "adventure",
+        "animation",
+        "dubbed",
+        "dubbed-lang-uk",
+        "family",
+        "laser-barco",
+        "na"
+      ]
+    }
+  },
+  {
+    "index": 101,
+    "event": {
+      "id": "1873484",
+      "filmId": "8414s2r1",
+      "cinemaId": "1070",
+      "businessDay": "2027-01-10",
+      "eventDateTime": "2027-01-10T17:50:00",
+      "attributeIds": [
+        "2d",
+        "dubbed",
+        "dubbed-lang-uk",
+        "horror",
+        "laser-barco",
+        "na"
+      ],
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinema-city.pl/api/order/1873484?lang=pl",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinema-city.pl/api/order/1873484",
+          "params": {
+            "lang": "pl-PL"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinema-city.pl/api/order/1873484?lang=pl",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinema-city.pl/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinema-city.pl/pl/booking-router/launch/1070/1873484?lang=pl",
+      "presentationCode": "1873484",
+      "soldOut": false,
+      "availabilityRatio": 0.9873,
+      "auditorium": "Sala 13 - Hot Wheels",
+      "auditoriumTinyName": "13"
+    },
+    "film": {
+      "id": "8414s2r1",
+      "name": "Werwulf ukraiński dubbing",
+      "length": 120,
+      "posterLink": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8414S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=IiFZCHjujw4",
+      "link": "https://www.cinema-city.pl/filmy/werwulf-ukrainski-dubbing/8414s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2027-01-08T00:00:00",
+      "languages": {
+        "original": [],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "dubbed",
+        "dubbed-lang-uk",
+        "horror",
+        "laser-barco",
+        "na"
+      ]
+    }
+  }
+]

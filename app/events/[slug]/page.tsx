@@ -11,6 +11,7 @@ import {
 import { notFound, permanentRedirect } from "next/navigation";
 import { Button } from "@mui/material";
 import { ArrowBack } from "@mui/icons-material";
+import { FiCalendar, FiMapPin, FiClock } from "react-icons/fi";
 import dayjs from "dayjs";
 import utc from "dayjs/plugin/utc";
 import timezone from "dayjs/plugin/timezone";
@@ -86,6 +87,11 @@ export default async function EventPage({
   const date = dayjs.utc(event.date).locale("ru");
   const time = date.format("HH:mm");
   const timeMessage = time === "00:00" ? "Время уточняется" : time;
+  // Without an end time, keep today's event active through the local day.
+  const localNow = dayjs.utc(dayjs().tz(city.timeZone).format("YYYY-MM-DDTHH:mm:ss"));
+  const isPast = localNow.isAfter(
+    event.endDate ? dayjs.utc(event.endDate) : date.endOf("day"),
+  );
   const prices = [...event.prices].sort((a, b) => a.amount - b.amount);
   const screenings = event.filmId
     ? await db.query.events.findMany({
@@ -187,7 +193,14 @@ export default async function EventPage({
       />
       <AppHeader city={city} />
       <main className={homeStyles.page}>
-        <section className={`${homeStyles.hero} ${styles.hero}`}>
+        <section
+          className={`${homeStyles.hero} ${styles.hero}${isPast ? ` ${styles.pastHero}` : ""}`}
+          data-event-past={isPast}
+        >
+          <span aria-hidden="true" className={`${homeStyles.lampDot} ${homeStyles.dot1}`} />
+          <span aria-hidden="true" className={`${homeStyles.lampDot} ${homeStyles.dot2}`} />
+          <span aria-hidden="true" className={`${homeStyles.lampDot} ${homeStyles.dot3}`} />
+          <span aria-hidden="true" className={`${homeStyles.lampDot} ${homeStyles.dot4}`} />
           <div className={homeStyles.wrap}>
             <div className={styles.back}>
               <Button
@@ -198,7 +211,6 @@ export default async function EventPage({
                 Назад
               </Button>
             </div>
-            <div className={homeStyles.eyebrow}>Мероприятие {city.inName}</div>
             <div className={cardStyles.tags}>
               {event.tags.map((tag) =>
                 getTagPath(tag, city) ? (
@@ -218,15 +230,29 @@ export default async function EventPage({
             </div>
             <h1 className={`${homeStyles.h1} ${styles.title}`}>
               {event.title}
+              {isPast && <> <span className={styles.pastLabel}>Мероприятие завершилось</span></>}
             </h1>
             {event.summary?.trim() && (
               <p className={styles.summary}>{event.summary}</p>
             )}
-            <p className={homeStyles.heroText}>
-              <time dateTime={date.format("YYYY-MM-DDTHH:mm:ss")}>
-                {date.format("D MMMM YYYY, dddd")} · {timeMessage}
-              </time>
-            </p>
+            <div className={styles.eventSummary}>
+              <div className={styles.summaryItem}>
+                <FiCalendar aria-hidden="true" />
+                <div>
+                  <time dateTime={date.format("YYYY-MM-DDTHH:mm:ss")}>
+                    {date.format("D MMMM YYYY")}
+                  </time>
+                  <span>{date.format("dddd")} · {timeMessage}</span>
+                </div>
+              </div>
+              <div className={styles.summaryItem}>
+                <FiMapPin aria-hidden="true" />
+                <div>
+                  {event.venueName?.trim() && <p>{event.venueName}</p>}
+                  <span>{city.name}</span>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
         <div className={`${homeStyles.wrap} ${styles.content}`}>
@@ -253,9 +279,10 @@ export default async function EventPage({
               <h2 id="venue-title" className={styles.heading}>
                 Место проведения
               </h2>
-              {event.venueName && (
-                <p className={styles.venue}>{event.venueName}</p>
-              )}
+              {event.venueName?.trim() &&
+                !event.address.trim().toLocaleLowerCase().includes(
+                  event.venueName.trim().toLocaleLowerCase(),
+                ) && <p className={styles.venue}>{event.venueName}</p>}
               <p className={styles.description}>{event.address}</p>
               {(hasCoordinates || hasExactAddress) && (
                 <>
@@ -286,92 +313,102 @@ export default async function EventPage({
             </nav>
           </div>
           <aside className={styles.panel}>
-            {screenings.length > 1 && (
-              <section
-                id="screenings"
-                className={styles.screenings}
-                aria-labelledby="screenings-title"
-              >
-                <h2 id="screenings-title" className={styles.heading}>
-                  Выберите сеанс
-                </h2>
-                <ul className={styles.screeningList}>
-                  {screenings.map((screening) => {
-                    const screeningTime = dayjs
-                      .utc(screening.date)
-                      .format("HH:mm");
-                    return (
-                      <li key={screening.id}>
-                        <Link
-                          href={`/events/${screening.slug}#screenings`}
-                          className={styles.screeningLink}
-                          aria-current={
-                            screening.id === event.id ? "page" : undefined
-                          }
-                          scroll={false}
-                        >
-                          <span className={styles.screeningTime}>
-                            {screeningTime === "00:00"
-                              ? "Время уточняется"
-                              : screeningTime}
-                          </span>
-                          <span>
-                            {screening.venueName || screening.address}
-                          </span>
-                          <span className={styles.screeningLanguage}>
-                            {getEventLanguageName(screening.lang)}
-                          </span>
-                        </Link>
-                      </li>
-                    );
-                  })}
-                </ul>
-              </section>
-            )}
-            <dl className={styles.details}>
-              {event.address?.trim() && (
+            <div className={styles.ticketBody}>
+              <div className={styles.ticketDate}>
+                <span>{date.format("D")}</span>
                 <div>
-                  <dt>Адрес</dt>
-                  <dd>{event.address}</dd>
+                  {date.format("MMMM")}
+                  <small>{date.format("YYYY · dddd")}</small>
                 </div>
-              )}
-              {event.organization?.trim() && (
-                <div>
-                  <dt>Организация</dt>
-                  <dd>{event.organization}</dd>
-                </div>
-              )}
-              {event.organizer?.trim() && (
-                <div>
-                  <dt>Организатор</dt>
-                  <dd>{event.organizer}</dd>
-                </div>
-              )}
-              <div>
-                <dt>Язык</dt>
-                <dd>{getEventLanguageName(event.lang)}</dd>
               </div>
-              <div>
-                <dt>Стоимость</dt>
-                <dd>
-                  {prices.length ? (
-                    <ul className={styles.prices}>
-                      {prices.map((price) => (
-                        <li key={price.id}>
-                          {price.label && `${price.label}: `}
-                          {price.amount === 0
-                            ? "Бесплатно"
-                            : formatPrice(price.amount, city)}
+              <div className={styles.ticketTime}>
+                <FiClock aria-hidden="true" /> {timeMessage}
+              </div>
+              {screenings.length > 1 && (
+                <section
+                  id="screenings"
+                  className={styles.screenings}
+                  aria-labelledby="screenings-title"
+                >
+                  <h2 id="screenings-title" className={styles.heading}>
+                    Выберите сеанс
+                  </h2>
+                  <ul className={styles.screeningList}>
+                    {screenings.map((screening) => {
+                      const screeningTime = dayjs
+                        .utc(screening.date)
+                        .format("HH:mm");
+                      return (
+                        <li key={screening.id}>
+                          <Link
+                            href={`/events/${screening.slug}#screenings`}
+                            className={styles.screeningLink}
+                            aria-current={
+                              screening.id === event.id ? "page" : undefined
+                            }
+                            scroll={false}
+                          >
+                            <span className={styles.screeningTime}>
+                              {screeningTime === "00:00"
+                                ? "Время уточняется"
+                                : screeningTime}
+                            </span>
+                            <span>
+                              {screening.venueName || screening.address}
+                            </span>
+                            <span className={styles.screeningLanguage}>
+                              {getEventLanguageName(screening.lang)}
+                            </span>
+                          </Link>
                         </li>
-                      ))}
-                    </ul>
-                  ) : (
-                    "Стоимость уточняется"
-                  )}
-                </dd>
-              </div>
-            </dl>
-            <GoToEventButton link={event.link} />
+                      );
+                    })}
+                  </ul>
+                </section>
+              )}
+              <dl className={styles.details}>
+                {event.organization?.trim() && (
+                  <div>
+                    <dt>Организация</dt>
+                    <dd>{event.organization}</dd>
+                  </div>
+                )}
+                {event.organizer?.trim() && (
+                  <div>
+                    <dt>Организатор</dt>
+                    <dd>{event.organizer}</dd>
+                  </div>
+                )}
+                <div>
+                  <dt>Язык</dt>
+                  <dd>{getEventLanguageName(event.lang)}</dd>
+                </div>
+                <div>
+                  <dt>Стоимость</dt>
+                  <dd>
+                    {prices.length ? (
+                      <ul className={styles.prices}>
+                        {prices.map((price) => (
+                          <li key={price.id}>
+                            {price.label?.trim() && price.label.trim().toLocaleLowerCase() !== "вход" && (
+                              <span>{price.label}</span>
+                            )}
+                            <strong>{price.amount === 0
+                              ? "Бесплатно"
+                              : formatPrice(price.amount, city)}</strong>
+                          </li>
+                        ))}
+                      </ul>
+                    ) : (
+                      "Стоимость уточняется"
+                    )}
+                  </dd>
+                </div>
+              </dl>
+            </div>
+            <div className={styles.ticketAction}>
+              <GoToEventButton link={event.link} />
+            </div>
           </aside>
         </div>
       </main>

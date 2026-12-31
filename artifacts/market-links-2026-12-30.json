@@ -1,0 +1,361 @@
+[
+  {
+    "key": "andel-list",
+    "url": "https://prague.eu/cs/akce-kategorie/trhy/",
+    "status": 200,
+    "finalUrl": "https://prague.eu/cs/akce-kategorie/trhy/",
+    "title": "trhy | Prague City Tourism",
+    "expected": [
+      "Anděl"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:08.315Z"
+  },
+  {
+    "key": "andel",
+    "url": "https://prague.eu/cs/akce/vanocni-trhy-na-andelu/",
+    "status": 200,
+    "finalUrl": "https://prague.eu/cs/akce/vanocni-trhy-na-andelu/",
+    "title": "Vánoční trhy na Andělu | Prague City Tourism",
+    "expected": [
+      "Vánoční trhy na Andělu"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:08.311Z"
+  },
+  {
+    "key": "oldtown-wenceslas",
+    "url": "https://trhypraha.cz/",
+    "status": 200,
+    "finalUrl": "https://trhypraha.cz/",
+    "title": "Trhy Praha",
+    "expected": [
+      "2027",
+      "STAROMĚSTSKÉ"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:08.504Z"
+  },
+  {
+    "key": "vecernicek",
+    "url": "https://www.praha1.cz/udalosti/vanoce-s-vecernickem-na-marianskem/",
+    "status": 200,
+    "finalUrl": "https://www.praha1.cz/udalosti/vanoce-s-vecernickem-na-marianskem/",
+    "title": "Vánoce s Večerníčkem na Mariánském | Praha 1",
+    "expected": [
+      "Večerníčkem"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:08.547Z"
+  },
+  {
+    "key": "quest",
+    "url": "https://www.petrohradskakolektiv.com/program/67b51c62-7697-4987-927f-10faad2e20ec",
+    "status": 200,
+    "finalUrl": "https://www.petrohradskakolektiv.com/program/67b51c62-7697-4987-927f-10faad2e20ec",
+    "title": "Povánoční swap v Questu! · Petrohradská kolektiv",
+    "expected": [
+      "Povánoční swap"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:08.352Z"
+  },
+  {
+    "key": "quest-registration",
+    "url": "https://locushub.app/verejne/petrohradska-kolektiv/formular/povanocni-swap-v-questu",
+    "status": 200,
+    "finalUrl": "https://locushub.app/verejne/petrohradska-kolektiv/formular/povanocni-swap-v-questu",
+    "title": "Povánoční swap v Questu! · Petrohradská kolektiv",
+    "expected": [
+      "Povánoční swap"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:09.156Z"
+  },
+  {
+    "key": "plecharna",
+    "url": "https://plecharnacm.cz/novorocni-swap-burza-na-plechu-2/",
+    "status": 200,
+    "finalUrl": "https://plecharnacm.cz/novorocni-swap-burza-na-plechu-2/",
+    "title": "Novoroční Swap &amp; burza na Plechu 2 - Plechárna",
+    "expected": [
+      "Novoroční Swap"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:08.495Z"
+  },
+  {
+    "key": "plecharna-registration",
+    "url": "https://forms.gle/EG9uTzGLFEJuwAZh6",
+    "status": 200,
+    "finalUrl": "https://docs.google.com/forms/d/e/1FAIpQLSe8bGVsfEbuQKn1Rr-_LaPkuDvtVwLARd4dJaKTv-GkoGG7Qg/viewform?usp=send_form",
+    "title": "Novoroční Swap &amp; burza na Plechu 2",
+    "expected": [
+      "swap"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:09.122Z"
+  },
+  {
+    "key": "hermanak",
+    "url": "https://www.farmarsketrziste.cz/trh/hermanak",
+    "status": 200,
+    "finalUrl": "https://www.farmarsketrziste.cz/trh/hermanak",
+    "title": "Farmářský trh Heřmaňák - Farmářské trhy v Praze",
+    "expected": [
+      "Heřmaňák"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:10.776Z"
+  },
+  {
+    "key": "hermanak-date",
+    "url": "https://prague.eu/cs/akce/farmarsky-trh-hermanak/",
+    "status": 200,
+    "finalUrl": "https://prague.eu/cs/akce/farmarsky-trh-hermanak/",
+    "title": "Farmářský trh Heřmaňák | Prague City Tourism",
+    "expected": [
+      "16. 1. 2027"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:09.322Z"
+  },
+  {
+    "key": "vinyl",
+    "url": "https://www.vinylburzapraha.cz/",
+    "status": 200,
+    "finalUrl": "https://www.vinylburzapraha.cz/",
+    "title": "VinylBurzaPraha.cz &#8211; VINYL &amp; CD BURZA PRAHA",
+    "expected": [
+      "16. 1. 2027"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:09.350Z"
+  },
+  {
+    "key": "libre",
+    "url": "https://m.praha8.cz/Tydenni-SWAP-nechtenych-vanocnich-darku.html",
+    "status": 200,
+    "finalUrl": "https://m.praha8.cz/Tydenni-SWAP-nechtenych-vanocnich-darku.html",
+    "title": "MČ Praha 8: Kalendář akcí - Týdenní SWAP nechtěných vánočních dárků",
+    "expected": [
+      "SWAP",
+      "2027"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:08.620Z"
+  },
+  {
+    "key": "aquarium-dates",
+    "url": "https://www.burzarybicek.cz/terminy?rok=2027",
+    "status": 200,
+    "finalUrl": "https://www.burzarybicek.cz/terminy?rok=2027",
+    "title": "Termíny | Burza rybiček",
+    "expected": [
+      "2027"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:08.729Z"
+  },
+  {
+    "key": "aquarium",
+    "url": "https://www.burzarybicek.cz/pozvanka?id=2",
+    "status": 200,
+    "finalUrl": "https://www.burzarybicek.cz/pozvanka?id=2",
+    "title": "Burza rybiček – 23. ledna 2027 | Burza rybiček",
+    "expected": [
+      "2027",
+      "rybiček"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:08.784Z"
+  },
+  {
+    "key": "aquarium-info",
+    "url": "https://www.burzarybicek.cz/informace",
+    "status": 200,
+    "finalUrl": "https://www.burzarybicek.cz/informace",
+    "title": "Informace | Burza rybiček",
+    "expected": [
+      "50",
+      "2027"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:08.855Z"
+  },
+  {
+    "key": "charity",
+    "url": "https://www.praha8.cz/Trh-pro-dobrou-vec-2027.html?size=1",
+    "status": 200,
+    "finalUrl": "https://www.praha8.cz/Trh-pro-dobrou-vec-2027.html?size=1",
+    "title": "MČ Praha 8: Kalendář akcí - Trh pro dobrou věc",
+    "expected": [
+      "Trh pro dobrou věc",
+      "2027"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:09.057Z"
+  },
+  {
+    "key": "elektry",
+    "url": "https://prague.eu/cs/objevujte/blesi-trhy-praha/",
+    "status": 200,
+    "finalUrl": "https://prague.eu/cs/objevujte/blesi-trhy-praha/",
+    "title": "Bleší trhy Praha | Prague City Tourism",
+    "expected": [
+      "U Elektry"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:09.101Z"
+  },
+  {
+    "key": "elektry-prices",
+    "url": "https://www.blesitrhy.cz/cenik/",
+    "status": 200,
+    "finalUrl": "https://www.blesitrhy.cz/cenik/",
+    "title": "Ceník &#8211; Bleší Trhy Praha",
+    "expected": [
+      "50"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:09.513Z",
+    "reviewNote": "Price table is not present in extracted text; tariffs are independently confirmed by the Prague City Tourism source supplied by the user. This response verifies the destination page, not the numerical tariffs."
+  },
+  {
+    "key": "expo",
+    "url": "https://www.smsticket.cz/vstupenky/79110-svatebni-expo-stages-hotel-prague-praha",
+    "status": 200,
+    "finalUrl": "https://www.smsticket.cz/vstupenky/79110-svatebni-expo-stages-hotel-prague-praha",
+    "title": "SVATEBN&#205; EXPO – STAGES HOTEL Prague – Praha – vstupenky",
+    "expected": [
+      "SVATEBNÍ EXPO",
+      "2027",
+      "190"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:09.311Z"
+  },
+  {
+    "key": "zelny",
+    "url": "https://www.brno-stred.cz/kalendar-akci/vanoce-brno-2026-na-zelnem-trhu~cal32014",
+    "status": 200,
+    "finalUrl": "https://www.brno-stred.cz/kalendar-akci/vanoce-brno-2026-na-zelnem-trhu~cal32014",
+    "title": "Vánoce Brno 2026 na Zelném trhu : Brno-střed",
+    "expected": [
+      "Vánoce Brno 2026"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:09.658Z"
+  },
+  {
+    "key": "zelny-organizer",
+    "url": "https://www.vanocebrno.cz/",
+    "status": 200,
+    "finalUrl": "https://www.vanocebrno.cz/",
+    "title": "Vánoce Brno | Oficiální stránky | Vánoční trhy v Brně",
+    "expected": [
+      "Zelný trh"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:09.371Z"
+  },
+  {
+    "key": "medlanky",
+    "url": "https://medlanky.brno.cz/w/farmarske-trhy-38",
+    "status": 200,
+    "finalUrl": "https://medlanky.brno.cz/w/farmarske-trhy-38",
+    "title": "Farmářské trhy - Městská část Brno-Medlánky",
+    "expected": [
+      "2027"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:09.648Z"
+  },
+  {
+    "key": "fauna",
+    "url": "https://www.faunahobbybrno.cz/pro-navstevniky",
+    "status": 200,
+    "finalUrl": "https://www.faunahobbybrno.cz/pro-navstevniky",
+    "title": "Pro návštěvníky | Faunahobbybrno",
+    "expected": [
+      "10.01.2027",
+      "120"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:09.586Z"
+  },
+  {
+    "key": "fauna-venue",
+    "url": "https://www.faunahobbybrno.cz/",
+    "status": 200,
+    "finalUrl": "https://www.faunahobbybrno.cz/",
+    "title": "Terarijní burza Brno | Fauna Hobby Brno | Semilasso, Brno-město",
+    "expected": [
+      "Semilasso"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:09.571Z",
+    "reviewNote": "Extracted visible text confirms Fauna Hobby s.r.o. and Semilasso, Palackého třída 126; raw HTML encodes accented characters."
+  },
+  {
+    "key": "brno-wedding",
+    "url": "https://brnosvatebnifestival.cz/",
+    "status": 200,
+    "finalUrl": "https://brnosvatebnifestival.cz/",
+    "title": "Brno svatební festival |",
+    "expected": [
+      "2027",
+      "Wannieck"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:12.246Z"
+  },
+  {
+    "key": "brno-wedding-tickets",
+    "url": "https://www.smsticket.cz/vstupenky/76529-svatebni-festival-brno-wannieck-gallery-brno",
+    "status": 200,
+    "finalUrl": "https://www.smsticket.cz/vstupenky/76529-svatebni-festival-brno-wannieck-gallery-brno",
+    "title": "Svatebn&#237; Festival Brno – Wannieck Gallery – Brno – vstupenky",
+    "expected": [
+      "2027",
+      "180",
+      "500"
+    ],
+    "intended": true,
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:26:10.041Z"
+  },
+  {
+    "key": "aquarium-home",
+    "url": "https://www.burzarybicek.cz/",
+    "status": 200,
+    "finalUrl": "https://www.burzarybicek.cz/",
+    "verification": "verified",
+    "checkedAt": "2026-12-30T15:32:42.817Z"
+  }
+]

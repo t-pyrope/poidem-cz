@@ -1,0 +1,688 @@
+[
+  {
+    "slug": "Z2y5SyKe",
+    "status": 200,
+    "title": "WAF Quiz — музыка нулевых",
+    "startDate": "2027-01-20T19:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "wexLDHkV",
+    "status": 200,
+    "title": "Detective Table — командная игра в детективов",
+    "startDate": "2027-01-05T19:15:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "ZBn2PRzs",
+    "status": 200,
+    "title": "WAF Quiz — музыкальное бинго",
+    "startDate": "2027-01-06T19:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "rBVX235A",
+    "status": 200,
+    "title": "Чешско-украинские пенсии — семинар с адвокатом Михаилом Демченко",
+    "startDate": "2027-01-08T18:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "MCFhv-ZV",
+    "status": 200,
+    "title": "Александр Васильев — «Секс и мода»",
+    "startDate": "2027-01-20T19:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "2ISHOLQ5",
+    "status": 200,
+    "title": "Музыкальный зимний вечер",
+    "startDate": "2027-01-21T18:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "4onmIaTa",
+    "status": 200,
+    "title": "Юбилейный концерт ансамбля «Русская душа»",
+    "startDate": "2027-01-29T18:30:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "97SK0f0n",
+    "status": 200,
+    "title": "Ryby a rybičky — аквариумная ярмарка",
+    "startDate": "2027-01-03T08:30:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "Yie8Gotl",
+    "status": 200,
+    "title": "Ryby a rybičky — аквариумная ярмарка",
+    "startDate": "2027-01-10T08:30:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "GIXWk63D",
+    "status": 200,
+    "title": "Ryby a rybičky — аквариумная ярмарка",
+    "startDate": "2027-01-17T08:30:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "40N5qNqE",
+    "status": 200,
+    "title": "WAF Quiz 18+ — викторина для взрослых",
+    "startDate": "2027-01-31T18:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "ZK6heHP5",
+    "status": 200,
+    "title": "WAF Quiz Movie — квиз по кино",
+    "startDate": "2027-01-17T18:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "OfwDSXGe",
+    "status": 200,
+    "title": "WAF Quiz Brain — интеллектуальная игра на логику",
+    "startDate": "2027-01-13T19:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "nydRLDLi",
+    "status": 200,
+    "title": "WAF Quiz — Гарри Поттер и философский камень",
+    "startDate": "2027-01-27T19:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "CmGvNQzE",
+    "status": 200,
+    "title": "Nova Festival Chutí — гастрономический фестиваль",
+    "startDate": "2027-01-16T11:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "lQeL3RbU",
+    "status": 200,
+    "title": "Ryby a rybičky — аквариумная ярмарка",
+    "startDate": "2027-01-31T08:30:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "VJ0E3d9r",
+    "status": 200,
+    "title": "Nova Festival Chutí — гастрономический фестиваль",
+    "startDate": "2027-01-17T11:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "fT__co-O",
+    "status": 200,
+    "title": "Ryby a rybičky — аквариумная ярмарка",
+    "startDate": "2027-01-24T08:30:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "rk4MISuS",
+    "status": 200,
+    "title": "Gaudeamus — выставка высшего образования",
+    "startDate": "2027-01-19T08:30:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "EKW1jYf_",
+    "status": 200,
+    "title": "Gaudeamus — выставка высшего образования",
+    "startDate": "2027-01-20T08:30:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "VLeTqhW-",
+    "status": 200,
+    "title": "Gaudeamus — выставка высшего образования",
+    "startDate": "2027-01-21T08:30:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "GcUcLZ28",
+    "status": 200,
+    "title": "PokéTour — встреча коллекционеров карточек",
+    "startDate": "2027-01-23T10:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "WkbuUnf0",
+    "status": 200,
+    "title": "Živá Botanika / Exotika — ярмарка растений и экзотических животных",
+    "startDate": "2027-01-16T09:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "6kRE17if",
+    "status": 200,
+    "title": "Heřmaňák — фермерский рынок",
+    "startDate": "2027-01-23T09:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "BpicTVi6",
+    "status": 200,
+    "title": "Летенский масопуст — традиционный чешский карнавал",
+    "startDate": "2027-01-23T10:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "IB250HzN",
+    "status": 200,
+    "title": "TERRABAZAR — ярмарка экзотических животных",
+    "startDate": "2027-01-23T09:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "gWQQRpf5",
+    "status": 200,
+    "title": "Heřmaňák — фермерский рынок",
+    "startDate": "2027-01-30T09:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "aM-NHSuW",
+    "status": 200,
+    "title": "Luxury Bags x NFVK — благотворительный модный базар",
+    "startDate": "2027-01-26T19:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "xawysxx3",
+    "status": 200,
+    "title": "Международная выставка кошек FIFe",
+    "startDate": "2027-01-30T10:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "Z6n9Z02p",
+    "status": 200,
+    "title": "Ярмарка коллекционеров в Праге",
+    "startDate": "2027-01-30T10:15:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "jrskhVfH",
+    "status": 200,
+    "title": "Международная выставка кошек FIFe",
+    "startDate": "2027-01-31T10:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "7RbKg-9n",
+    "status": 200,
+    "title": "Пилатес на Arc Barrel в Брно",
+    "startDate": "2027-01-03T13:30:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "ofXtfwXp",
+    "status": 200,
+    "title": "Национальная выставка собак в Брно",
+    "startDate": "2027-01-09T08:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "KZ85DODB",
+    "status": 200,
+    "title": "Национальная выставка собак в Брно",
+    "startDate": "2027-01-10T08:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "njtBXtd_",
+    "status": 200,
+    "title": "Клубный филателистический аукцион в Брно",
+    "startDate": "2027-01-30",
+    "okay": true
+  },
+  {
+    "slug": "Bp6eC_R3",
+    "status": 200,
+    "title": "Ярмарка открыток и почтовых отправлений в Брно",
+    "startDate": "2027-01-09",
+    "okay": true
+  },
+  {
+    "slug": "ZaePF18R",
+    "status": 200,
+    "title": "Saturday Swap — обмен вещами в женском сообществе",
+    "startDate": "2027-01-23T10:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "HxS-s9C5",
+    "status": 200,
+    "title": "Праздничная ярмарка у памятника Йошту",
+    "startDate": "2026-12-31",
+    "okay": true
+  },
+  {
+    "slug": "xEsm8y7c",
+    "status": 200,
+    "title": "Городской квест «Рождество в Братиславе»",
+    "startDate": "2027-01-01",
+    "okay": true
+  },
+  {
+    "slug": "AOiX29E2",
+    "status": 200,
+    "title": "Городской квест «Рождество в Братиславе»",
+    "startDate": "2027-01-04",
+    "okay": true
+  },
+  {
+    "slug": "hhSNLnTf",
+    "status": 200,
+    "title": "Городской квест «Рождество в Братиславе»",
+    "startDate": "2027-01-02",
+    "okay": true
+  },
+  {
+    "slug": "0bNz4ml3",
+    "status": 200,
+    "title": "Городской квест «Рождество в Братиславе»",
+    "startDate": "2026-12-31",
+    "okay": true
+  },
+  {
+    "slug": "-TME2d2z",
+    "status": 200,
+    "title": "Городской квест «Рождество в Братиславе»",
+    "startDate": "2027-01-03",
+    "okay": true
+  },
+  {
+    "slug": "m_KgqcIh",
+    "status": 200,
+    "title": "Городской квест «Рождество в Братиславе»",
+    "startDate": "2027-01-06",
+    "okay": true
+  },
+  {
+    "slug": "dWXXDDsC",
+    "status": 200,
+    "title": "Городской квест «Рождество в Братиславе»",
+    "startDate": "2027-01-05",
+    "okay": true
+  },
+  {
+    "slug": "2nLb3tiJ",
+    "status": 200,
+    "title": "Городской квест «Рецепт рождественского волшебства»",
+    "startDate": "2026-12-31",
+    "okay": true
+  },
+  {
+    "slug": "YMdaUZOh",
+    "status": 200,
+    "title": "Городской квест «Рецепт рождественского волшебства»",
+    "startDate": "2027-01-02",
+    "okay": true
+  },
+  {
+    "slug": "MCDw-qqi",
+    "status": 200,
+    "title": "Городской квест «Рецепт рождественского волшебства»",
+    "startDate": "2027-01-01",
+    "okay": true
+  },
+  {
+    "slug": "RVGOnN2i",
+    "status": 200,
+    "title": "Городской квест «Рецепт рождественского волшебства»",
+    "startDate": "2027-01-04",
+    "okay": true
+  },
+  {
+    "slug": "E19evVw-",
+    "status": 200,
+    "title": "Городской квест «Рецепт рождественского волшебства»",
+    "startDate": "2027-01-07",
+    "okay": true
+  },
+  {
+    "slug": "BeyqPwfz",
+    "status": 200,
+    "title": "Городской квест «Рецепт рождественского волшебства»",
+    "startDate": "2027-01-03",
+    "okay": true
+  },
+  {
+    "slug": "a-oGB7iv",
+    "status": 200,
+    "title": "Городской квест «Рецепт рождественского волшебства»",
+    "startDate": "2027-01-06",
+    "okay": true
+  },
+  {
+    "slug": "4I8695wO",
+    "status": 200,
+    "title": "Городской квест «Рецепт рождественского волшебства»",
+    "startDate": "2027-01-05",
+    "okay": true
+  },
+  {
+    "slug": "gL10DD7J",
+    "status": 200,
+    "title": "Пилатес с Анастасией Ярошевской",
+    "startDate": "2027-01-11T17:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "nQurnfws",
+    "status": 200,
+    "title": "Пилатес с Анастасией Ярошевской",
+    "startDate": "2027-01-13T18:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "sbloOTqr",
+    "status": 200,
+    "title": "Пилатес с Анастасией Ярошевской",
+    "startDate": "2027-01-11T18:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "vAnRRjrz",
+    "status": 200,
+    "title": "Пилатес с Анастасией Ярошевской",
+    "startDate": "2027-01-18T17:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "GeK6cjq3",
+    "status": 200,
+    "title": "Пилатес с Анастасией Ярошевской",
+    "startDate": "2027-01-13T17:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "9HHexUV_",
+    "status": 200,
+    "title": "Пилатес с Анастасией Ярошевской",
+    "startDate": "2027-01-18T18:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "yVHBbyHT",
+    "status": 200,
+    "title": "Пилатес с Анастасией Ярошевской",
+    "startDate": "2027-01-25T17:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "uMu2A95X",
+    "status": 200,
+    "title": "Пилатес с Анастасией Ярошевской",
+    "startDate": "2027-01-20T17:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "lRdtAfV9",
+    "status": 200,
+    "title": "Пилатес с Анастасией Ярошевской",
+    "startDate": "2027-01-20T18:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "wJLkgKdV",
+    "status": 200,
+    "title": "Пилатес с Анастасией Ярошевской",
+    "startDate": "2027-01-25T18:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "EqsnKCei",
+    "status": 200,
+    "title": "Пилатес с Анастасией Ярошевской",
+    "startDate": "2027-01-27T18:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "Mh6aGARP",
+    "status": 200,
+    "title": "Пилатес с Анастасией Ярошевской",
+    "startDate": "2027-02-01T17:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "wK6Avw8m",
+    "status": 200,
+    "title": "Пилатес с Анастасией Ярошевской",
+    "startDate": "2027-02-01T18:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "lqapeJu8",
+    "status": 200,
+    "title": "Пилатес с Анастасией Ярошевской",
+    "startDate": "2027-01-27T17:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "hpc-OeaN",
+    "status": 200,
+    "title": "ARTIZO — мастер-класс по полимерной глине",
+    "startDate": "2027-01-08T19:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "o7SPEESC",
+    "status": 200,
+    "title": "ARTIZO — роспись гипсовой головы",
+    "startDate": "2027-01-09T14:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "7henDbDI",
+    "status": 200,
+    "title": "ARTIZO — мастер-класс по полимерной глине",
+    "startDate": "2027-01-12T17:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "N2GNSEYE",
+    "status": 200,
+    "title": "ARTIZO — мастер-класс по полимерной глине",
+    "startDate": "2027-01-15T19:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "wT4Nq9fU",
+    "status": 200,
+    "title": "ARTIZO — мастер-класс по полимерной глине",
+    "startDate": "2027-01-13T18:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "gtbZxW63",
+    "status": 200,
+    "title": "ARTIZO — мастер-класс по полимерной глине",
+    "startDate": "2027-01-11T17:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "1Fllcu3z",
+    "status": 200,
+    "title": "ARTIZO — мастер-класс по полимерной глине",
+    "startDate": "2027-01-19T17:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "okmyKv0C",
+    "status": 200,
+    "title": "ARTIZO — мастер-класс по полимерной глине",
+    "startDate": "2027-01-18T17:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "mc7NgHWi",
+    "status": 200,
+    "title": "ARTIZO — мастер-класс по полимерной глине",
+    "startDate": "2027-01-22T19:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "9W5KctVN",
+    "status": 200,
+    "title": "ARTIZO — мастер-класс по полимерной глине",
+    "startDate": "2027-01-20T18:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "Kec1CE0h",
+    "status": 200,
+    "title": "ARTIZO — роспись гипсовой головы",
+    "startDate": "2027-01-23T14:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "kP9ZsWNs",
+    "status": 200,
+    "title": "ARTIZO — мастер-класс по полимерной глине",
+    "startDate": "2027-01-25T17:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "JmWOyBQ8",
+    "status": 200,
+    "title": "ARTIZO — мастер-класс по полимерной глине",
+    "startDate": "2027-01-27T18:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "NUPEre7U",
+    "status": 200,
+    "title": "ARTIZO Kids — роспись гипсового подсвечника",
+    "startDate": "2027-01-11T17:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "ufQf_5pI",
+    "status": 200,
+    "title": "ARTIZO — мастер-класс по полимерной глине",
+    "startDate": "2027-01-29T19:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "cLyHAtWv",
+    "status": 200,
+    "title": "ARTIZO Kids — роспись гипсового подсвечника",
+    "startDate": "2027-01-18T17:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "znmRPu8h",
+    "status": 200,
+    "title": "ARTIZO — мастер-класс по полимерной глине",
+    "startDate": "2027-01-26T17:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "VPhQJVX1",
+    "status": 200,
+    "title": "«Аліса на корпоративі» — иммерсивный рождественский спектакль",
+    "startDate": "2027-01-03T15:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "Iwp0Jh_Q",
+    "status": 200,
+    "title": "Stand Up Lokal — проверка новых шуток",
+    "startDate": "2027-01-02T20:45:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "j4nFi5l_",
+    "status": 200,
+    "title": "ARTIZO Kids — роспись гипсового подсвечника",
+    "startDate": "2027-01-25T17:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "iBQ0USL6",
+    "status": 200,
+    "title": "Польско-украинское колядование на Замковой площади",
+    "startDate": "2027-01-03T16:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "sqXaXRaE",
+    "status": 200,
+    "title": "«Мстители: Судный день» — показы на украинском языке",
+    "startDate": "2027-01-03T11:50:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "T2ignY5p",
+    "status": 200,
+    "title": "«Мстители: Судный день» — показы на украинском языке",
+    "startDate": "2027-01-03T11:55:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "xYCQ2o44",
+    "status": 200,
+    "title": "«Мстители: Судный день» — показы на украинском языке",
+    "startDate": "2027-01-03T14:30:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "QbBEEb6t",
+    "status": 200,
+    "title": "«Мстители: Судный день» — показы на украинском языке",
+    "startDate": "2027-01-03T21:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "Ea45xfXX",
+    "status": 200,
+    "title": "«Мстители: Судный день» — показы на украинском языке",
+    "startDate": "2027-01-03T17:40:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "2cwf3AQX",
+    "status": 200,
+    "title": "«Мстители: Судный день» — показы на украинском языке",
+    "startDate": "2027-01-03T22:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "2oykdhvW",
+    "status": 200,
+    "title": "«Мстители: Судный день» — показы на украинском языке",
+    "startDate": "2027-01-03T21:30:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "DJUm1dTr",
+    "status": 200,
+    "title": "Carboxy Brunch — практический семинар для косметологов",
+    "startDate": "2027-01-15T10:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "8eGb3ncI",
+    "status": 200,
+    "title": "«Низкие умы» — Паша Кривец и Идрак",
+    "startDate": "2027-01-11T19:00:00+01:00",
+    "okay": true
+  },
+  {
+    "slug": "fB88u-VU",
+    "status": 200,
+    "title": "«Мстители: Судный день» — показы на украинском языке",
+    "startDate": "2027-01-03T18:10:00+01:00",
+    "okay": true
+  }
+]

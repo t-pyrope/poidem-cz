@@ -41,20 +41,27 @@ Set `NEXT_PUBLIC_SITE_URL` to the public production origin (default: `https://po
 
 ## Daily event cleanup
 
-`scripts/delete-past-events.mjs` deletes events whose local date is before yesterday
-in `Europe/Prague` (the day before yesterday and older). Events from yesterday,
-today, and future dates are kept, and related `event_prices` are
+`scripts/delete-past-events.mjs` deletes events that ended before local midnight
+fourteen days ago in `Europe/Prague`. It uses `end_date` when available and `date`
+otherwise. Recent, ongoing and future events are kept, and related `event_prices` are
 deleted by the existing foreign key cascade. The database session timezone does
 not affect the cutoff.
 
 On a server with Node.js 20.6+ and the project dependencies installed, set
-`DATABASE_URL` in the project's `.env` file (or environment). To run manually:
+`DATABASE_URL` in the project's `.env.local`, `.env` file (or environment). To run manually:
 
 ```bash
 npm run events:cleanup
 ```
 
-For daily execution at 04:00 Prague time, open `crontab -e` for the application
+On Vercel, `vercel.json` schedules `/api/cron/delete-past-events` daily at 03:00 UTC
+(04:00 Prague winter time, 05:00 summer time). Set a random `CRON_SECRET` of at
+least 16 characters in the production environment before deploying. Vercel sends
+it as a Bearer token; requests without the matching secret return 401. Deploy to
+production to activate the schedule, then check its runs and logs in Vercel.
+The endpoint and CLI share the same deletion query.
+
+For a conventional server instead, open `crontab -e` for the application
 user and add the entries from `cron/delete-past-events.crontab`. Replace
 `/srv/poidem-cz` and `/usr/bin/node` with the absolute server paths. This requires
 a cron implementation supporting `CRON_TZ`, such as
@@ -65,9 +72,7 @@ implementations without `CRON_TZ`, configure the scheduler's timezone as
 change the execution schedule.
 
 The crontab is a server configuration template; adding it to the repository does
-not install or enable the job. For serverless hosting, configure an external
-scheduler with `Europe/Prague` timezone support to run this script where it can
-access the database.
+not install or enable the job. Use only one scheduler for a deployment.
 
 ## Cities
 

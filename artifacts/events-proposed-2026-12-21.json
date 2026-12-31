@@ -1,0 +1,474 @@
+[
+  {
+    "title": "Минотавр — Андрей Звягинцев",
+    "city": "prague",
+    "date": "2026-12-22 18:00",
+    "lang": "ru",
+    "venue_name": "Kino Pilotů",
+    "address": "Прага",
+    "link": "https://kinopilotu.cz/",
+    "tags": [
+      "film"
+    ],
+    "description": "Фильм Андрея Звягинцева на русском языке с чешскими субтитрами.",
+    "participation_info": "15+.",
+    "organization": null,
+    "organizer": null,
+    "prices": [
+      [
+        "",
+        130
+      ]
+    ]
+  },
+  {
+    "title": "Минотавр — Андрей Звягинцев",
+    "city": "prague",
+    "date": "2026-12-23 16:15",
+    "lang": "ru",
+    "venue_name": "Edison Filmhub",
+    "address": "Прага",
+    "link": "https://edisonfilmhub.cz/program/",
+    "tags": [
+      "film"
+    ],
+    "description": "Фильм Андрея Звягинцева на русском языке с чешскими субтитрами.",
+    "participation_info": "15+.",
+    "organization": null,
+    "organizer": null,
+    "prices": [
+      [
+        "",
+        190
+      ]
+    ]
+  },
+  {
+    "title": "Новый год в стиле 2000-х",
+    "city": "prague",
+    "date": "2026-12-31 17:00",
+    "lang": "ru",
+    "venue_name": "Sféra Lounge",
+    "address": "V Tůních 14",
+    "link": "https://sferalounge.cz/events/ny2000s/index.html?lang=cs",
+    "tags": [
+      "party"
+    ],
+    "description": "Новогодняя программа с русскоязычными фильмами и конкурсами.",
+    "participation_info": "18+. Бронь на 23:30–02:00: 1 500 Kč с человека — депозит на еду и напитки, а не билет. Стоимость входа не подтверждена.",
+    "organization": null,
+    "organizer": null,
+    "prices": []
+  },
+  {
+    "title": "Святий Миколай та загублений лист",
+    "city": "prague",
+    "date": "2026-12-21 15:30",
+    "lang": "uk",
+    "venue_name": "Cinema City Slovanský dům",
+    "address": "Na Příkopě 22",
+    "link": "https://www.cinemacity.cz/cinemas/SlovanskyDum/1033",
+    "tags": [
+      "film"
+    ],
+    "description": "Показ фильма на украинском языке в Slovanský dům.",
+    "participation_info": "Цена не подтверждена.",
+    "organization": null,
+    "organizer": null,
+    "prices": []
+  },
+  {
+    "title": "Святий Миколай та загублений лист",
+    "city": "prague",
+    "date": "2026-12-22 15:30",
+    "lang": "uk",
+    "venue_name": "Cinema City Slovanský dům",
+    "address": "Na Příkopě 22",
+    "link": "https://www.cinemacity.cz/cinemas/SlovanskyDum/1033",
+    "tags": [
+      "film"
+    ],
+    "description": "Показ фильма на украинском языке в Slovanský dům.",
+    "participation_info": "Цена не подтверждена.",
+    "organization": null,
+    "organizer": null,
+    "prices": []
+  },
+  {
+    "title": "Святий Миколай та загублений лист",
+    "city": "prague",
+    "date": "2026-12-23 15:30",
+    "lang": "uk",
+    "venue_name": "Cinema City Slovanský dům",
+    "address": "Na Příkopě 22",
+    "link": "https://www.cinemacity.cz/cinemas/SlovanskyDum/1033",
+    "tags": [
+      "film"
+    ],
+    "description": "Показ фильма на украинском языке в Slovanský dům.",
+    "participation_info": "Цена не подтверждена.",
+    "organization": null,
+    "organizer": null,
+    "prices": []
+  },
+  {
+    "title": "Пилатес на украинском с Анастасией Ярошевской",
+    "city": "bratislava",
+    "date": "2026-12-21 17:00",
+    "lang": "uk",
+    "venue_name": "Poseidon Sports",
+    "address": "Račianska 69/B",
+    "link": "https://www.poseidonsports.sk/uk/pilates-ukrainskoiu/",
+    "tags": [
+      "sport"
+    ],
+    "description": "Занятие пилатесом на украинском языке с Анастасией Ярошевской.",
+    "participation_info": "Необходима предварительная запись; наличие мест уточняйте в системе бронирования.",
+    "organization": null,
+    "organizer": null,
+    "prices": [
+      [
+        "",
+        9
+      ]
+    ]
+  },
+  {
+    "title": "Пилатес на украинском с Анастасией Ярошевской",
+    "city": "bratislava",
+    "date": "2026-12-21 18:00",
+    "lang": "uk",
+    "venue_name": "Poseidon Sports",
+    "address": "Račianska 69/B",
+    "link": "https://www.poseidonsports.sk/uk/pilates-ukrainskoiu/",
+    "tags": [
+      "sport"
+    ],
+    "description": "Занятие пилатесом на украинском языке с Анастасией Ярошевской.",
+    "participation_info": "Необходима предварительная запись; наличие мест уточняйте в системе бронирования.",
+    "organization": null,
+    "organizer": null,
+    "prices": [
+      [
+        "",
+        9
+      ]
+    ]
+  },
+  {
+    "title": "Пилатес на украинском с Анастасией Ярошевской",
+    "city": "bratislava",
+    "date": "2026-12-28 17:00",
+    "lang": "uk",
+    "venue_name": "Poseidon Sports",
+    "address": "Račianska 69/B",
+    "link": "https://www.poseidonsports.sk/uk/pilates-ukrainskoiu/",
+    "tags": [
+      "sport"
+    ],
+    "description": "Занятие пилатесом на украинском языке с Анастасией Ярошевской.",
+    "participation_info": "Необходима предварительная запись; наличие мест уточняйте в системе бронирования.",
+    "organization": null,
+    "organizer": null,
+    "prices": [
+      [
+        "",
+        9
+      ]
+    ]
+  },
+  {
+    "title": "Пилатес на украинском с Анастасией Ярошевской",
+    "city": "bratislava",
+    "date": "2026-12-28 18:00",
+    "lang": "uk",
+    "venue_name": "Poseidon Sports",
+    "address": "Račianska 69/B",
+    "link": "https://www.poseidonsports.sk/uk/pilates-ukrainskoiu/",
+    "tags": [
+      "sport"
+    ],
+    "description": "Занятие пилатесом на украинском языке с Анастасией Ярошевской.",
+    "participation_info": "Необходима предварительная запись; наличие мест уточняйте в системе бронирования.",
+    "organization": null,
+    "organizer": null,
+    "prices": [
+      [
+        "",
+        9
+      ]
+    ]
+  },
+  {
+    "title": "Пилатес на украинском с Анастасией Ярошевской",
+    "city": "bratislava",
+    "date": "2027-01-04 17:00",
+    "lang": "uk",
+    "venue_name": "Poseidon Sports",
+    "address": "Račianska 69/B",
+    "link": "https://www.poseidonsports.sk/uk/pilates-ukrainskoiu/",
+    "tags": [
+      "sport"
+    ],
+    "description": "Занятие пилатесом на украинском языке с Анастасией Ярошевской.",
+    "participation_info": "Необходима предварительная запись; наличие мест уточняйте в системе бронирования.",
+    "organization": null,
+    "organizer": null,
+    "prices": [
+      [
+        "",
+        9
+      ]
+    ]
+  },
+  {
+    "title": "Пилатес на украинском с Анастасией Ярошевской",
+    "city": "bratislava",
+    "date": "2027-01-04 18:00",
+    "lang": "uk",
+    "venue_name": "Poseidon Sports",
+    "address": "Račianska 69/B",
+    "link": "https://www.poseidonsports.sk/uk/pilates-ukrainskoiu/",
+    "tags": [
+      "sport"
+    ],
+    "description": "Занятие пилатесом на украинском языке с Анастасией Ярошевской.",
+    "participation_info": "Необходима предварительная запись; наличие мест уточняйте в системе бронирования.",
+    "organization": null,
+    "organizer": null,
+    "prices": [
+      [
+        "",
+        9
+      ]
+    ]
+  },
+  {
+    "title": "Пилатес на украинском с Анастасией Ярошевской",
+    "city": "bratislava",
+    "date": "2026-12-23 17:00",
+    "lang": "uk",
+    "venue_name": "Poseidon Sports",
+    "address": "Račianska 69/B",
+    "link": "https://www.poseidonsports.sk/uk/pilates-ukrainskoiu/",
+    "tags": [
+      "sport"
+    ],
+    "description": "Занятие пилатесом на украинском языке с Анастасией Ярошевской.",
+    "participation_info": "Необходима предварительная запись; наличие мест уточняйте в системе бронирования.",
+    "organization": null,
+    "organizer": null,
+    "prices": [
+      [
+        "",
+        9
+      ]
+    ]
+  },
+  {
+    "title": "Тай-чи для людей 50+",
+    "city": "bratislava",
+    "date": "2027-01-18 15:00",
+    "lang": "und",
+    "venue_name": null,
+    "address": "Ovručská 5",
+    "link": "https://calendiari.com/event/rKghdIWpbk",
+    "tags": [
+      "sport"
+    ],
+    "description": "Занятие для людей старше 50 лет, нашедших убежище в Словакии из-за войны. Язык занятий прямо не указан.",
+    "participation_info": "Бесплатно, по предварительной записи.",
+    "organization": null,
+    "organizer": null,
+    "prices": [
+      [
+        "",
+        0
+      ]
+    ]
+  },
+  {
+    "title": "Тай-чи для людей 50+",
+    "city": "bratislava",
+    "date": "2027-01-25 15:00",
+    "lang": "und",
+    "venue_name": null,
+    "address": "Ovručská 5",
+    "link": "https://calendiari.com/event/rKghdIWpbk",
+    "tags": [
+      "sport"
+    ],
+    "description": "Занятие для людей старше 50 лет, нашедших убежище в Словакии из-за войны. Язык занятий прямо не указан.",
+    "participation_info": "Бесплатно, по предварительной записи.",
+    "organization": null,
+    "organizer": null,
+    "prices": [
+      [
+        "",
+        0
+      ]
+    ]
+  },
+  {
+    "title": "Тай-чи для людей 50+",
+    "city": "bratislava",
+    "date": "2027-02-01 15:00",
+    "lang": "und",
+    "venue_name": null,
+    "address": "Ovručská 5",
+    "link": "https://calendiari.com/event/rKghdIWpbk",
+    "tags": [
+      "sport"
+    ],
+    "description": "Занятие для людей старше 50 лет, нашедших убежище в Словакии из-за войны. Язык занятий прямо не указан.",
+    "participation_info": "Бесплатно, по предварительной записи.",
+    "organization": null,
+    "organizer": null,
+    "prices": [
+      [
+        "",
+        0
+      ]
+    ]
+  },
+  {
+    "title": "Танцы без партнёра для людей 50+",
+    "city": "bratislava",
+    "date": "2027-01-20 17:00",
+    "lang": "und",
+    "venue_name": null,
+    "address": "Ovručská 5",
+    "link": "https://calendiari.com/event/-7_NHxmCDU",
+    "tags": [
+      "dance"
+    ],
+    "description": "Занятие для людей старше 50 лет, нашедших убежище в Словакии из-за войны. Язык занятий прямо не указан.",
+    "participation_info": "Бесплатно, по предварительной записи.",
+    "organization": null,
+    "organizer": null,
+    "prices": [
+      [
+        "",
+        0
+      ]
+    ]
+  },
+  {
+    "title": "Танцы без партнёра для людей 50+",
+    "city": "bratislava",
+    "date": "2027-01-27 17:00",
+    "lang": "und",
+    "venue_name": null,
+    "address": "Ovručská 5",
+    "link": "https://calendiari.com/event/-7_NHxmCDU",
+    "tags": [
+      "dance"
+    ],
+    "description": "Занятие для людей старше 50 лет, нашедших убежище в Словакии из-за войны. Язык занятий прямо не указан.",
+    "participation_info": "Бесплатно, по предварительной записи.",
+    "organization": null,
+    "organizer": null,
+    "prices": [
+      [
+        "",
+        0
+      ]
+    ]
+  },
+  {
+    "title": "Стендап Ильи Бичуна",
+    "city": "warsaw",
+    "date": "2027-01-10 18:00",
+    "lang": "ru",
+    "venue_name": "BeerStation",
+    "address": "Żurawia 22",
+    "link": "https://fienta.com/pl/ilya-bichun-10-01-stendap-koncert-v-varshave",
+    "tags": [
+      "performance"
+    ],
+    "description": "Стендап-концерт Ильи Бичуна на русском языке.",
+    "participation_info": "",
+    "organization": null,
+    "organizer": null,
+    "prices": [
+      [
+        "От",
+        40
+      ],
+      [
+        "До",
+        50
+      ]
+    ]
+  },
+  {
+    "title": "Аліса на корпоративі",
+    "city": "warsaw",
+    "date": "2026-12-26 14:30",
+    "lang": "uk",
+    "venue_name": null,
+    "address": "Dworzec Wileński 05",
+    "link": "https://fienta.com/uk/218456",
+    "tags": [
+      "performance"
+    ],
+    "description": "Иммерсивный спектакль на украинском языке. Сбор у Dworzec Wileński 05; трансфер включён.",
+    "participation_info": "16+.",
+    "organization": null,
+    "organizer": null,
+    "prices": [
+      [
+        "",
+        216
+      ]
+    ]
+  },
+  {
+    "title": "Аліса на корпоративі",
+    "city": "warsaw",
+    "date": "2026-12-27 15:00",
+    "lang": "uk",
+    "venue_name": null,
+    "address": "Dworzec Wileński 05",
+    "link": "https://fienta.com/uk/218457",
+    "tags": [
+      "performance"
+    ],
+    "description": "Иммерсивный спектакль на украинском языке. Сбор у Dworzec Wileński 05; трансфер включён.",
+    "participation_info": "16+.",
+    "organization": null,
+    "organizer": null,
+    "prices": [
+      [
+        "",
+        216
+      ]
+    ]
+  },
+  {
+    "title": "Гра простору",
+    "city": "warsaw",
+    "date": "2027-01-23 16:00",
+    "lang": "uk",
+    "venue_name": "Музей современного искусства",
+    "address": "Marszałkowska 103",
+    "link": "https://artmuseum.pl/wydarzenia/gra-prostoru-w-jezyku-ukrainskim?term=01a21898-3cbd-71b1-b743-46e516d01b63",
+    "tags": [
+      "workshop"
+    ],
+    "description": "Мастер-класс по скульптуре на украинском языке.",
+    "participation_info": "Цена включает билет на выставку.",
+    "organization": null,
+    "organizer": null,
+    "prices": [
+      [
+        "От",
+        30
+      ],
+      [
+        "До",
+        40
+      ]
+    ]
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Потерянное Рождество — волшебные шары",
+    "city": "prague",
+    "dates": [
+      "2026-12-26 12:00",
+      "2026-12-27 12:00"
+    ],
+    "source_url": "https://www.threads.com/@vladtaupesh/post/DhU61FliNNI",
+    "reason": "Резерв пользователя: не известны цена и адрес."
+  },
+  {
+    "title": "Рождество в Братиславе",
+    "city": "bratislava",
+    "until": "2027-01-06",
+    "source_url": "https://www.citykey.quest/ru/quests/bratislava/volshebnoe-rozhdestvo-v-bratislave-2025/",
+    "reason": "Резерв пользователя: самостоятельный квест, цена не подтверждена."
+  },
+  {
+    "title": "Рецепт Рождественского волшебства",
+    "city": "bratislava",
+    "until": "2027-01-07",
+    "source_url": "https://www.citykey.quest/ru/quests/bratislava/christmas-magic-quest-bratislava-2026/",
+    "reason": "Резерв пользователя: самостоятельный квест, цена не подтверждена."
+  },
+  {
+    "title": "Сауна",
+    "city": "bratislava",
+    "date": "2026-12-29 17:00",
+    "source_url": "https://www.threads.com/@vitalii_bondar_massage/post/DhWUMSdDFhA",
+    "reason": "Резерв пользователя: не подтверждены язык, адрес и цена; содержимое источника недоступно."
+  },
+  {
+    "title": "Йога-терапия для женщин 35+",
+    "city": "warsaw",
+    "dates": [
+      "2026-12-25 18:00",
+      "2027-01-01 18:00"
+    ],
+    "source_urls": [
+      "https://svoyi.co/e/ermg9spn",
+      "https://svoyi.co/e/ec369pkd"
+    ],
+    "reason": "Резерв пользователя: точный адрес после записи."
+  },
+  {
+    "title": "Бальные танцы для детей 7–12 лет",
+    "city": "warsaw",
+    "dates": [
+      "2026-12-25 17:00",
+      "2026-12-28 17:00"
+    ],
+    "source_urls": [
+      "https://svoyi.co/e/375dy4xa",
+      "https://svoyi.co/e/4vpyrb7x"
+    ],
+    "reason": "Резерв пользователя: точный адрес после записи."
+  }
+]

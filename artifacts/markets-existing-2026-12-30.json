@@ -1,0 +1,74 @@
+[
+  {
+    "id": "63428b05-293d-47b6-ad1c-edd3acc62dd1",
+    "slug": "sttg1012",
+    "title": "Stronger Together",
+    "city": "prague",
+    "date": "2026-12-10 19:30",
+    "end_date": null,
+    "address": "Forum Karlín, Pernerova 51, Praha 8",
+    "venue_name": null,
+    "link": "https://www.ticketmaster.cz/event/stronger-together-vstupenky/931241175",
+    "source_url": null
+  },
+  {
+    "id": "be857c95-a7fb-4f42-bfbe-57031bee39f5",
+    "slug": "opdm1212",
+    "title": "Vánoční design market — українсько-чеський різдвяний ярмарок",
+    "city": "prague",
+    "date": "2026-12-12 10:00",
+    "end_date": null,
+    "address": "Opero, Salvátorská 931/8, Praha 1",
+    "venue_name": null,
+    "link": "https://www.opu.cz/2026/11/25/vanocni-design-market-12-a-13-12/",
+    "source_url": null
+  },
+  {
+    "id": "978e9c13-4f4c-4467-b09b-9ee50ca9753b",
+    "slug": "pd09d001",
+    "title": "«Гармонія починається вдома» — зустріч для мам з дітьми",
+    "city": "prague",
+    "date": "2026-12-12 12:30",
+    "end_date": null,
+    "address": "InBáze, Legerova 357/50, Praha 2",
+    "venue_name": null,
+    "link": "https://t.me/inbazeproukrajinu/899",
+    "source_url": null
+  },
+  {
+    "id": "36ba4888-8807-4584-94af-32cae55e0c42",
+    "slug": "pd08d010",
+    "title": "Різдвяний фестиваль їжі",
+    "city": "prague",
+    "date": "2026-12-13 15:00",
+    "end_date": null,
+    "address": "InBáze, Legerova 357/50, Praha 2",
+    "venue_name": null,
+    "link": "https://t.me/inbazeproukrajinu/899",
+    "source_url": null
+  },
+  {
+    "id": "c5706238-4660-47ba-b6e1-5747d0a58f88",
+    "slug": "5a4e456f",
+    "title": "Різдво зі смаком дому",
+    "city": "prague",
+    "date": "2026-12-23 00:00",
+    "end_date": null,
+    "address": "Прага",
+    "venue_name": null,
+    "link": "https://www.threads.com/@saslik.street/post/DhH25ohknjx",
+    "source_url": "https://www.threads.com/@saslik.street/post/DhH25ohknjx"
+  },
+  {
+    "id": "31a06dd7-dd43-4de4-aad4-1eae228a9f3a",
+    "slug": "pd261242",
+    "title": "Украинский фестиваль «Наше Різдво»",
+    "city": "prague",
+    "date": "2026-12-27 13:00",
+    "end_date": null,
+    "address": "Конгресс-зал Olšanka",
+    "venue_name": null,
+    "link": "https://praha.karabas.cz/tradytsiynyy-ukrains-kyy-rizdvyanyy-festyval-nashe-rizdvo-2026/",
+    "source_url": null
+  }
+]

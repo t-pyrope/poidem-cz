@@ -1,4 +1,8 @@
 import pg from "pg";
+import nextEnv from "@next/env";
+import { deletePastEventsSql } from "../lib/event-cleanup.mjs";
+
+nextEnv.loadEnvConfig(process.cwd());
 
 if (!process.env.DATABASE_URL) {
   console.error("DATABASE_URL is required");
@@ -12,13 +16,7 @@ const pool = new pg.Pool({
 });
 
 try {
-  // `date` stores local wall-clock time (timestamp without time zone).
-  // Keep yesterday and today; derive yesterday's midnight in Prague
-  // independently of the database session timezone.
-  const result = await pool.query(`
-    DELETE FROM events
-    WHERE date < ((CURRENT_TIMESTAMP AT TIME ZONE 'Europe/Prague')::date - 1)
-  `);
+  const result = await pool.query(deletePastEventsSql);
   console.log(`Deleted ${result.rowCount} past events`);
 } catch (error) {
   console.error("Failed to delete past events:", error);

@@ -1,3 +1,7 @@
+# Temporary scripts
+
+- If you create a script for a specific one-time task, delete it after it has completed its purpose and the result has been verified. Keep scripts only when they are needed for ongoing application operations, repeatable maintenance, migrations, or tests.
+
 # Event data preferences
 
 - If an event's exact address is unknown, set `address` to the event's city in Russian, for example `Прага`, `Брно`, `Братислава`, or `Варшава`. Never default to Prague for an event in another city.

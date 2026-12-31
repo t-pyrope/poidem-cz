@@ -1,0 +1,5891 @@
+[
+  {
+    "event": {
+      "id": "305103",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-27",
+      "eventDateTime": "2026-12-27T12:40:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/305103?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/305103",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/305103?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/305103?lang=cs",
+      "presentationCode": "305103",
+      "soldOut": false,
+      "availabilityRatio": 0.9503,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 19
+  },
+  {
+    "event": {
+      "id": "305115",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-27",
+      "eventDateTime": "2026-12-27T14:20:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/305115?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/305115",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/305115?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/305115?lang=cs",
+      "presentationCode": "305115",
+      "soldOut": false,
+      "availabilityRatio": 0.9282,
+      "auditorium": "Sál 11",
+      "auditoriumTinyName": "11"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 19
+  },
+  {
+    "event": {
+      "id": "305146",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-27",
+      "eventDateTime": "2026-12-27T15:50:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/305146?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/305146",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/305146?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/305146?lang=cs",
+      "presentationCode": "305146",
+      "soldOut": false,
+      "availabilityRatio": 0.9068,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 19
+  },
+  {
+    "event": {
+      "id": "291815",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-27",
+      "eventDateTime": "2026-12-27T17:00:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/291815?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/291815",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/291815?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/291815?lang=cs",
+      "presentationCode": "291815",
+      "soldOut": false,
+      "availabilityRatio": 0.4862,
+      "auditorium": "Sál 11",
+      "auditoriumTinyName": "11"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 19
+  },
+  {
+    "event": {
+      "id": "308748",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-27",
+      "eventDateTime": "2026-12-27T19:30:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308748?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308748",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308748?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/308748?lang=cs",
+      "presentationCode": "308748",
+      "soldOut": false,
+      "availabilityRatio": 0.884,
+      "auditorium": "Sál 11",
+      "auditoriumTinyName": "11"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 19
+  },
+  {
+    "event": {
+      "id": "305174",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-27",
+      "eventDateTime": "2026-12-27T21:30:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/305174?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/305174",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/305174?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/305174?lang=cs",
+      "presentationCode": "305174",
+      "soldOut": false,
+      "availabilityRatio": 0.9689,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 19
+  },
+  {
+    "event": {
+      "id": "308880",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-27",
+      "eventDateTime": "2026-12-27T22:00:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308880?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308880",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308880?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/308880?lang=cs",
+      "presentationCode": "308880",
+      "soldOut": false,
+      "availabilityRatio": 0.989,
+      "auditorium": "Sál 11",
+      "auditoriumTinyName": "11"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 19
+  },
+  {
+    "event": {
+      "id": "305104",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-28",
+      "eventDateTime": "2026-12-28T12:40:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/305104?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/305104",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/305104?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/305104?lang=cs",
+      "presentationCode": "305104",
+      "soldOut": false,
+      "availabilityRatio": 0.9876,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 20
+  },
+  {
+    "event": {
+      "id": "305116",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-28",
+      "eventDateTime": "2026-12-28T14:20:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/305116?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/305116",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/305116?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/305116?lang=cs",
+      "presentationCode": "305116",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 11",
+      "auditoriumTinyName": "11"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 20
+  },
+  {
+    "event": {
+      "id": "305147",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-28",
+      "eventDateTime": "2026-12-28T15:50:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/305147?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/305147",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/305147?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/305147?lang=cs",
+      "presentationCode": "305147",
+      "soldOut": false,
+      "availabilityRatio": 0.9503,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 20
+  },
+  {
+    "event": {
+      "id": "305143",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-28",
+      "eventDateTime": "2026-12-28T17:00:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/305143?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/305143",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/305143?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/305143?lang=cs",
+      "presentationCode": "305143",
+      "soldOut": false,
+      "availabilityRatio": 0.9724,
+      "auditorium": "Sál 11",
+      "auditoriumTinyName": "11"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 20
+  },
+  {
+    "event": {
+      "id": "308750",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-28",
+      "eventDateTime": "2026-12-28T19:30:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308750?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308750",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308750?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/308750?lang=cs",
+      "presentationCode": "308750",
+      "soldOut": false,
+      "availabilityRatio": 0.9558,
+      "auditorium": "Sál 11",
+      "auditoriumTinyName": "11"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 20
+  },
+  {
+    "event": {
+      "id": "305175",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-28",
+      "eventDateTime": "2026-12-28T22:00:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/305175?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/305175",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/305175?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/305175?lang=cs",
+      "presentationCode": "305175",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 20
+  },
+  {
+    "event": {
+      "id": "305105",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-29",
+      "eventDateTime": "2026-12-29T12:40:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/305105?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/305105",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/305105?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/305105?lang=cs",
+      "presentationCode": "305105",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 21
+  },
+  {
+    "event": {
+      "id": "305117",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-29",
+      "eventDateTime": "2026-12-29T14:20:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/305117?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/305117",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/305117?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/305117?lang=cs",
+      "presentationCode": "305117",
+      "soldOut": false,
+      "availabilityRatio": 0.989,
+      "auditorium": "Sál 11",
+      "auditoriumTinyName": "11"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 21
+  },
+  {
+    "event": {
+      "id": "305148",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-29",
+      "eventDateTime": "2026-12-29T15:50:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/305148?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/305148",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/305148?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/305148?lang=cs",
+      "presentationCode": "305148",
+      "soldOut": false,
+      "availabilityRatio": 0.9627,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 21
+  },
+  {
+    "event": {
+      "id": "305144",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-29",
+      "eventDateTime": "2026-12-29T17:00:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/305144?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/305144",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/305144?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/305144?lang=cs",
+      "presentationCode": "305144",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 11",
+      "auditoriumTinyName": "11"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 21
+  },
+  {
+    "event": {
+      "id": "308752",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-29",
+      "eventDateTime": "2026-12-29T19:30:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308752?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308752",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308752?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/308752?lang=cs",
+      "presentationCode": "308752",
+      "soldOut": false,
+      "availabilityRatio": 0.9779,
+      "auditorium": "Sál 11",
+      "auditoriumTinyName": "11"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 21
+  },
+  {
+    "event": {
+      "id": "305176",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-29",
+      "eventDateTime": "2026-12-29T22:00:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/305176?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/305176",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/305176?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/305176?lang=cs",
+      "presentationCode": "305176",
+      "soldOut": false,
+      "availabilityRatio": 0.9876,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 21
+  },
+  {
+    "event": {
+      "id": "305106",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-30",
+      "eventDateTime": "2026-12-30T12:40:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/305106?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/305106",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/305106?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/305106?lang=cs",
+      "presentationCode": "305106",
+      "soldOut": false,
+      "availabilityRatio": 0.9814,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 22
+  },
+  {
+    "event": {
+      "id": "305118",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-30",
+      "eventDateTime": "2026-12-30T14:20:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/305118?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/305118",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/305118?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/305118?lang=cs",
+      "presentationCode": "305118",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 11",
+      "auditoriumTinyName": "11"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 22
+  },
+  {
+    "event": {
+      "id": "305149",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-30",
+      "eventDateTime": "2026-12-30T15:50:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/305149?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/305149",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/305149?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/305149?lang=cs",
+      "presentationCode": "305149",
+      "soldOut": false,
+      "availabilityRatio": 0.9876,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 22
+  },
+  {
+    "event": {
+      "id": "305145",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-30",
+      "eventDateTime": "2026-12-30T17:00:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/305145?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/305145",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/305145?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/305145?lang=cs",
+      "presentationCode": "305145",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 11",
+      "auditoriumTinyName": "11"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 22
+  },
+  {
+    "event": {
+      "id": "308753",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-30",
+      "eventDateTime": "2026-12-30T19:30:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308753?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308753",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308753?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/308753?lang=cs",
+      "presentationCode": "308753",
+      "soldOut": false,
+      "availabilityRatio": 0.9779,
+      "auditorium": "Sál 11",
+      "auditoriumTinyName": "11"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 22
+  },
+  {
+    "event": {
+      "id": "305177",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-30",
+      "eventDateTime": "2026-12-30T22:00:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/305177?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/305177",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/305177?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/305177?lang=cs",
+      "presentationCode": "305177",
+      "soldOut": false,
+      "availabilityRatio": 0.9876,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 22
+  },
+  {
+    "event": {
+      "id": "307471",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2026-12-31",
+      "eventDateTime": "2026-12-31T10:00:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/307471?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/307471",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/307471?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/307471?lang=cs",
+      "presentationCode": "307471",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 12",
+      "auditoriumTinyName": "12"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 23
+  },
+  {
+    "event": {
+      "id": "307616",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-01",
+      "eventDateTime": "2027-01-01T15:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/307616?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/307616",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/307616?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/307616?lang=cs",
+      "presentationCode": "307616",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 24
+  },
+  {
+    "event": {
+      "id": "307632",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-01",
+      "eventDateTime": "2027-01-01T16:00:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/307632?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/307632",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/307632?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/307632?lang=cs",
+      "presentationCode": "307632",
+      "soldOut": false,
+      "availabilityRatio": 0.9779,
+      "auditorium": "Sál 11",
+      "auditoriumTinyName": "11"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 24
+  },
+  {
+    "event": {
+      "id": "307618",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-01",
+      "eventDateTime": "2027-01-01T20:50:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/307618?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/307618",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/307618?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/307618?lang=cs",
+      "presentationCode": "307618",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 24
+  },
+  {
+    "event": {
+      "id": "307851",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-02",
+      "eventDateTime": "2027-01-02T12:40:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/307851?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/307851",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/307851?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/307851?lang=cs",
+      "presentationCode": "307851",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 25
+  },
+  {
+    "event": {
+      "id": "307654",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-02",
+      "eventDateTime": "2027-01-02T15:50:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/307654?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/307654",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/307654?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/307654?lang=cs",
+      "presentationCode": "307654",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 25
+  },
+  {
+    "event": {
+      "id": "307658",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-02",
+      "eventDateTime": "2027-01-02T16:00:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/307658?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/307658",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/307658?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/307658?lang=cs",
+      "presentationCode": "307658",
+      "soldOut": false,
+      "availabilityRatio": 0.9834,
+      "auditorium": "Sál 11",
+      "auditoriumTinyName": "11"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "laser-barco",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 25
+  },
+  {
+    "event": {
+      "id": "307656",
+      "filmId": "7879s2r1",
+      "cinemaId": "1031",
+      "businessDay": "2027-01-02",
+      "eventDateTime": "2027-01-02T21:30:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/307656?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/307656",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/307656?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1031/307656?lang=cs",
+      "presentationCode": "307656",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 25
+  },
+  {
+    "event": {
+      "id": "302403",
+      "filmId": "7879s2r1",
+      "cinemaId": "1033",
+      "businessDay": "2026-12-27",
+      "eventDateTime": "2026-12-27T14:20:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/302403?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/302403",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/302403?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/302403?lang=cs",
+      "presentationCode": "302403",
+      "soldOut": false,
+      "availabilityRatio": 0.8375,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 26
+  },
+  {
+    "event": {
+      "id": "308893",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1033",
+      "businessDay": "2026-12-27",
+      "eventDateTime": "2026-12-27T15:50:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308893?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308893",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308893?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308893?lang=cs",
+      "presentationCode": "308893",
+      "soldOut": false,
+      "availabilityRatio": 0.8736,
+      "auditorium": "Sál 06",
+      "auditoriumTinyName": "6"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 26
+  },
+  {
+    "event": {
+      "id": "291868",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1033",
+      "businessDay": "2026-12-27",
+      "eventDateTime": "2026-12-27T17:30:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/291868?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/291868",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/291868?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/291868?lang=cs",
+      "presentationCode": "291868",
+      "soldOut": false,
+      "availabilityRatio": 0.5955,
+      "auditorium": "Sál 07",
+      "auditoriumTinyName": "7"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 26
+  },
+  {
+    "event": {
+      "id": "302407",
+      "filmId": "7879s2r1",
+      "cinemaId": "1033",
+      "businessDay": "2026-12-27",
+      "eventDateTime": "2026-12-27T17:30:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/302407?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/302407",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/302407?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/302407?lang=cs",
+      "presentationCode": "302407",
+      "soldOut": false,
+      "availabilityRatio": 0.9125,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 26
+  },
+  {
+    "event": {
+      "id": "302411",
+      "filmId": "7879s2r1",
+      "cinemaId": "1033",
+      "businessDay": "2026-12-27",
+      "eventDateTime": "2026-12-27T20:40:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/302411?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/302411",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/302411?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/302411?lang=cs",
+      "presentationCode": "302411",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 26
+  },
+  {
+    "event": {
+      "id": "302404",
+      "filmId": "7879s2r1",
+      "cinemaId": "1033",
+      "businessDay": "2026-12-28",
+      "eventDateTime": "2026-12-28T14:20:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/302404?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/302404",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/302404?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/302404?lang=cs",
+      "presentationCode": "302404",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 27
+  },
+  {
+    "event": {
+      "id": "302408",
+      "filmId": "7879s2r1",
+      "cinemaId": "1033",
+      "businessDay": "2026-12-28",
+      "eventDateTime": "2026-12-28T17:30:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/302408?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/302408",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/302408?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/302408?lang=cs",
+      "presentationCode": "302408",
+      "soldOut": false,
+      "availabilityRatio": 0.975,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 27
+  },
+  {
+    "event": {
+      "id": "302460",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1033",
+      "businessDay": "2026-12-28",
+      "eventDateTime": "2026-12-28T17:30:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/302460?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/302460",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/302460?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/302460?lang=cs",
+      "presentationCode": "302460",
+      "soldOut": false,
+      "availabilityRatio": 0.8427,
+      "auditorium": "Sál 07",
+      "auditoriumTinyName": "7"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 27
+  },
+  {
+    "event": {
+      "id": "308894",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1033",
+      "businessDay": "2026-12-28",
+      "eventDateTime": "2026-12-28T19:30:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308894?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308894",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308894?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308894?lang=cs",
+      "presentationCode": "308894",
+      "soldOut": false,
+      "availabilityRatio": 0.9792,
+      "auditorium": "Sál 04",
+      "auditoriumTinyName": "4"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 27
+  },
+  {
+    "event": {
+      "id": "302412",
+      "filmId": "7879s2r1",
+      "cinemaId": "1033",
+      "businessDay": "2026-12-28",
+      "eventDateTime": "2026-12-28T20:40:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/302412?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/302412",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/302412?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/302412?lang=cs",
+      "presentationCode": "302412",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 27
+  },
+  {
+    "event": {
+      "id": "302405",
+      "filmId": "7879s2r1",
+      "cinemaId": "1033",
+      "businessDay": "2026-12-29",
+      "eventDateTime": "2026-12-29T14:20:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/302405?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/302405",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/302405?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/302405?lang=cs",
+      "presentationCode": "302405",
+      "soldOut": false,
+      "availabilityRatio": 0.975,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 28
+  },
+  {
+    "event": {
+      "id": "302409",
+      "filmId": "7879s2r1",
+      "cinemaId": "1033",
+      "businessDay": "2026-12-29",
+      "eventDateTime": "2026-12-29T17:30:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/302409?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/302409",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/302409?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/302409?lang=cs",
+      "presentationCode": "302409",
+      "soldOut": false,
+      "availabilityRatio": 0.95,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 28
+  },
+  {
+    "event": {
+      "id": "302461",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1033",
+      "businessDay": "2026-12-29",
+      "eventDateTime": "2026-12-29T17:30:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/302461?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/302461",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/302461?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/302461?lang=cs",
+      "presentationCode": "302461",
+      "soldOut": false,
+      "availabilityRatio": 0.7865,
+      "auditorium": "Sál 07",
+      "auditoriumTinyName": "7"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 28
+  },
+  {
+    "event": {
+      "id": "308895",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1033",
+      "businessDay": "2026-12-29",
+      "eventDateTime": "2026-12-29T19:30:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308895?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308895",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308895?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308895?lang=cs",
+      "presentationCode": "308895",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 04",
+      "auditoriumTinyName": "4"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 28
+  },
+  {
+    "event": {
+      "id": "302413",
+      "filmId": "7879s2r1",
+      "cinemaId": "1033",
+      "businessDay": "2026-12-29",
+      "eventDateTime": "2026-12-29T20:40:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/302413?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/302413",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/302413?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/302413?lang=cs",
+      "presentationCode": "302413",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 28
+  },
+  {
+    "event": {
+      "id": "302406",
+      "filmId": "7879s2r1",
+      "cinemaId": "1033",
+      "businessDay": "2026-12-30",
+      "eventDateTime": "2026-12-30T14:20:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/302406?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/302406",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/302406?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/302406?lang=cs",
+      "presentationCode": "302406",
+      "soldOut": false,
+      "availabilityRatio": 0.975,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 29
+  },
+  {
+    "event": {
+      "id": "302410",
+      "filmId": "7879s2r1",
+      "cinemaId": "1033",
+      "businessDay": "2026-12-30",
+      "eventDateTime": "2026-12-30T17:30:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/302410?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/302410",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/302410?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/302410?lang=cs",
+      "presentationCode": "302410",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 29
+  },
+  {
+    "event": {
+      "id": "302462",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1033",
+      "businessDay": "2026-12-30",
+      "eventDateTime": "2026-12-30T17:30:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/302462?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/302462",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/302462?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/302462?lang=cs",
+      "presentationCode": "302462",
+      "soldOut": false,
+      "availabilityRatio": 0.8539,
+      "auditorium": "Sál 07",
+      "auditoriumTinyName": "7"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 29
+  },
+  {
+    "event": {
+      "id": "308896",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1033",
+      "businessDay": "2026-12-30",
+      "eventDateTime": "2026-12-30T19:30:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308896?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308896",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308896?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308896?lang=cs",
+      "presentationCode": "308896",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 04",
+      "auditoriumTinyName": "4"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 29
+  },
+  {
+    "event": {
+      "id": "302414",
+      "filmId": "7879s2r1",
+      "cinemaId": "1033",
+      "businessDay": "2026-12-30",
+      "eventDateTime": "2026-12-30T20:40:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/302414?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/302414",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/302414?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/302414?lang=cs",
+      "presentationCode": "302414",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 29
+  },
+  {
+    "event": {
+      "id": "308108",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1033",
+      "businessDay": "2026-12-31",
+      "eventDateTime": "2026-12-31T14:20:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308108?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308108",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308108?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308108?lang=cs",
+      "presentationCode": "308108",
+      "soldOut": false,
+      "availabilityRatio": 0.977,
+      "auditorium": "Sál 06",
+      "auditoriumTinyName": "6"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 30
+  },
+  {
+    "event": {
+      "id": "308228",
+      "filmId": "7879s2r1",
+      "cinemaId": "1033",
+      "businessDay": "2027-01-01",
+      "eventDateTime": "2027-01-01T14:20:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308228?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308228",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308228?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308228?lang=cs",
+      "presentationCode": "308228",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 31
+  },
+  {
+    "event": {
+      "id": "308138",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1033",
+      "businessDay": "2027-01-01",
+      "eventDateTime": "2027-01-01T17:30:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308138?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308138",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308138?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308138?lang=cs",
+      "presentationCode": "308138",
+      "soldOut": false,
+      "availabilityRatio": 0.9438,
+      "auditorium": "Sál 07",
+      "auditoriumTinyName": "7"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 31
+  },
+  {
+    "event": {
+      "id": "308230",
+      "filmId": "7879s2r1",
+      "cinemaId": "1033",
+      "businessDay": "2027-01-01",
+      "eventDateTime": "2027-01-01T17:30:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308230?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308230",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308230?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308230?lang=cs",
+      "presentationCode": "308230",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 31
+  },
+  {
+    "event": {
+      "id": "308139",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1033",
+      "businessDay": "2027-01-01",
+      "eventDateTime": "2027-01-01T20:10:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308139?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308139",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308139?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308139?lang=cs",
+      "presentationCode": "308139",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 07",
+      "auditoriumTinyName": "7"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 31
+  },
+  {
+    "event": {
+      "id": "308238",
+      "filmId": "7879s2r1",
+      "cinemaId": "1033",
+      "businessDay": "2027-01-02",
+      "eventDateTime": "2027-01-02T14:20:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308238?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308238",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308238?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308238?lang=cs",
+      "presentationCode": "308238",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 32
+  },
+  {
+    "event": {
+      "id": "308151",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1033",
+      "businessDay": "2027-01-02",
+      "eventDateTime": "2027-01-02T17:30:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308151?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308151",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308151?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308151?lang=cs",
+      "presentationCode": "308151",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 07",
+      "auditoriumTinyName": "7"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 32
+  },
+  {
+    "event": {
+      "id": "308243",
+      "filmId": "7879s2r1",
+      "cinemaId": "1033",
+      "businessDay": "2027-01-02",
+      "eventDateTime": "2027-01-02T17:30:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308243?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308243",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308243?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308243?lang=cs",
+      "presentationCode": "308243",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 10",
+      "auditoriumTinyName": "10"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 32
+  },
+  {
+    "event": {
+      "id": "308156",
+      "filmId": "2366s3sx2",
+      "cinemaId": "1033",
+      "businessDay": "2027-01-02",
+      "eventDateTime": "2027-01-02T20:10:00",
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/308156?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/308156",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/308156?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1033/308156?lang=cs",
+      "presentationCode": "308156",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 07",
+      "auditoriumTinyName": "7"
+    },
+    "film": {
+      "id": "2366s3sx2",
+      "name": "Jumanji: Velký útěk UKR",
+      "length": 121,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/2366S3SX2.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=ZLXHEZuotA0",
+      "link": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "2d",
+        "action",
+        "adventure",
+        "comedy",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fantasy",
+        "suitable-for-all"
+      ]
+    },
+    "source_index": 32
+  },
+  {
+    "event": {
+      "id": "303268",
+      "filmId": "7879s2r1",
+      "cinemaId": "1034",
+      "businessDay": "2026-12-27",
+      "eventDateTime": "2026-12-27T20:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/303268?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/303268",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/303268?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1034/303268?lang=cs",
+      "presentationCode": "303268",
+      "soldOut": false,
+      "availabilityRatio": 0.785,
+      "auditorium": "Sál 04",
+      "auditoriumTinyName": "4"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 33
+  },
+  {
+    "event": {
+      "id": "303269",
+      "filmId": "7879s2r1",
+      "cinemaId": "1034",
+      "businessDay": "2026-12-28",
+      "eventDateTime": "2026-12-28T20:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/303269?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/303269",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/303269?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1034/303269?lang=cs",
+      "presentationCode": "303269",
+      "soldOut": false,
+      "availabilityRatio": 0.9813,
+      "auditorium": "Sál 04",
+      "auditoriumTinyName": "4"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 34
+  },
+  {
+    "event": {
+      "id": "303270",
+      "filmId": "7879s2r1",
+      "cinemaId": "1034",
+      "businessDay": "2026-12-29",
+      "eventDateTime": "2026-12-29T20:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/303270?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/303270",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/303270?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1034/303270?lang=cs",
+      "presentationCode": "303270",
+      "soldOut": false,
+      "availabilityRatio": 0.9252,
+      "auditorium": "Sál 04",
+      "auditoriumTinyName": "4"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 35
+  },
+  {
+    "event": {
+      "id": "303271",
+      "filmId": "7879s2r1",
+      "cinemaId": "1034",
+      "businessDay": "2026-12-30",
+      "eventDateTime": "2026-12-30T20:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/303271?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/303271",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/303271?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1034/303271?lang=cs",
+      "presentationCode": "303271",
+      "soldOut": false,
+      "availabilityRatio": 0.9907,
+      "auditorium": "Sál 04",
+      "auditoriumTinyName": "4"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 36
+  },
+  {
+    "event": {
+      "id": "306648",
+      "filmId": "7879s2r1",
+      "cinemaId": "1034",
+      "businessDay": "2026-12-31",
+      "eventDateTime": "2026-12-31T10:40:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/306648?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/306648",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/306648?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1034/306648?lang=cs",
+      "presentationCode": "306648",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 04",
+      "auditoriumTinyName": "4"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 37
+  },
+  {
+    "event": {
+      "id": "306737",
+      "filmId": "7879s2r1",
+      "cinemaId": "1034",
+      "businessDay": "2027-01-01",
+      "eventDateTime": "2027-01-01T20:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/306737?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/306737",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/306737?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1034/306737?lang=cs",
+      "presentationCode": "306737",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 04",
+      "auditoriumTinyName": "4"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 38
+  },
+  {
+    "event": {
+      "id": "306740",
+      "filmId": "7879s2r1",
+      "cinemaId": "1034",
+      "businessDay": "2027-01-02",
+      "eventDateTime": "2027-01-02T20:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/306740?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/306740",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/306740?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1034/306740?lang=cs",
+      "presentationCode": "306740",
+      "soldOut": false,
+      "availabilityRatio": 0.9813,
+      "auditorium": "Sál 04",
+      "auditoriumTinyName": "4"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 39
+  },
+  {
+    "event": {
+      "id": "306870",
+      "filmId": "7879s2r1",
+      "cinemaId": "1034",
+      "businessDay": "2027-01-03",
+      "eventDateTime": "2027-01-03T20:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/306870?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/306870",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/306870?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1034/306870?lang=cs",
+      "presentationCode": "306870",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 04",
+      "auditoriumTinyName": "4"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 40
+  },
+  {
+    "event": {
+      "id": "306875",
+      "filmId": "7879s2r1",
+      "cinemaId": "1034",
+      "businessDay": "2027-01-04",
+      "eventDateTime": "2027-01-04T20:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/306875?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/306875",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/306875?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1034/306875?lang=cs",
+      "presentationCode": "306875",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 04",
+      "auditoriumTinyName": "4"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 41
+  },
+  {
+    "event": {
+      "id": "306883",
+      "filmId": "7879s2r1",
+      "cinemaId": "1034",
+      "businessDay": "2027-01-05",
+      "eventDateTime": "2027-01-05T20:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/306883?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/306883",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/306883?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1034/306883?lang=cs",
+      "presentationCode": "306883",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 04",
+      "auditoriumTinyName": "4"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 42
+  },
+  {
+    "event": {
+      "id": "306884",
+      "filmId": "7879s2r1",
+      "cinemaId": "1034",
+      "businessDay": "2027-01-06",
+      "eventDateTime": "2027-01-06T20:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.cz/api/order/306884?lang=cs",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.cz/api/order/306884",
+          "params": {
+            "lang": "cs-CZ"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.cz/api/order/306884?lang=cs",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.cz/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.cz/cz/booking-router/launch/1034/306884?lang=cs",
+      "presentationCode": "306884",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sál 04",
+      "auditoriumTinyName": "4"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Doomsday UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=gVndBKAeoYM",
+      "link": "https://www.cinemacity.cz/films/avengers-doomsday-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "sci-fi"
+      ]
+    },
+    "source_index": 43
+  }
+]

@@ -1,0 +1,2245 @@
+[
+  {
+    "event": {
+      "id": "113905",
+      "filmId": "7879s2r1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-26",
+      "eventDateTime": "2026-12-26T10:30:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/113905?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/113905",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/113905?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/113905?lang=sk",
+      "presentationCode": "113905",
+      "soldOut": false,
+      "availabilityRatio": 0.9006,
+      "auditorium": "Sala 5",
+      "auditoriumTinyName": "5"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Zrod Doctora Dooma UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=Wn-W7UsTdXQ",
+      "link": "https://www.cinemacity.sk/films/avengers-zrod-doctora-dooma-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 41
+  },
+  {
+    "event": {
+      "id": "113909",
+      "filmId": "8105s2r1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-26",
+      "eventDateTime": "2026-12-26T13:40:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "laser-barco",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/113909?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/113909",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/113909?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/113909?lang=sk",
+      "presentationCode": "113909",
+      "soldOut": false,
+      "availabilityRatio": 0.8122,
+      "auditorium": "Sala 5",
+      "auditoriumTinyName": "5"
+    },
+    "film": {
+      "id": "8105s2r1",
+      "name": "Duna: Část tretia UKR",
+      "length": 150,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/8105S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=1DK2prdrZIE",
+      "link": "https://www.cinemacity.sk/films/duna-cast-tretia-ukr/8105s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "laser-barco",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ]
+    },
+    "source_index": 41
+  },
+  {
+    "event": {
+      "id": "114033",
+      "filmId": "0828d2sx1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-26",
+      "eventDateTime": "2026-12-26T16:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "comedy",
+        "family",
+        "first-subbed-lang-cs",
+        "profanity",
+        "subbed"
+      ],
+      "languages": {
+        "original": [
+          "uk"
+        ],
+        "dubbed": [],
+        "voiceover": [],
+        "subtitles": [
+          "cs"
+        ]
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114033?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114033",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114033?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/114033?lang=sk",
+      "presentationCode": "114033",
+      "soldOut": false,
+      "availabilityRatio": 0.7933,
+      "auditorium": "Sala 16",
+      "auditoriumTinyName": "16"
+    },
+    "film": {
+      "id": "0828d2sx1",
+      "name": "Rodinné sviatky",
+      "length": 95,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/0828D2SX1.jpg",
+      "videoLink": null,
+      "link": "https://www.cinemacity.sk/films/rodinne-sviatky/0828d2sx1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "uk"
+        ],
+        "dubbed": [],
+        "voiceover": [],
+        "subtitles": [
+          "cs"
+        ]
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "comedy",
+        "family",
+        "first-subbed-lang-cs",
+        "profanity",
+        "subbed"
+      ]
+    },
+    "source_index": 41
+  },
+  {
+    "event": {
+      "id": "113907",
+      "filmId": "7879s2r1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-26",
+      "eventDateTime": "2026-12-26T16:50:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/113907?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/113907",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/113907?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/113907?lang=sk",
+      "presentationCode": "113907",
+      "soldOut": false,
+      "availabilityRatio": 0.5912,
+      "auditorium": "Sala 5",
+      "auditoriumTinyName": "5"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Zrod Doctora Dooma UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=Wn-W7UsTdXQ",
+      "link": "https://www.cinemacity.sk/films/avengers-zrod-doctora-dooma-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 41
+  },
+  {
+    "event": {
+      "id": "113911",
+      "filmId": "8105s2r1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-26",
+      "eventDateTime": "2026-12-26T20:00:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "laser-barco",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/113911?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/113911",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/113911?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/113911?lang=sk",
+      "presentationCode": "113911",
+      "soldOut": false,
+      "availabilityRatio": 0.9448,
+      "auditorium": "Sala 5",
+      "auditoriumTinyName": "5"
+    },
+    "film": {
+      "id": "8105s2r1",
+      "name": "Duna: Část tretia UKR",
+      "length": 150,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/8105S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=1DK2prdrZIE",
+      "link": "https://www.cinemacity.sk/films/duna-cast-tretia-ukr/8105s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "laser-barco",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ]
+    },
+    "source_index": 41
+  },
+  {
+    "event": {
+      "id": "114327",
+      "filmId": "7879s2r1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-27",
+      "eventDateTime": "2026-12-27T10:30:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114327?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114327",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114327?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/114327?lang=sk",
+      "presentationCode": "114327",
+      "soldOut": false,
+      "availabilityRatio": 0.989,
+      "auditorium": "Sala 5",
+      "auditoriumTinyName": "5"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Zrod Doctora Dooma UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=Wn-W7UsTdXQ",
+      "link": "https://www.cinemacity.sk/films/avengers-zrod-doctora-dooma-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 42
+  },
+  {
+    "event": {
+      "id": "114335",
+      "filmId": "8105s2r1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-27",
+      "eventDateTime": "2026-12-27T13:40:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "laser-barco",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114335?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114335",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114335?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/114335?lang=sk",
+      "presentationCode": "114335",
+      "soldOut": false,
+      "availabilityRatio": 0.9613,
+      "auditorium": "Sala 5",
+      "auditoriumTinyName": "5"
+    },
+    "film": {
+      "id": "8105s2r1",
+      "name": "Duna: Část tretia UKR",
+      "length": 150,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/8105S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=1DK2prdrZIE",
+      "link": "https://www.cinemacity.sk/films/duna-cast-tretia-ukr/8105s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "laser-barco",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ]
+    },
+    "source_index": 42
+  },
+  {
+    "event": {
+      "id": "114042",
+      "filmId": "0828d2sx1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-27",
+      "eventDateTime": "2026-12-27T16:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "comedy",
+        "family",
+        "first-subbed-lang-cs",
+        "profanity",
+        "subbed"
+      ],
+      "languages": {
+        "original": [
+          "uk"
+        ],
+        "dubbed": [],
+        "voiceover": [],
+        "subtitles": [
+          "cs"
+        ]
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114042?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114042",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114042?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/114042?lang=sk",
+      "presentationCode": "114042",
+      "soldOut": false,
+      "availabilityRatio": 0.9733,
+      "auditorium": "Sala 16",
+      "auditoriumTinyName": "16"
+    },
+    "film": {
+      "id": "0828d2sx1",
+      "name": "Rodinné sviatky",
+      "length": 95,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/0828D2SX1.jpg",
+      "videoLink": null,
+      "link": "https://www.cinemacity.sk/films/rodinne-sviatky/0828d2sx1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "uk"
+        ],
+        "dubbed": [],
+        "voiceover": [],
+        "subtitles": [
+          "cs"
+        ]
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "comedy",
+        "family",
+        "first-subbed-lang-cs",
+        "profanity",
+        "subbed"
+      ]
+    },
+    "source_index": 42
+  },
+  {
+    "event": {
+      "id": "114331",
+      "filmId": "7879s2r1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-27",
+      "eventDateTime": "2026-12-27T16:50:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114331?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114331",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114331?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/114331?lang=sk",
+      "presentationCode": "114331",
+      "soldOut": false,
+      "availabilityRatio": 0.9448,
+      "auditorium": "Sala 5",
+      "auditoriumTinyName": "5"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Zrod Doctora Dooma UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=Wn-W7UsTdXQ",
+      "link": "https://www.cinemacity.sk/films/avengers-zrod-doctora-dooma-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 42
+  },
+  {
+    "event": {
+      "id": "114339",
+      "filmId": "8105s2r1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-27",
+      "eventDateTime": "2026-12-27T20:00:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "laser-barco",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114339?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114339",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114339?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/114339?lang=sk",
+      "presentationCode": "114339",
+      "soldOut": false,
+      "availabilityRatio": 0.989,
+      "auditorium": "Sala 5",
+      "auditoriumTinyName": "5"
+    },
+    "film": {
+      "id": "8105s2r1",
+      "name": "Duna: Část tretia UKR",
+      "length": 150,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/8105S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=1DK2prdrZIE",
+      "link": "https://www.cinemacity.sk/films/duna-cast-tretia-ukr/8105s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "laser-barco",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ]
+    },
+    "source_index": 42
+  },
+  {
+    "event": {
+      "id": "114328",
+      "filmId": "7879s2r1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-28",
+      "eventDateTime": "2026-12-28T10:30:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114328?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114328",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114328?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/114328?lang=sk",
+      "presentationCode": "114328",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 5",
+      "auditoriumTinyName": "5"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Zrod Doctora Dooma UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=Wn-W7UsTdXQ",
+      "link": "https://www.cinemacity.sk/films/avengers-zrod-doctora-dooma-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 43
+  },
+  {
+    "event": {
+      "id": "114336",
+      "filmId": "8105s2r1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-28",
+      "eventDateTime": "2026-12-28T13:40:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "laser-barco",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114336?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114336",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114336?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/114336?lang=sk",
+      "presentationCode": "114336",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 5",
+      "auditoriumTinyName": "5"
+    },
+    "film": {
+      "id": "8105s2r1",
+      "name": "Duna: Část tretia UKR",
+      "length": 150,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/8105S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=1DK2prdrZIE",
+      "link": "https://www.cinemacity.sk/films/duna-cast-tretia-ukr/8105s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "laser-barco",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ]
+    },
+    "source_index": 43
+  },
+  {
+    "event": {
+      "id": "114049",
+      "filmId": "0828d2sx1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-28",
+      "eventDateTime": "2026-12-28T16:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "comedy",
+        "family",
+        "first-subbed-lang-cs",
+        "profanity",
+        "subbed"
+      ],
+      "languages": {
+        "original": [
+          "uk"
+        ],
+        "dubbed": [],
+        "voiceover": [],
+        "subtitles": [
+          "cs"
+        ]
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114049?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114049",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114049?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/114049?lang=sk",
+      "presentationCode": "114049",
+      "soldOut": false,
+      "availabilityRatio": 0.9867,
+      "auditorium": "Sala 16",
+      "auditoriumTinyName": "16"
+    },
+    "film": {
+      "id": "0828d2sx1",
+      "name": "Rodinné sviatky",
+      "length": 95,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/0828D2SX1.jpg",
+      "videoLink": null,
+      "link": "https://www.cinemacity.sk/films/rodinne-sviatky/0828d2sx1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "uk"
+        ],
+        "dubbed": [],
+        "voiceover": [],
+        "subtitles": [
+          "cs"
+        ]
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "comedy",
+        "family",
+        "first-subbed-lang-cs",
+        "profanity",
+        "subbed"
+      ]
+    },
+    "source_index": 43
+  },
+  {
+    "event": {
+      "id": "114332",
+      "filmId": "7879s2r1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-28",
+      "eventDateTime": "2026-12-28T16:50:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114332?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114332",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114332?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/114332?lang=sk",
+      "presentationCode": "114332",
+      "soldOut": false,
+      "availabilityRatio": 0.9779,
+      "auditorium": "Sala 5",
+      "auditoriumTinyName": "5"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Zrod Doctora Dooma UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=Wn-W7UsTdXQ",
+      "link": "https://www.cinemacity.sk/films/avengers-zrod-doctora-dooma-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 43
+  },
+  {
+    "event": {
+      "id": "114340",
+      "filmId": "8105s2r1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-28",
+      "eventDateTime": "2026-12-28T20:00:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "laser-barco",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114340?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114340",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114340?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/114340?lang=sk",
+      "presentationCode": "114340",
+      "soldOut": false,
+      "availabilityRatio": 0.9669,
+      "auditorium": "Sala 5",
+      "auditoriumTinyName": "5"
+    },
+    "film": {
+      "id": "8105s2r1",
+      "name": "Duna: Část tretia UKR",
+      "length": 150,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/8105S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=1DK2prdrZIE",
+      "link": "https://www.cinemacity.sk/films/duna-cast-tretia-ukr/8105s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "laser-barco",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ]
+    },
+    "source_index": 43
+  },
+  {
+    "event": {
+      "id": "114329",
+      "filmId": "7879s2r1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-29",
+      "eventDateTime": "2026-12-29T10:30:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114329?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114329",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114329?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/114329?lang=sk",
+      "presentationCode": "114329",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 5",
+      "auditoriumTinyName": "5"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Zrod Doctora Dooma UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=Wn-W7UsTdXQ",
+      "link": "https://www.cinemacity.sk/films/avengers-zrod-doctora-dooma-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 44
+  },
+  {
+    "event": {
+      "id": "114337",
+      "filmId": "8105s2r1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-29",
+      "eventDateTime": "2026-12-29T13:40:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "laser-barco",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114337?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114337",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114337?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/114337?lang=sk",
+      "presentationCode": "114337",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 5",
+      "auditoriumTinyName": "5"
+    },
+    "film": {
+      "id": "8105s2r1",
+      "name": "Duna: Část tretia UKR",
+      "length": 150,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/8105S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=1DK2prdrZIE",
+      "link": "https://www.cinemacity.sk/films/duna-cast-tretia-ukr/8105s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "laser-barco",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ]
+    },
+    "source_index": 44
+  },
+  {
+    "event": {
+      "id": "114050",
+      "filmId": "0828d2sx1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-29",
+      "eventDateTime": "2026-12-29T16:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "comedy",
+        "family",
+        "first-subbed-lang-cs",
+        "profanity",
+        "subbed"
+      ],
+      "languages": {
+        "original": [
+          "uk"
+        ],
+        "dubbed": [],
+        "voiceover": [],
+        "subtitles": [
+          "cs"
+        ]
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114050?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114050",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114050?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/114050?lang=sk",
+      "presentationCode": "114050",
+      "soldOut": false,
+      "availabilityRatio": 0.9867,
+      "auditorium": "Sala 16",
+      "auditoriumTinyName": "16"
+    },
+    "film": {
+      "id": "0828d2sx1",
+      "name": "Rodinné sviatky",
+      "length": 95,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/0828D2SX1.jpg",
+      "videoLink": null,
+      "link": "https://www.cinemacity.sk/films/rodinne-sviatky/0828d2sx1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "uk"
+        ],
+        "dubbed": [],
+        "voiceover": [],
+        "subtitles": [
+          "cs"
+        ]
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "comedy",
+        "family",
+        "first-subbed-lang-cs",
+        "profanity",
+        "subbed"
+      ]
+    },
+    "source_index": 44
+  },
+  {
+    "event": {
+      "id": "114333",
+      "filmId": "7879s2r1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-29",
+      "eventDateTime": "2026-12-29T16:50:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114333?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114333",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114333?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/114333?lang=sk",
+      "presentationCode": "114333",
+      "soldOut": false,
+      "availabilityRatio": 0.989,
+      "auditorium": "Sala 5",
+      "auditoriumTinyName": "5"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Zrod Doctora Dooma UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=Wn-W7UsTdXQ",
+      "link": "https://www.cinemacity.sk/films/avengers-zrod-doctora-dooma-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 44
+  },
+  {
+    "event": {
+      "id": "114341",
+      "filmId": "8105s2r1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-29",
+      "eventDateTime": "2026-12-29T20:00:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "laser-barco",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114341?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114341",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114341?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/114341?lang=sk",
+      "presentationCode": "114341",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 5",
+      "auditoriumTinyName": "5"
+    },
+    "film": {
+      "id": "8105s2r1",
+      "name": "Duna: Část tretia UKR",
+      "length": 150,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/8105S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=1DK2prdrZIE",
+      "link": "https://www.cinemacity.sk/films/duna-cast-tretia-ukr/8105s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "laser-barco",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ]
+    },
+    "source_index": 44
+  },
+  {
+    "event": {
+      "id": "114330",
+      "filmId": "7879s2r1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-30",
+      "eventDateTime": "2026-12-30T10:30:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114330?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114330",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114330?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/114330?lang=sk",
+      "presentationCode": "114330",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 5",
+      "auditoriumTinyName": "5"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Zrod Doctora Dooma UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=Wn-W7UsTdXQ",
+      "link": "https://www.cinemacity.sk/films/avengers-zrod-doctora-dooma-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 45
+  },
+  {
+    "event": {
+      "id": "114338",
+      "filmId": "8105s2r1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-30",
+      "eventDateTime": "2026-12-30T13:40:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "laser-barco",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114338?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114338",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114338?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/114338?lang=sk",
+      "presentationCode": "114338",
+      "soldOut": false,
+      "availabilityRatio": 0.9779,
+      "auditorium": "Sala 5",
+      "auditoriumTinyName": "5"
+    },
+    "film": {
+      "id": "8105s2r1",
+      "name": "Duna: Část tretia UKR",
+      "length": 150,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/8105S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=1DK2prdrZIE",
+      "link": "https://www.cinemacity.sk/films/duna-cast-tretia-ukr/8105s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "laser-barco",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ]
+    },
+    "source_index": 45
+  },
+  {
+    "event": {
+      "id": "114247",
+      "filmId": "0828d2sx1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-30",
+      "eventDateTime": "2026-12-30T16:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "comedy",
+        "family",
+        "first-subbed-lang-cs",
+        "profanity",
+        "subbed"
+      ],
+      "languages": {
+        "original": [
+          "uk"
+        ],
+        "dubbed": [],
+        "voiceover": [],
+        "subtitles": [
+          "cs"
+        ]
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114247?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114247",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114247?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/114247?lang=sk",
+      "presentationCode": "114247",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 16",
+      "auditoriumTinyName": "16"
+    },
+    "film": {
+      "id": "0828d2sx1",
+      "name": "Rodinné sviatky",
+      "length": 95,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/0828D2SX1.jpg",
+      "videoLink": null,
+      "link": "https://www.cinemacity.sk/films/rodinne-sviatky/0828d2sx1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-25T00:00:00",
+      "languages": {
+        "original": [
+          "uk"
+        ],
+        "dubbed": [],
+        "voiceover": [],
+        "subtitles": [
+          "cs"
+        ]
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "comedy",
+        "family",
+        "first-subbed-lang-cs",
+        "profanity",
+        "subbed"
+      ]
+    },
+    "source_index": 45
+  },
+  {
+    "event": {
+      "id": "114334",
+      "filmId": "7879s2r1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-30",
+      "eventDateTime": "2026-12-30T16:50:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114334?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114334",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114334?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/114334?lang=sk",
+      "presentationCode": "114334",
+      "soldOut": false,
+      "availabilityRatio": 0.9724,
+      "auditorium": "Sala 5",
+      "auditoriumTinyName": "5"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Zrod Doctora Dooma UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=Wn-W7UsTdXQ",
+      "link": "https://www.cinemacity.sk/films/avengers-zrod-doctora-dooma-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 45
+  },
+  {
+    "event": {
+      "id": "114342",
+      "filmId": "8105s2r1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-30",
+      "eventDateTime": "2026-12-30T20:00:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "laser-barco",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/114342?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/114342",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/114342?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/114342?lang=sk",
+      "presentationCode": "114342",
+      "soldOut": false,
+      "availabilityRatio": 0.9834,
+      "auditorium": "Sala 5",
+      "auditoriumTinyName": "5"
+    },
+    "film": {
+      "id": "8105s2r1",
+      "name": "Duna: Část tretia UKR",
+      "length": 150,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/8105S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=1DK2prdrZIE",
+      "link": "https://www.cinemacity.sk/films/duna-cast-tretia-ukr/8105s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "laser-barco",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ]
+    },
+    "source_index": 45
+  },
+  {
+    "event": {
+      "id": "115006",
+      "filmId": "7879s2r1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-31",
+      "eventDateTime": "2026-12-31T10:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/115006?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/115006",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/115006?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/115006?lang=sk",
+      "presentationCode": "115006",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 5",
+      "auditoriumTinyName": "5"
+    },
+    "film": {
+      "id": "7879s2r1",
+      "name": "Avengers: Zrod Doctora Dooma UKR",
+      "length": 151,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/7879S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=Wn-W7UsTdXQ",
+      "link": "https://www.cinemacity.sk/films/avengers-zrod-doctora-dooma-ukr/7879s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "adventure",
+        "dubbed",
+        "dubbed-lang-uk",
+        "laser-barco",
+        "sci-fi"
+      ]
+    },
+    "source_index": 46
+  },
+  {
+    "event": {
+      "id": "115007",
+      "filmId": "8105s2r1",
+      "cinemaId": "1012",
+      "businessDay": "2026-12-31",
+      "eventDateTime": "2026-12-31T13:10:00",
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "laser-barco",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ],
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "bookingLink": "https://tickets.cinemacity.sk/api/order/115007?lang=sk",
+      "compositeBookingLink": {
+        "type": "PG",
+        "bookingUrl": {
+          "url": "https://tickets.cinemacity.sk/api/order/115007",
+          "params": {
+            "lang": "sk-SK"
+          }
+        },
+        "obsoleteBookingUrl": "https://tickets.cinemacity.sk/api/order/115007?lang=sk",
+        "blockOnlineSales": false,
+        "blockOnlineSalesUntil": null,
+        "serviceUrl": "https://www.cinemacity.sk/booking"
+      },
+      "bookingRouterLaunchLink": "https://www.cinemacity.sk/sk/booking-router/launch/1012/115007?lang=sk",
+      "presentationCode": "115007",
+      "soldOut": false,
+      "availabilityRatio": 1.0,
+      "auditorium": "Sala 5",
+      "auditoriumTinyName": "5"
+    },
+    "film": {
+      "id": "8105s2r1",
+      "name": "Duna: Část tretia UKR",
+      "length": 150,
+      "posterLink": "https://www.cinemacity.sk/xmedia-cw/repo/feats/posters/8105S2R1.jpg",
+      "videoLink": "https://www.youtube.com/watch?v=1DK2prdrZIE",
+      "link": "https://www.cinemacity.sk/films/duna-cast-tretia-ukr/8105s2r1",
+      "weight": 0,
+      "releaseYear": "2026",
+      "releaseDate": "2026-12-17T00:00:00",
+      "languages": {
+        "original": [
+          "en"
+        ],
+        "dubbed": [
+          "uk"
+        ],
+        "voiceover": [],
+        "subtitles": []
+      },
+      "attributeIds": [
+        "12-plus",
+        "2d",
+        "action",
+        "drama",
+        "dubbed",
+        "dubbed-lang-uk",
+        "fear",
+        "laser-barco",
+        "sci-fi",
+        "thriller",
+        "violence"
+      ]
+    },
+    "source_index": 46
+  }
+]

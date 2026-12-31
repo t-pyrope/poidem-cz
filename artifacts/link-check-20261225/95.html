@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="pl" dir="ltr">
+<head>
+    <base href="https://dks.art.pl/" />
+    <meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Dom Kultury Śródmieście Warszawa</title>
+<meta name="description" content="Dom Kultury Śródmieście Warszawa" />
+<meta name="robots" content="all" />
+<meta name="author" content="artneo.pl" />
+
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+
+<!--usuwa stylowanie numeru telefonu z edga-->
+<meta name="format-detection" content="telephone=no">
+<!--koniecznie dodać przy podpięciu, definiuje kolor belki w przeglądarce mobilnej-->
+<meta name="theme-color" content="#FFF">
+<meta name="msapplication-navbutton-color" content="#FFF">
+<meta name="apple-mobile-web-app-status-bar-style" content="#FFF">    <link rel="stylesheet" href="css/splide.min.css?1679567123" type="text/css" />
+<link rel="stylesheet" href="css/calendar.min.css?1709730625" type="text/css" />
+<link rel="stylesheet" href="css/style.css?1709736058" type="text/css" />
+<link rel="stylesheet" href="gfx/frontend/css/cms.css?1666633740" type="text/css" />
+<link rel="stylesheet" href="css/custom.css?1705412410" type="text/css" />
+    	<script type="text/javascript">
+	function start_cookie_alert(){
+					var div = document.createElement('div');
+			div.id = 'cookie-alert';
+			var html = "<p>Strona korzysta z plik&oacute;w cookies w celu realizacji us\u0142ug i zgodnie z <a href=\"\/polityka-plikow-cookies\" style=\"text-decoration:underline;\">Polityk\u0105 Plik&oacute;w Cookies<\/a>. Mo\u017cesz okre\u015bli\u0107 warunki przechowywania lub dost\u0119pu do plik&oacute;w cookies w Twojej przegl\u0105darce. <a href=\"javascript:void(0)\" onclick=\"accept_cookie()\" style=\"text-decoration:underline;\">Zamknij<\/a><\/p>\r\n";
+			if(document.body.firstChild) document.body.insertBefore(div, document.body.firstChild);
+			else document.body.appendChild(div);
+			div.innerHTML=html;
+			}
+	
+	function accept_cookie(){
+		document.getElementById('cookie-alert').style.display="none";
+		var exdays = 5000;
+		var exdate=new Date();
+		exdate.setDate(exdate.getDate() + exdays);
+		var c_value=escape("yes") + ((exdays==null) ? "" : "; expires="+exdate.toUTCString());
+		document.cookie="cookie-accept" + "=" + c_value + ";path=/";
+	}
+	
+	function info_cookie(){
+		if(typeof window.CB_Open == 'function'){
+			CB_Open('href=https://dks.art.pl/polityka-plikow-cookies,,width=500,,height=450'); 
+		} else {
+			window.open("https://dks.art.pl/polityka-plikow-cookies",'Polityka Plików Cookies','height=500,width=450');
+		}
+	}
+	
+	if (window.addEventListener) {
+		window.addEventListener('load', start_cookie_alert, false);
+	} else if (window.attachEvent) {
+		window.attachEvent('onload', start_cookie_alert);
+	}
+	</script>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S1E9DM199W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-S1E9DM199W');
+</script>
+
+    </head>
+
+<body class="home-page">
+
+            
+    <div id="top-bar" class="top-bar m-hidden ">
+        <div class="top-bar-inner top-bar-wrapper ">
+            <form action="https://dks.art.pl/szukaj" method="post" class="search-page-form uk-search uk-search-default" accept-charset="utf-8">
+<input type="hidden" name="csrf_neocms" value="cadb0096c67ef61fee6890357be05a2c" />                   
+        <span uk-search-icon></span>
+        <input id="search-page-input" name="query" aria-label="szukaj w serwisie" class="uk-search-input"
+               type="search" placeholder="szukaj w serwisie" />
+</form>            <div class="uk-flex uk-flex-middle">
+      <span id="quick-access" class="top-bar-link" aria-label="otwórz panel szybkiego dostępu" ></span>
+
+
+    <div class="socials">
+                <a title="facebook" href="https://www.facebook.com/DKSrodmiescie" target="_blank">
+            <img class="uk-preserve" aria-label="hidden" src="assets/icons/fb.svg" uk-svg alt="icon"/>
+        </a>
+                        <a title="instagram" href="https://www.instagram.com/dom_kultury_srodmiescie/" target="_blank">
+            <img class="uk-preserve" aria-label="hidden" src="assets/icons/insta.svg" uk-svg alt="icon"/>
+        </a>
+                        <a title="youtube" href="https://www.youtube.com/@DKSrodmiescie" target="_blank">
+            <img class="uk-preserve" aria-label="hidden" src="assets/icons/yt.svg" uk-svg alt="icon"/>
+        </a>
+        
+                <a title="migam" href="https://tlumacz.migam.org/warszawa-dom-kultury-srodmiescie-smolna-9" target="_blank">
+            <img class="uk-preserve" aria-label="hidden" style="height: 28px;"  src="assets/icons/migam.jpg" uk-svg alt="icon"/>
+        </a>
+            </div>
+
+    <span>
+      kontrast:
+      <button id="contrast-toggler">
+          <img class="uk-preserve" aria-label="hidden" src="assets/icons/view.svg" uk-svg alt="icon"/>
+      </button>
+    </span>
+
+    <a id="declaration-button" title="deklaracja dostępności" href="deklaracja-dostepnosci">
+        <img class="uk-preserve" aria-label="hidden" src="assets/icons/wheelchair.svg" uk-svg alt="icon"/>
+    </a>
+
+          <div class="lang__container">
+        <ul id="lang_list">
+                            <li>
+                    <a href="https://dks.art.pl/lang/pl" title="Pl"
+                       class="lang__link active">Pl</a>
+                </li>
+                            <li>
+                    <a href="https://dks.art.pl/lang/en" title="En"
+                       class="lang__link">En</a>
+                </li>
+                    </ul>
+    </div>
+
+</div>
+                     </div>
+    </div>
+
+    
+    <header uk-sticky=" start: 450; show-on-up: true; animation: uk-animation-slide-top-medium">
+        <a id="home-button" title="Powrót do strony głównej" class="home-link" href="/">
+            <img aria-label="hidden" src="assets/icons/home.svg" uk-svg>
+        </a>
+        <div class="nav-wrapper">
+            <nav id="nav" class="nav">
+                <a class="main-logo" title="Strona główna" href="/">
+                    <img aria-hidden="true" class="uk-preserve" src="assets/img/logo.svg" alt="logo" uk-svg>
+                </a>
+                <a class="main-logo-sticky" title="Strona główna" href="/">
+                    <img aria-hidden="true" class="uk-preserve" src="assets/img/logo_dks_alt.svg" alt="logo" uk-svg>
+                </a>
+                <ul class="nav-ul uk-column-1-3 m-hidden">
+                                        
+                                                <li class="">
+                            <a class="nav-link " href="https://dks.art.pl/wydarzenia"                                title="REPERTUAR" >
+                                REPERTUAR                            </a>
+                        </li>
+                    
+                                                <li class="">
+                            <a class="nav-link " href="https://dks.art.pl/zajecia"                                title="ZAJĘCIA/WARSZTATY" >
+                                ZAJĘCIA/WARSZTATY                            </a>
+                        </li>
+                    
+                                                <li class="">
+                            <a class="nav-link " href="https://dks.art.pl/grupy-artystyczne"                                title="GRUPY ARTYSTYCZNE" >
+                                GRUPY ARTYSTYCZNE                            </a>
+                        </li>
+                    
+                                                <li class="">
+                            <a class="nav-link " href="https://dks.art.pl/wystawy"                                title="WYSTAWY" >
+                                WYSTAWY                            </a>
+                        </li>
+                    
+                                                <li class="">
+                            <a class="nav-link " href="https://dks.art.pl/projekty"                                title="PROJEKTY" >
+                                PROJEKTY                            </a>
+                        </li>
+                    
+                                                <li class="">
+                            <a class="nav-link " href="https://dks.art.pl/ekologia"                                title="EKOLOGIA" >
+                                EKOLOGIA                            </a>
+                        </li>
+                    
+                                                <li class="">
+                            <a class="nav-link " href="https://dks.art.pl/siedziby"                                title="NASZE SIEDZIBY" >
+                                NASZE SIEDZIBY                            </a>
+                        </li>
+                    
+                                                <li class="">
+                            <a class="nav-link " href="https://dks.art.pl/utw"                                title="AMBASADA SENIORÓW" >
+                                AMBASADA SENIORÓW                            </a>
+                        </li>
+                    
+                                                <li class="">
+                            <a class="nav-link " href="https://dks.art.pl/o-nas"                                title="O NAS" >
+                                O NAS                            </a>
+                        </li>
+                    
+                                                <li class="">
+                            <a class="nav-link " href="https://dks.art.pl/kontakt"                                title="KONTAKT" >
+                                KONTAKT                            </a>
+                        </li>
+                    
+                                                <li class="">
+                            <a class="nav-link " href="https://dks.art.pl/page/41/dom-w-alejach"                                title="DOM W ALEJACH" >
+                                DOM W ALEJACH                            </a>
+                        </li>
+                    
+                                                <li class="last-elem-bottom">
+                            <a class="nav-link " href="https://dks.art.pl/erasmus2-test"                                title="ERASMUS+" >
+                                ERASMUS+                            </a>
+                        </li>
+                                    </ul>
+                <a title="Otwórz menu mobilne" id="hamburger" href="#mobile-menu" uk-toggle class="hamburger uk-hidden@m">
+                    <img aria-label="hidden" class="uk-preserve" src="assets/icons/hamburger.svg" alt="menu" uk-svg>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <div id="mobile-menu" class="mobile-menu" uk-offcanvas="overlay: true">
+        <div class="uk-offcanvas-bar">
+            <button class="uk-offcanvas-close" type="button" uk-close="ratio: 2"></button>
+            <nav id="mobile-nav" class="mobile-nav">
+                <ul class="nav-ul uk-padding-small">
+                                        <li>
+                        <a class="nav-link " href="https://dks.art.pl/wydarzenia"                             title="REPERTUAR" >
+                           REPERTUAR                        </a>
+                    </li>
+                                        <li>
+                        <a class="nav-link " href="https://dks.art.pl/zajecia"                             title="ZAJĘCIA/WARSZTATY" >
+                           ZAJĘCIA/WARSZTATY                        </a>
+                    </li>
+                                        <li>
+                        <a class="nav-link " href="https://dks.art.pl/grupy-artystyczne"                             title="GRUPY ARTYSTYCZNE" >
+                           GRUPY ARTYSTYCZNE                        </a>
+                    </li>
+                                        <li>
+                        <a class="nav-link " href="https://dks.art.pl/wystawy"                             title="WYSTAWY" >
+                           WYSTAWY                        </a>
+                    </li>
+                                        <li>
+                        <a class="nav-link " href="https://dks.art.pl/projekty"                             title="PROJEKTY" >
+                           PROJEKTY                        </a>
+                    </li>
+                                        <li>
+                        <a class="nav-link " href="https://dks.art.pl/ekologia"                             title="EKOLOGIA" >
+                           EKOLOGIA                        </a>
+                    </li>
+                                        <li>
+                        <a class="nav-link " href="https://dks.art.pl/siedziby"                             title="NASZE SIEDZIBY" >
+                           NASZE SIEDZIBY                        </a>
+                    </li>
+                                        <li>
+                        <a class="nav-link " href="https://dks.art.pl/utw"                             title="AMBASADA SENIORÓW" >
+                           AMBASADA SENIORÓW                        </a>
+                    </li>
+                                        <li>
+                        <a class="nav-link " href="https://dks.art.pl/o-nas"                             title="O NAS" >
+                           O NAS                        </a>
+                    </li>
+                                        <li>
+                        <a class="nav-link " href="https://dks.art.pl/kontakt"                             title="KONTAKT" >
+                           KONTAKT                        </a>
+                    </li>
+                                        <li>
+                        <a class="nav-link " href="https://dks.art.pl/page/41/dom-w-alejach"                             title="DOM W ALEJACH" >
+                           DOM W ALEJACH                        </a>
+                    </li>
+                                        <li>
+                        <a class="nav-link " href="https://dks.art.pl/erasmus2-test"                             title="ERASMUS+" >
+                           ERASMUS+                        </a>
+                    </li>
+                                    </ul>
+            </nav>
+
+            <div class="nav-bottom">
+                <form action="https://dks.art.pl/szukaj" method="post" class="search-page-form uk-search uk-search-default" accept-charset="utf-8">
+<input type="hidden" name="csrf_neocms" value="cadb0096c67ef61fee6890357be05a2c" />                               
+                <span uk-search-icon></span>
+                <input id="search-page-input" name="query" aria-label="szukaj w serwisie" class="uk-search-input"
+                       type="search" placeholder="szukaj w serwisie" />
+                </form>                <div class="socials">
+                    <a class="top-bar-link" aria-label="zapisz się do newslettera" href="/newsletter">
+                        newsletter                    </a>
+                    <div class="icons">
+                                                <a title="facebook" href="https://www.facebook.com/DKSrodmiescie" target="_blank">
+                            <img class="uk-preserve" aria-label="hidden" src="assets/icons/fb.svg" uk-svg alt="icon"/>
+                        </a>
+                                                                        <a title="instagram" href="https://www.instagram.com/dom_kultury_srodmiescie/" target="_blank">
+                            <img class="uk-preserve" aria-label="hidden" src="assets/icons/insta.svg" uk-svg alt="icon"/>
+                        </a>
+                                                                        <a title="youtube" href="https://www.youtube.com/@DKSrodmiescie" target="_blank">
+                            <img class="uk-preserve" aria-label="hidden" src="assets/icons/yt.svg" uk-svg alt="icon"/>
+                        </a>
+                                            </div>
+                </div>
+
+                    <div class="lang__container">
+        <ul id="lang_list">
+                            <li>
+                    <a href="https://dks.art.pl/lang/pl" title="Pl"
+                       class="lang__link active">Pl</a>
+                </li>
+                            <li>
+                    <a href="https://dks.art.pl/lang/en" title="En"
+                       class="lang__link">En</a>
+                </li>
+                    </ul>
+    </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <main class="">
+
+        
+                    <section class="hero-single single_event" style="background-image:url('/userfiles/events/2139-1779694588.jpg')">
+            <div class="hero-single-wrapper">
+                <div class="intro  pink-accent">
+                    <time class="calendar-card">
+                        <span class="day">11</span>
+                        <span class="month">stycznia</span>
+                        <span class="year">2027</span>
+                                            </time>
+                    <div class="intro-content">
+                        <h1 class="intro-content-title">
+                            Скажи Паляниця •  Klub konwersacyjny języka ukraińskiego                                                    </h1>
+                        <div class="intro-content-bar">
+                            <div class="event-place-holder">
+                                <img class="uk-preserve" src="assets/icons/pin.svg" uk-svg>
+                                <span class="place">Międzypokoleniowa Klubokawiarnia</span>
+                            </div>
+                            <div class="place-time">
+                                <address> Anielewicza 3/5</address>
+                                <time>godz. 16:30</time>
+                            </div>
+                            <output class="price">wstęp wolny</output>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="back-button-holder wrapper-narrow">
+            <a href="javascript:history.back()" >
+                <img class="uk-preserve" src="assets/icons/arrow-left.svg" uk-svg>
+                wstecz            </a>
+        </div>
+
+        <section tabindex="0" class="single_event">
+            <div class="wrapper-narrow ">
+                <article class="editable box-white uk-margin-medium">
+
+                    <p>Klub konwersacyjny języka ukraińskiego<br />
+Zapraszamy osoby wszystkich narodowości. W przyjaznej i swobodnej atmosferze rozmawiamy o codzienności, kulturze, pasjach i tradycjach<br />
+Prowadzenie: Oksana Masliana<br />
+Spotkania prowadzone w ramach wsp&oacute;łpracy z Domem Ukraińskim</p>
+
+                    
+                    <div class="article-rows">
+                        <div class="row">
+                            <output class="price">wstęp wolny</output>
+                                                    </div>
+                        <div class="row">
+                            <div>
+                                udostępnij na:
+                                <a href="https://www.facebook.com/sharer/sharer.php?u=https://dks.art.pl/skazi-palanica-klub-konwersacyjny-jezyka-ukrainskiego6-11-stycznia" target="_blank">
+                                    <span uk-icon="icon: facebook"></span>
+                                    facebooku                                </a>
+                            </div>
+                            <div class="uk-margin-auto-left">
+                                <a class="totop" href=".intro" uk-scroll>
+                                    do góry                                    <img class="uk-preserve" src="assets/icons/arrow-up.svg"uk-svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    
+
+
+        
+    </main>
+
+
+    <footer>
+        <div class="footer-container nav-wrapper">
+
+                <ul class="top-bar">
+                    <li class="top-bar-link" >
+                <a href="https://dks.art.pl/wydarzenia"                    title="REPERTUAR" >
+                    repertuar                </a>
+            </li>
+                    <li class="top-bar-link" >
+                <a href="https://dks.art.pl/zajecia"                    title="ZAJĘCIA/WARSZTATY" >
+                    zajęcia/warsztaty                </a>
+            </li>
+                    <li class="top-bar-link" >
+                <a href="https://dks.art.pl/grupy-artystyczne"                    title="GRUPY ARTYSTYCZNE" >
+                    grupy artystyczne                </a>
+            </li>
+                    <li class="top-bar-link" >
+                <a href="https://dks.art.pl/wystawy"                    title="WYSTAWY" >
+                    wystawy                </a>
+            </li>
+                    <li class="top-bar-link" >
+                <a href="https://dks.art.pl/projekty"                    title="PROJEKTY" >
+                    projekty                </a>
+            </li>
+                    <li class="top-bar-link" >
+                <a href="https://dks.art.pl/ekologia"                    title="EKOLOGIA" >
+                    ekologia                </a>
+            </li>
+                    <li class="top-bar-link" >
+                <a href="https://dks.art.pl/siedziby"                    title="NASZE SIEDZIBY" >
+                    nasze siedziby                </a>
+            </li>
+                    <li class="top-bar-link" >
+                <a href="https://dks.art.pl/utw"                    title="AMBASADA SENIORÓW" >
+                    ambasada seniorów                </a>
+            </li>
+                    <li class="top-bar-link" >
+                <a href="https://dks.art.pl/o-nas"                    title="O NAS" >
+                    o nas                </a>
+            </li>
+                    <li class="top-bar-link" >
+                <a href="https://dks.art.pl/kontakt"                    title="KONTAKT" >
+                    kontakt                </a>
+            </li>
+                    <li class="top-bar-link" >
+                <a href="https://dks.art.pl/page/41/dom-w-alejach"                    title="DOM W ALEJACH" >
+                    dom w alejach                </a>
+            </li>
+                    <li class="top-bar-link" >
+                <a href="https://dks.art.pl/erasmus2-test"                    title="ERASMUS+" >
+                    erasmus+                </a>
+            </li>
+            </ul>
+
+            <div class="footer-columns">
+
+    <div class="column column-1">
+        <a class="main-logo" title="Strona główna" href="/">
+            <img aria-hidden="true" class="uk-preserve" src="assets/img/logo.svg" uk-svg alt="logo">
+        </a>
+        <p> Aby zapisać się do newslettera wpisz poniżej swój adres e-mail.             Będziesz powiadamiany o nowościach Domu Kultury Śródmieście.        </p>
+        <form action="https://dks.art.pl/skazi-palanica-klub-konwersacyjny-jezyka-ukrainskiego6-11-stycznia" id="newsletter-sign-up" class="newsletter-sign-up" method="post" accept-charset="utf-8">
+<input type="hidden" name="csrf_neocms" value="cadb0096c67ef61fee6890357be05a2c" />                                                              
+            <input type="hidden" name="newsletter" value="1" >
+            <label for="email">
+                <span uk-icon="icon:mail"></span>
+                <input name="email" aria-label="Wpisz swój adres email" type="email" placeholder="wpisz adres e-mail">
+            </label>
+            <button type="submit">+</button>
+        </form>    </div>
+
+    <div class="column column-2">
+        <h3 class="column-heading">Dom Kultury Śródmieście:</h3>
+        <div class="contact-holder">
+            <div class="inner">
+                <span uk-icon="icon: location"></span>
+                <adress>
+                    <a href="https://goo.gl/maps/cyN2K8HJsieLUsAv5" target="_blank">ul. Smolna 9 (wejście od Al. Jerozolimskich 2) 00-375 Warszawa </a>
+                </adress>
+            </div>
+            <div class="inner">
+                <span uk-icon="icon: receiver"></span>
+                <div>
+                    <a href="tel:0048228262586">+48 22 826 25 86</a>
+
+&nbsp;
+                </div>
+            </div>
+            <div class="inner">
+                <span uk-icon="icon: mail"></span>
+                <a href="mailto:biuro@dks.art.pl">
+                    biuro@dks.art.pl                </a>
+            </div>
+        </div>
+        <p>
+                    </p>
+    </div>
+
+    <div class="column column-3">
+        <h3 class="column-heading"> Na skróty:</h3>
+    <ul>
+                    <li>
+                <a href="https://dks.art.pl/dane-do-umow"                    title="Dane do umów" >
+                    Dane do umów                </a>
+            </li>
+                    <li>
+                <a href="https://dks.art.pl/logo-dks"                    title="Logo DKŚ" >
+                    Logo DKŚ                </a>
+            </li>
+                    <li>
+                <a href="https://dks.art.pl/deklaracja-dostepnosci"                    title="Deklaracja dostępności" >
+                    Deklaracja dostępności                </a>
+            </li>
+                    <li>
+                <a href="https://dks.art.pl/bip"                    title="BIP" >
+                    BIP                </a>
+            </li>
+                    <li>
+                <a href="https://dks.art.pl/zamowienie-publiczne"                    title="Zamówienie publiczne" >
+                    Zamówienie publiczne                </a>
+            </li>
+                    <li>
+                <a href="https://dks.art.pl/polityka-prywatnosci"                    title="Polityka prywatności" >
+                    Polityka prywatności                </a>
+            </li>
+                    <li>
+                <a href="https://dks.art.pl/newsletter"                    title="Newsletter" >
+                    Newsletter                </a>
+            </li>
+                    <li>
+                <a href="https://dks.art.pl/regulamin-zajec"                    title="Regulamin zajęć i karta uczestnictwa" >
+                    Regulamin zajęć i karta uczestnictwa                </a>
+            </li>
+                    <li>
+                <a href="https://dks.art.pl/inspektor-ochrony-danych-karol-gorski-e-mail-ioddksartpl-tel-48-22-826-25-86"                    title="Inspektor ochrony danych: Karol Górski, e-mail: iod@dks.art.pl, tel. +48 22 826 25 86" >
+                    Inspektor ochrony danych: Karol Górski, e-mail: iod@dks.art.pl, tel. +48 22 826 25 86                </a>
+            </li>
+            </ul>
+
+                    <img aria-hidden="true" class="uk-preserve" src="userfiles/Warszawa-znak-RGB-instytucja_kultury-kolorowy-czarne_tlo.png" uk-svg alt="logo prawe">
+        
+    </div>
+
+</div>
+        </div>
+
+        <div class="footer-foot section-wrapper">
+            <p>© 2026 Dom Kultury Śródmieście</p>
+            <a href="http://www.artneo.pl">
+                Projekt i realizacja - Artneo
+            </a>
+        </div>
+
+    </footer>
+
+    <script type="text/javascript" src="js/app.js?1702969712"></script>
+<script type="text/javascript" src="js/calendar.js?1711372243"></script>
+<script type="text/javascript" src="js/splide.js?1704696533"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,551 @@
+[
+  {
+    "key": "andel",
+    "city": "prague",
+    "dates": [
+      "2026-12-30",
+      "2026-12-31"
+    ],
+    "start": "08:00",
+    "end": "20:00",
+    "address": "Pěší zóna Anděl, Praha 5",
+    "venue_name": "Pěší zóna Anděl",
+    "source_url": "https://prague.eu/cs/akce/vanocni-trhy-na-andelu/",
+    "link": "https://prague.eu/cs/akce/vanocni-trhy-na-andelu/",
+    "prices": [],
+    "facts": [
+      "Рождественский рынок в пешеходной зоне рядом с метро Anděl.",
+      "Сезон: 27 ноября — 31 декабря 2026; ежедневно 08:00–20:00.",
+      "Рождественские товары, оригинальные подарки, еда и согревающие напитки.",
+      "Цена входа не установлена."
+    ],
+    "organization": "Mercatus Company",
+    "organizer": null,
+    "lang": "und",
+    "supporting_sources": [
+      "https://prague.eu/cs/akce-kategorie/trhy/"
+    ]
+  },
+  {
+    "key": "oldtown",
+    "city": "prague",
+    "dates": [
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-03",
+      "2027-01-04",
+      "2027-01-05",
+      "2027-01-06"
+    ],
+    "start": "10:00",
+    "end": "22:00",
+    "address": "Staroměstské náměstí, Praha 1",
+    "venue_name": "Staroměstské náměstí",
+    "source_url": "https://trhypraha.cz/",
+    "link": "https://trhypraha.cz/",
+    "prices": [],
+    "facts": [
+      "Рождественская ярмарка; эта карточка посвящена только площадке Староместская площадь.",
+      "Общий сезон двух площадок: 28 ноября 2026 — 6 января 2027; обычные часы ежедневно 10:00–22:00.",
+      "Общий источник упоминает рождественскую атмосферу, живые выступления, колядки и фольклорные танцы.",
+      "На Староместской площади культурная программа ежедневно 16:00–19:00, детские творческие мастерские по выходным 11:00–15:00, световое представление у ёлки вечером: 16:30,17:30,18:30,19:30,20:30,21:30.",
+      "Цена входа не подтверждена; не объявлять событие бесплатным."
+    ],
+    "organization": null,
+    "organizer": null,
+    "lang": "und",
+    "supporting_sources": []
+  },
+  {
+    "key": "wenceslas",
+    "city": "prague",
+    "dates": [
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-03",
+      "2027-01-04",
+      "2027-01-05",
+      "2027-01-06"
+    ],
+    "start": "10:00",
+    "end": "22:00",
+    "address": "Václavské náměstí, Praha 1",
+    "venue_name": "Václavské náměstí",
+    "source_url": "https://trhypraha.cz/",
+    "link": "https://trhypraha.cz/",
+    "prices": [],
+    "facts": [
+      "Рождественская ярмарка; эта карточка посвящена только площадке Вацлавская площадь.",
+      "Общий сезон двух площадок: 28 ноября 2026 — 6 января 2027; обычные часы ежедневно 10:00–22:00.",
+      "Общий источник упоминает рождественскую атмосферу, живые выступления, колядки и фольклорные танцы.",
+      "На Вацлавской площади выступления с четверга по воскресенье 16:00–18:00.",
+      "Цена входа не подтверждена; не объявлять событие бесплатным."
+    ],
+    "organization": null,
+    "organizer": null,
+    "lang": "und",
+    "supporting_sources": []
+  },
+  {
+    "key": "vecernicek",
+    "city": "prague",
+    "dates": [
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-03",
+      "2027-01-04",
+      "2027-01-05",
+      "2027-01-06"
+    ],
+    "start": "11:00",
+    "end": "20:00",
+    "address": "Mariánské náměstí, Praha 1",
+    "venue_name": "Mariánské náměstí",
+    "source_url": "https://www.praha1.cz/udalosti/vanoce-s-vecernickem-na-marianskem/",
+    "link": "https://www.praha1.cz/udalosti/vanoce-s-vecernickem-na-marianskem/",
+    "prices": [],
+    "facts": [
+      "Vánoce s Večerníčkem na Mariánském: рождественская площадка с уличной выставкой и сказочной инсталляцией.",
+      "Персонажи чешских вечерних сказок: разбойник Румцайс, Манка и Циписек.",
+      "27 ноября 2026 — 6 января 2027; киоски ежедневно 11:00–20:00; программа по субботам и воскресеньям 14:00–20:00.",
+      "Цена входа не подтверждена."
+    ],
+    "organization": null,
+    "organizer": null,
+    "lang": "und",
+    "supporting_sources": []
+  },
+  {
+    "key": "quest",
+    "city": "prague",
+    "dates": [
+      "2027-01-09"
+    ],
+    "start": "12:00",
+    "end": "20:00",
+    "address": "Bubenské nábřeží 306/13, Praha 7",
+    "venue_name": "QUEST!, hala 18B, Holešovická tržnice",
+    "source_url": "https://www.petrohradskakolektiv.com/program/67b51c62-7697-4987-927f-10faad2e20ec",
+    "link": "https://www.petrohradskakolektiv.com/program/67b51c62-7697-4987-927f-10faad2e20ec",
+    "prices": [
+      [
+        "Вход",
+        100
+      ]
+    ],
+    "facts": [
+      "Обмен не подошедшими рождественскими подарками, одеждой, аксессуарами, книгами и другими небольшими вещами.",
+      "9 января 2027,12:00–20:00. Вход100Kč. На площадке будут музыка и угощение; не утверждать, что еда включена в билет.",
+      "Форма регистрации именно для Povánoční swap v Questu открывается; крайний срок4января2027,23:45.",
+      "Для записи форма спрашивает имя, email и что планируется обменять."
+    ],
+    "organization": "Petrohradská kolektiv",
+    "organizer": null,
+    "lang": "und",
+    "supporting_sources": [
+      "https://locushub.app/verejne/petrohradska-kolektiv/formular/povanocni-swap-v-questu"
+    ]
+  },
+  {
+    "key": "plecharna",
+    "city": "prague",
+    "dates": [
+      "2027-01-10"
+    ],
+    "start": "10:00",
+    "end": "17:00",
+    "address": "Bryksova 1002/20, Praha 14",
+    "venue_name": "Plechárna",
+    "source_url": "https://plecharnacm.cz/novorocni-swap-burza-na-plechu-2/",
+    "link": "https://plecharnacm.cz/novorocni-swap-burza-na-plechu-2/",
+    "prices": [
+      [
+        "Для посетителей",
+        0
+      ]
+    ],
+    "facts": [
+      "Второй новогодний соседский swap и барахолка в помещении Plechárna,10января10:00–17:00.",
+      "Детский базар: дети могут продавать отобранные игрушки и книги; есть обмен для взрослых: одежда, домашние вещи, спортивный инвентарь, неподошедшие подарки.",
+      "Для посетителей вход бесплатный. Для продавцов/участников с местом —150Kčналичными, включая подготовленное место, стол и стул.",
+      "Продавцы регистрируются через Google-форму; срок9января23:59. Форма подтверждена, регистрация относится к размещению вещей за150Kč.",
+      "Вещи должны быть чистыми, целыми и рабочими; неотданное нужно забрать после завершения."
+    ],
+    "organization": "Plechárna",
+    "organizer": null,
+    "lang": "und",
+    "supporting_sources": [
+      "https://forms.gle/EG9uTzGLFEJuwAZh6"
+    ]
+  },
+  {
+    "key": "hermanak",
+    "city": "prague",
+    "dates": [
+      "2027-01-16"
+    ],
+    "start": "09:00",
+    "end": "13:00",
+    "address": "Řezáčovo náměstí, Praha 7",
+    "venue_name": "Řezáčovo náměstí",
+    "source_url": "https://www.farmarsketrziste.cz/trh/hermanak",
+    "link": "https://www.farmarsketrziste.cz/trh/hermanak",
+    "prices": [],
+    "facts": [
+      "Фермерская ярмарка Heřmaňák на Řezáčovo náměstí. Дата16января2027 подтверждена календарём Prague City Tourism; зимние часы09:00–13:00.",
+      "Около20–25прилавков: овощи, фрукты, фермерская говядина, цветы, ремесленный хлеб и выпечка; ассортимент зависит от сезона.",
+      "Организаторы просят брать собственные сумки и упаковку; напитки в своей либо возвратной таре.",
+      "Цена входа неизвестна."
+    ],
+    "organization": null,
+    "organizer": null,
+    "lang": "und",
+    "supporting_sources": [
+      "https://prague.eu/cs/akce/farmarsky-trh-hermanak/"
+    ]
+  },
+  {
+    "key": "vinyl",
+    "city": "prague",
+    "dates": [
+      "2027-01-16"
+    ],
+    "start": "10:00",
+    "end": "15:00",
+    "address": "Saratovská 3420/2a, Praha 10",
+    "venue_name": "KD Barikádníků",
+    "source_url": "https://www.vinylburzapraha.cz/",
+    "link": "https://www.vinylburzapraha.cz/",
+    "prices": [
+      [
+        "Вход",
+        50
+      ]
+    ],
+    "facts": [
+      "Ярмарка Vinyl & CD Burza Praha,16января2027,10:00–15:00.",
+      "Коллекционеры и продавцы из Чехии и других стран; винил,CD,аудиокассеты и шеллачные пластинки разных жанров.",
+      "Вход50Kč; работает буфет.",
+      "Для продажи: стол80×80см200Kč,максимум10столов; заявки на vinylburza@seznam.cz минимум за30дней,на16января срок уже прошёл,не приглашать регистрироваться как будто открыт."
+    ],
+    "organization": null,
+    "organizer": null,
+    "lang": "und",
+    "supporting_sources": []
+  },
+  {
+    "key": "libre",
+    "city": "prague",
+    "dates": [
+      "2027-01-19",
+      "2027-01-20",
+      "2027-01-21",
+      "2027-01-22",
+      "2027-01-23"
+    ],
+    "start": "00:00",
+    "end": null,
+    "address": "Pivovarnická 3, Praha 8",
+    "venue_name": "Reuse a komunitní centrum LIBRE",
+    "source_url": "https://m.praha8.cz/Tydenni-SWAP-nechtenych-vanocnich-darku.html",
+    "link": "https://m.praha8.cz/Tydenni-SWAP-nechtenych-vanocnich-darku.html",
+    "prices": [],
+    "facts": [
+      "Обмен ненужными рождественскими подарками в reuse- и общественном центреLIBRE.",
+      "19–23января2027. Часы и цена не указаны. Других подробностей о правилах,ассортименте,регистрации нет; не придумывать."
+    ],
+    "organization": null,
+    "organizer": null,
+    "lang": "und",
+    "supporting_sources": []
+  },
+  {
+    "key": "aquarium",
+    "city": "prague",
+    "dates": [
+      "2027-01-23"
+    ],
+    "start": "09:00",
+    "end": "12:00",
+    "address": "Na Chvalské tvrzi 7, Praha 9",
+    "venue_name": "Stodola – Chvalská tvrz",
+    "source_url": "https://www.burzarybicek.cz/pozvanka?id=2",
+    "link": "https://www.burzarybicek.cz/pozvanka?id=2",
+    "prices": [
+      [
+        "Обычный билет",
+        50
+      ]
+    ],
+    "facts": [
+      "Первая в2027году Burza rybiček:23января09:00–12:00.",
+      "Аквариумные рыбки,креветки,раки,улитки,водные растения,корма и оборудование. Можно общаться с другими аквариумистами и обмениваться опытом; подходит новичкам и опытным.",
+      "Билет50Kč онлайн через сайт либо на месте; дети до15лет в сопровождении взрослого18+ и держателиZTP бесплатно.",
+      "Парковка в ареале бесплатная,около80мест; рядом остановкаChvaly."
+    ],
+    "organization": null,
+    "organizer": null,
+    "lang": "und",
+    "supporting_sources": [
+      "https://www.burzarybicek.cz/informace",
+      "https://www.burzarybicek.cz/terminy?rok=2027"
+    ]
+  },
+  {
+    "key": "charity",
+    "city": "prague",
+    "dates": [
+      "2027-01-23",
+      "2027-01-24",
+      "2027-01-25"
+    ],
+    "start": "10:00",
+    "end": "18:00",
+    "address": "Binarova 1661, Praha 8",
+    "venue_name": "KD Ládví, velký sál a předsálí",
+    "source_url": "https://www.praha8.cz/Trh-pro-dobrou-vec-2027.html?size=1",
+    "link": "https://www.praha8.cz/Trh-pro-dobrou-vec-2027.html?size=1",
+    "prices": [
+      [
+        "Вход",
+        0
+      ]
+    ],
+    "facts": [
+      "Trh pro dobrou věc — благотворительная ярмарка.",
+      "23–25января2027 ежедневно10:00–18:00 в большом зале и фойеKD Ládví.",
+      "На странице приглашение выбрать игрушки и одежду для детей. Вход бесплатный.",
+      "Получатели помощи,условия приёма вещей,регистрация не указаны; не придумывать."
+    ],
+    "organization": null,
+    "organizer": null,
+    "lang": "und",
+    "supporting_sources": []
+  },
+  {
+    "key": "elektry",
+    "city": "prague",
+    "dates": [
+      "2027-01-02",
+      "2027-01-03",
+      "2027-01-09",
+      "2027-01-10",
+      "2027-01-16",
+      "2027-01-17",
+      "2027-01-23",
+      "2027-01-24",
+      "2027-01-30",
+      "2027-01-31"
+    ],
+    "start": "06:00",
+    "end": "14:00",
+    "address": "U Elektry 7, Praha 9",
+    "venue_name": "Bleší trhy Praha – U Elektry",
+    "source_url": "https://prague.eu/cs/objevujte/blesi-trhy-praha/",
+    "link": "https://prague.eu/cs/objevujte/blesi-trhy-praha/",
+    "prices": [
+      [
+        "Взрослый",
+        50
+      ],
+      [
+        "13–17 лет и от 70 лет",
+        30
+      ]
+    ],
+    "facts": [
+      "Блошиный рынок на открытом воздухе вVysočany:новые и подержанные вещи,практичные предметы и необычные находки.",
+      "Работает круглогодично по субботам и воскресеньям06:00–14:00;добавить все выходные января2027.",
+      "Взрослые50Kč;13–17лет и пенсионеры от70лет30Kč;дети до12лет бесплатно. Не распространять льготу на12-летних:формулировка источника именно do12.",
+      "Парковка платная; трамваи8,25доU Elektry."
+    ],
+    "organization": null,
+    "organizer": null,
+    "lang": "und",
+    "supporting_sources": []
+  },
+  {
+    "key": "expo",
+    "city": "prague",
+    "dates": [
+      "2027-01-30"
+    ],
+    "start": "10:00",
+    "end": "18:00",
+    "address": "Českomoravská 19a, Praha 9",
+    "venue_name": "STAGES HOTEL Prague",
+    "source_url": "https://www.smsticket.cz/vstupenky/79110-svatebni-expo-stages-hotel-prague-praha",
+    "link": "https://www.smsticket.cz/vstupenky/79110-svatebni-expo-stages-hotel-prague-praha",
+    "prices": [
+      [
+        "Один билет для 1–4 взрослых",
+        190
+      ]
+    ],
+    "facts": [
+      "Свадебная ярмаркаSVATEBNÍ EXPO,30января2027,10:00–18:00. Дата в заголовке,основном описании и у пользователя совпадает;старый блок про21ноября не использовать.",
+      "Свадебные поставщики и консультации,модные показы,дегустации,детский уголок.",
+      "Билет190Kčдействует для1–4взрослых и включает все пространства,показы,сопутствующую программу и онлайн-курс для невест;доступ к курсу поemailвтечение48часов. Дети до18лет бесплатно.",
+      "Приветственный напиток первым100посетителям.",
+      "Суммы100и250Kčнастраницепродаж — лотерейные билеты,не вход;не включать в цены мероприятия и в описание."
+    ],
+    "organization": "Svatební Expo s.r.o.",
+    "organizer": null,
+    "lang": "und",
+    "supporting_sources": []
+  },
+  {
+    "key": "zelny",
+    "city": "brno",
+    "dates": [
+      "2026-12-30",
+      "2026-12-31"
+    ],
+    "start": "00:00",
+    "end": null,
+    "address": "Zelný trh, Brno",
+    "venue_name": "Zelný trh",
+    "source_url": "https://www.brno-stred.cz/kalendar-akci/vanoce-brno-2026-na-zelnem-trhu~cal32014",
+    "link": "https://www.brno-stred.cz/kalendar-akci/vanoce-brno-2026-na-zelnem-trhu~cal32014",
+    "prices": [
+      [
+        "Вход",
+        0
+      ]
+    ],
+    "facts": [
+      "Рождественская ярмаркаVánoce Brno2026 наZelný trh продолжается до31декабря2026. Часы ежедневной работы не подтверждены.",
+      "Более100киосков с ремесленными изделиями,подарками и едой.",
+      "В программе сезона концерты,фольклорные выступления,зимнее кино и детские выступления;не обещать конкретные выступления на30или31декабря.",
+      "На площади ёлка и подсвеченный фонтанParnas;детская деревня с аттракционами. Вход на ярмарку бесплатный."
+    ],
+    "organization": null,
+    "organizer": null,
+    "lang": "und",
+    "supporting_sources": [
+      "https://www.vanocebrno.cz/"
+    ]
+  },
+  {
+    "key": "medlanky",
+    "city": "brno",
+    "dates": [
+      "2027-01-09"
+    ],
+    "start": "09:00",
+    "end": "12:00",
+    "address": "Kytnerova 1a, Brno",
+    "venue_name": "SC Sýpka, nádvoří",
+    "source_url": "https://medlanky.brno.cz/w/farmarske-trhy-38",
+    "link": "https://medlanky.brno.cz/w/farmarske-trhy-38",
+    "prices": [],
+    "facts": [
+      "Фермерская ярмаркаMedlánky,9января2027,09:00–12:00,во двореSC Sýpka.",
+      "АдресKytnerova1aпредоставлен пользователем. Конкретный ассортимент,цена,условия участия не указаны;достаточно краткого описания."
+    ],
+    "organization": null,
+    "organizer": null,
+    "lang": "und",
+    "supporting_sources": []
+  },
+  {
+    "key": "fauna",
+    "city": "brno",
+    "dates": [
+      "2027-01-10"
+    ],
+    "start": "09:00",
+    "end": "12:00",
+    "address": "Palackého třída 126, Brno",
+    "venue_name": "KC Semilasso",
+    "source_url": "https://www.faunahobbybrno.cz/pro-navstevniky",
+    "link": "https://www.faunahobbybrno.cz/pro-navstevniky",
+    "prices": [
+      [
+        "Взрослый",
+        120
+      ],
+      [
+        "Ребёнок до 15 лет",
+        80
+      ],
+      [
+        "Ранний вход с 08:00",
+        160
+      ],
+      [
+        "Семья: 2 взрослых и 2 детей до 15 лет",
+        320
+      ]
+    ],
+    "facts": [
+      "Fauna Hobby Brno,10января2027;обычный вход09:00–12:00,раннийс08:00.",
+      "Террариумная и аквариумная ярмарка:экзотические животные,растения,корма,оборудование и товары для содержания. Общение с заводчиками и любителями природы.",
+      "Взрослый120Kč,детидо15лет80Kč,детидо3летбесплатно;семья2взрослых+2детейдо15лет320Kč. Обычные билеты на месте только наличными.",
+      "Ранний вход160Kč,через главный входKC Semilasso;предъявитьсчёт,электронныйподходит."
+    ],
+    "organization": "Fauna Hobby s.r.o.",
+    "organizer": null,
+    "lang": "und",
+    "supporting_sources": [
+      "https://www.faunahobbybrno.cz/"
+    ]
+  },
+  {
+    "key": "brno-wedding",
+    "city": "brno",
+    "dates": [
+      "2027-01-15",
+      "2027-01-16"
+    ],
+    "start": "15:00",
+    "end": "19:00",
+    "address": "Ve Vaňkovce 2, Brno",
+    "venue_name": "Wannieck Gallery",
+    "source_url": "https://brnosvatebnifestival.cz/",
+    "link": "https://www.smsticket.cz/vstupenky/76529-svatebni-festival-brno-wannieck-gallery-brno",
+    "prices": [
+      [
+        "Базовый на два дня, предпродажа до 8 января",
+        180
+      ],
+      [
+        "Базовый на два дня, после предпродажи",
+        230
+      ],
+      [
+        "VIP на выбранный день, только предпродажа",
+        500
+      ]
+    ],
+    "facts": [
+      "Свадебный фестивальSvatební Festival Brno,Wannieck GalleryрядомсOC Vaňkovka.",
+      "15января2027:15:00–19:00;16января:10:00–17:00.",
+      "Свадебные поставщики,показы свадебной и вечерней моды,дегустации и консультации.",
+      "Базовый билет на оба дня непередаваемый:180Kčвпредпродажедо8января,потом230Kč;покупка черезsmsticket. Включает повторный вход,гардероб и сопутствующую программу;нужносохранитьбраслетнаруке.",
+      "VIP500Kčнавыбранныйдень,толькопредпродажа:местоу подиума,приоритетныйвход,гардероб,приветственныйнапитокиподарок. Не включать лотерею в описание."
+    ],
+    "organization": null,
+    "organizer": null,
+    "lang": "und",
+    "supporting_sources": [
+      "https://www.smsticket.cz/vstupenky/76529-svatebni-festival-brno-wannieck-gallery-brno"
+    ],
+    "day_times": {
+      "2027-01-15": [
+        "15:00",
+        "19:00"
+      ],
+      "2027-01-16": [
+        "10:00",
+        "17:00"
+      ]
+    }
+  }
+]

@@ -1,0 +1,299 @@
+[
+  {
+    "key": "detective",
+    "url": "https://tickettreat.eu/events/19",
+    "status": 200,
+    "finalUrl": "https://tickettreat.eu/events/19",
+    "title": "Detective table | TicketTreat",
+    "checkedAt": "2026-12-31T07:15:16.154Z",
+    "verification": "verified"
+  },
+  {
+    "key": "waf",
+    "url": "https://wafquiz.com/praha",
+    "status": 200,
+    "finalUrl": "https://wafquiz.com/praha",
+    "title": "WAF Quiz Прага - Развлекательные игры",
+    "checkedAt": "2026-12-31T07:15:16.209Z",
+    "verification": "verified"
+  },
+  {
+    "key": "pension",
+    "url": "https://t.me/uccprague/915",
+    "status": 200,
+    "finalUrl": "https://t.me/uccprague/915",
+    "title": "Telegram: View @uccprague",
+    "checkedAt": "2026-12-31T07:15:16.111Z",
+    "verification": "verified",
+    "contentEvidence": "Full post verified through Telegram embed uccprague/915?embed=1&mode=tme"
+  },
+  {
+    "key": "vasiliev",
+    "url": "https://www.tickettailor.com/events/sialtd/2442871",
+    "status": 200,
+    "finalUrl": "https://www.tickettailor.com/events/sialtd/2442871",
+    "title": "Select tickets – Александр Васильев – IMAGE THEATRE",
+    "checkedAt": "2026-12-31T07:15:16.166Z",
+    "verification": "verified"
+  },
+  {
+    "key": "winter",
+    "url": "https://rsvk.cz/ru/2027/01/21/muzykalnyy-zimniy-vecher/",
+    "status": 200,
+    "finalUrl": "https://rsvk.cz/ru/2027/01/21/muzykalnyy-zimniy-vecher/",
+    "title": "Музыкальный зимний вечер: играют юные музыканты &#8212; Русский Дом в Праге",
+    "checkedAt": "2026-12-31T07:15:16.197Z",
+    "verification": "verified"
+  },
+  {
+    "key": "soul",
+    "url": "https://rsvk.cz/ru/2027/01/29/ansambl-russkaya-dusha-kontsert-k-10-letiyu/",
+    "status": 200,
+    "finalUrl": "https://rsvk.cz/ru/2027/01/29/ansambl-russkaya-dusha-kontsert-k-10-letiyu/",
+    "title": "Ансамбль «Русская душа»: концерт к 10-летию коллектива &#8212; Русский Дом в Праге",
+    "checkedAt": "2026-12-31T07:15:16.213Z",
+    "verification": "verified"
+  },
+  {
+    "key": "ryby",
+    "url": "https://rybyarybicky.cz/",
+    "status": 200,
+    "finalUrl": "https://rybyarybicky.cz/",
+    "title": "Ryby a rybičky - Home",
+    "checkedAt": "2026-12-31T07:15:17.951Z",
+    "verification": "verified"
+  },
+  {
+    "key": "botanika",
+    "url": "https://zivabotanika.cz/",
+    "status": 200,
+    "finalUrl": "https://zivabotanika.cz/",
+    "title": "ŽIVÁ BOTANIKA - Hlavní stránka",
+    "checkedAt": "2026-12-31T07:15:16.418Z",
+    "verification": "verified"
+  },
+  {
+    "key": "nova",
+    "url": "https://www.o2universum.cz/events/nova-festival-chuti-2027/",
+    "status": 200,
+    "finalUrl": "https://www.o2universum.cz/events/nova-festival-chuti-2027/",
+    "title": "NOVA festival chutí – O2 universum",
+    "checkedAt": "2026-12-31T07:15:16.184Z",
+    "verification": "verified"
+  },
+  {
+    "key": "gaudeamus",
+    "url": "https://pvaexpo.cz/akce/gaudeamus-2027/",
+    "status": 200,
+    "finalUrl": "https://pvaexpo.cz/akce/gaudeamus-2027/",
+    "title": "GAUDEAMUS 2027 | PVA EXPO",
+    "checkedAt": "2026-12-31T07:15:16.353Z",
+    "verification": "verified"
+  },
+  {
+    "key": "poke",
+    "url": "https://www.oc-sestka.cz/blog/detail/poketour-se-vraci-na-sestku/",
+    "status": 200,
+    "finalUrl": "https://www.oc-sestka.cz/blog/detail/poketour-se-vraci-na-sestku/",
+    "title": " ",
+    "checkedAt": "2026-12-31T07:15:16.248Z",
+    "verification": "verified"
+  },
+  {
+    "key": "terra",
+    "url": "https://www.terrabazar.cz/",
+    "status": 200,
+    "finalUrl": "https://www.terrabazar.cz/",
+    "title": "TERRABAZAR - TERRABAZAR",
+    "checkedAt": "2026-12-31T07:15:17.951Z",
+    "verification": "verified"
+  },
+  {
+    "key": "masopust",
+    "url": "https://www.nzm.cz/aktualne-v-muzeu/akce/letenske-prase-a-letensky-masopust3",
+    "status": 200,
+    "finalUrl": "https://www.nzm.cz/aktualne-v-muzeu/akce/letenske-prase-a-letensky-masopust3",
+    "title": "Letenské prase a Letenský masopust - Národní zemědělské muzeum, s. p. o.",
+    "checkedAt": "2026-12-31T07:15:16.410Z",
+    "verification": "verified"
+  },
+  {
+    "key": "hermanak",
+    "url": "https://prague.eu/cs/akce/farmarsky-trh-hermanak/",
+    "status": 200,
+    "finalUrl": "https://prague.eu/cs/akce/farmarsky-trh-hermanak/",
+    "title": "Farmářský trh Heřmaňák | Prague City Tourism",
+    "checkedAt": "2026-12-31T07:15:16.245Z",
+    "verification": "verified"
+  },
+  {
+    "key": "luxury",
+    "url": "https://goout.net/cs/charitativni-bazar-luxury-bags-x-nfvk/szuiuqy/",
+    "status": 200,
+    "finalUrl": "https://goout.net/cs/charitativni-bazar-luxury-bags-x-nfvk/szuiuqy/",
+    "title": "Charitativní bazar Luxury Bags x NFVK - Vstupenky na přednášky, workshopy, konference, út 26. 1. 2027 19:00 ve městě Praha - GoOut",
+    "checkedAt": "2026-12-31T07:15:16.246Z",
+    "verification": "verified"
+  },
+  {
+    "key": "collectors",
+    "url": "https://www.sberatel-ksk.cz/akce.php",
+    "error": "fetch failed",
+    "verification": "unverified",
+    "note": "Source not verified: expired TLS certificate"
+  },
+  {
+    "key": "cats",
+    "url": "https://pvaexpo.cz/akce/mezinarodni-vystava-kocek-2027/",
+    "status": 200,
+    "finalUrl": "https://pvaexpo.cz/akce/mezinarodni-vystava-kocek-2027/",
+    "title": "Mezinárodní výstava koček 2027 | PVA EXPO",
+    "checkedAt": "2026-12-31T07:15:16.385Z",
+    "verification": "verified"
+  },
+  {
+    "key": "pilates-brno",
+    "url": "https://www.threads.com/@pilates.by.naty/post/DhlELcokSYo",
+    "status": 200,
+    "finalUrl": "https://www.threads.com/@pilates.by.naty/post/DhlELcokSYo",
+    "title": "Хто зі мною на перший пілатес у 2027 році? 😁\n\nВже цієї неділі зустрічаємося в Брно на занятті українською зі спеціальним обладнанням Arc Barrel.\nМаю ще 3 вільні місця на 13:30. Ідеально, навіть якщо ви ніколи раніше не займалися пілатесом!\n350 Kč / 60 хв | 📍 Královo Pole",
+    "checkedAt": "2026-12-31T07:15:17.267Z",
+    "verification": "verified"
+  },
+  {
+    "key": "dogs",
+    "url": "https://www.bvv.cz/vystavy-psu/brnenska-narodni-vystava-psu",
+    "status": 200,
+    "finalUrl": "https://www.bvv.cz/vystavy-psu/brnenska-narodni-vystava-psu",
+    "title": "Brněnská národní výstava psů | BVV CZ",
+    "checkedAt": "2026-12-31T07:15:16.538Z",
+    "verification": "verified"
+  },
+  {
+    "key": "stamps",
+    "url": "https://www.filabrno.net/zpravodaje/Zpravod_104_2026.pdf",
+    "status": 200,
+    "finalUrl": "https://www.filabrno.net/zpravodaje/Zpravod_104_2026.pdf",
+    "checkedAt": "2026-12-31T07:15:17.061Z",
+    "verification": "verified",
+    "contentEvidence": "PDF extracted with PDFKit; page 11 calendar rendered and visually checked: January 9 exchange, January 30 club auction; old 2026 tariff not used as current price."
+  },
+  {
+    "key": "swap",
+    "url": "https://luma.com/brnoera-cxr3",
+    "status": 200,
+    "finalUrl": "https://luma.com/brnoera-cxr3",
+    "title": "brno era: saturday swap · Luma",
+    "checkedAt": "2026-12-31T07:15:16.612Z",
+    "verification": "verified"
+  },
+  {
+    "key": "jost",
+    "url": "https://www.brno-stred.cz/kalendar-akci/vanoce-brno-2026-na-moravskem-namesti-u-josta~cal32013",
+    "status": 200,
+    "finalUrl": "https://www.brno-stred.cz/kalendar-akci/vanoce-brno-2026-na-moravskem-namesti-u-josta~cal32013",
+    "title": "Vánoce Brno 2026 na Moravském náměstí u Jošta : Brno-střed",
+    "checkedAt": "2026-12-31T07:15:16.884Z",
+    "verification": "verified"
+  },
+  {
+    "key": "quest1",
+    "url": "https://www.citykey.quest/ru/quests/bratislava/volshebnoe-rozhdestvo-v-bratislave-2025/",
+    "status": 200,
+    "finalUrl": "https://www.citykey.quest/ru/quests/bratislava/volshebnoe-rozhdestvo-v-bratislave-2025/",
+    "title": "Рождество в Братиславе - CityKey Quest",
+    "checkedAt": "2026-12-31T07:15:16.922Z",
+    "verification": "verified"
+  },
+  {
+    "key": "quest2",
+    "url": "https://www.citykey.quest/ru/quests/bratislava/christmas-magic-quest-bratislava-2026/",
+    "status": 200,
+    "finalUrl": "https://www.citykey.quest/ru/quests/bratislava/christmas-magic-quest-bratislava-2026/",
+    "title": "Рецепт Рождественского волшебства - CityKey Quest",
+    "checkedAt": "2026-12-31T07:15:16.913Z",
+    "verification": "verified"
+  },
+  {
+    "key": "pilates",
+    "url": "https://www.poseidonsports.sk/uk/pilates-ukrainskoiu/",
+    "status": 200,
+    "finalUrl": "https://www.poseidonsports.sk/uk/pilates-ukrainskoiu/",
+    "title": "Пілатес українською в Братиславі | Poseidon Sports",
+    "checkedAt": "2026-12-31T07:15:16.512Z",
+    "verification": "verified"
+  },
+  {
+    "key": "artizo",
+    "url": "https://artizo.sk/ua/tvorive-dielne-bratislava",
+    "status": 200,
+    "finalUrl": "https://artizo.sk/ua/tvorive-dielne-bratislava",
+    "title": "Творчі майстер-класи в Братиславі – дорослі | ARTIZO",
+    "checkedAt": "2026-12-31T07:15:16.568Z",
+    "verification": "verified"
+  },
+  {
+    "key": "artizokids",
+    "url": "https://artizokids.sk/ua/tvorive-dielne-pre-deti",
+    "status": 200,
+    "finalUrl": "https://artizokids.sk/ua/tvorive-dielne-pre-deti",
+    "title": "Дитячі майстер-класи у Братиславі | ARTIZO Kids",
+    "checkedAt": "2026-12-31T07:15:16.589Z",
+    "verification": "verified"
+  },
+  {
+    "key": "standup",
+    "url": "https://fienta.com/pl/225520",
+    "status": 200,
+    "finalUrl": "https://fienta.com/pl/225520",
+    "title": "ОТКРЫТЫЙ МИКРОФОН 2 января - Bilety | Fienta",
+    "checkedAt": "2026-12-31T07:15:16.706Z",
+    "verification": "verified"
+  },
+  {
+    "key": "alice",
+    "url": "https://fienta.com/uk/221254",
+    "status": 200,
+    "finalUrl": "https://fienta.com/uk/221254",
+    "title": "АЛІСА НА КОРПОРАТИВІ - різдвяна редакція - Квитки | Fienta",
+    "checkedAt": "2026-12-31T07:15:16.676Z",
+    "verification": "verified"
+  },
+  {
+    "key": "carols",
+    "url": "https://podii.naszwybir.pl/polsko-ukrayinske-kolyaduvannya-u-varshavi/",
+    "status": 200,
+    "finalUrl": "https://podii.naszwybir.pl/polsko-ukrayinske-kolyaduvannya-u-varshavi/",
+    "title": "Польсько-українське колядування у Варшаві",
+    "checkedAt": "2026-12-31T07:15:17.064Z",
+    "verification": "verified"
+  },
+  {
+    "key": "avengers",
+    "url": "https://naseans.pl/movie/avengers-doomsday?day=2027-01-03&lang=dubbing+UK",
+    "status": 200,
+    "finalUrl": "https://naseans.pl/movie/avengers-doomsday?day=2027-01-03&lang=dubbing+UK",
+    "title": "Avengers: Doomsday — repertuar i seanse, także w ScreenX",
+    "checkedAt": "2026-12-31T07:15:16.675Z",
+    "verification": "verified",
+    "contentEvidence": "Selected Jan 3 visible timetable checked; eight Warsaw Ukrainian-dubbed screenings. JSON-LD elsewhere lists other dates and was not used for this schedule."
+  },
+  {
+    "key": "minds",
+    "url": "https://potalonu.com/events/628540f1-2aea-45c7-b25a-97b66b230a41",
+    "status": 200,
+    "finalUrl": "https://potalonu.com/events/628540f1-2aea-45c7-b25a-97b66b230a41",
+    "title": "НИЗКИЕ УМЫ Паша Кривец и Идрак 11 января",
+    "checkedAt": "2026-12-31T07:15:16.913Z",
+    "verification": "verified"
+  },
+  {
+    "key": "brunch",
+    "url": "https://www.renew-polska.pl/wydarzenia/",
+    "status": 200,
+    "finalUrl": "https://www.renew-polska.pl/wydarzenia/",
+    "title": "Wydarzenia - Renew Polska",
+    "checkedAt": "2026-12-31T07:15:16.674Z",
+    "verification": "verified"
+  }
+]

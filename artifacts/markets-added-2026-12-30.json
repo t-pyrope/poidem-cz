@@ -1,0 +1,509 @@
+{
+  "added": [
+    {
+      "key": "andel",
+      "id": "fa166fbc-62e2-413c-85bb-87484ce68a33",
+      "slug": "L9fiAsCB",
+      "city": "prague",
+      "date": "2026-12-30 08:00",
+      "title": "Рождественский рынок Anděl",
+      "url": "https://poidem.cz/events/L9fiAsCB"
+    },
+    {
+      "key": "andel",
+      "id": "42ca074e-6c3e-45ca-8c7c-d5e1124d20f2",
+      "slug": "xyvRbALx",
+      "city": "prague",
+      "date": "2026-12-31 08:00",
+      "title": "Рождественский рынок Anděl",
+      "url": "https://poidem.cz/events/xyvRbALx"
+    },
+    {
+      "key": "oldtown",
+      "id": "2417a4c9-dac8-4754-82d1-c1ee574dae4d",
+      "slug": "BI5_YCEH",
+      "city": "prague",
+      "date": "2026-12-30 10:00",
+      "title": "Рождественская ярмарка на Староместской площади",
+      "url": "https://poidem.cz/events/BI5_YCEH"
+    },
+    {
+      "key": "oldtown",
+      "id": "3d1d7c5f-0e5d-445d-8cc5-a32c7ccf4a62",
+      "slug": "2Zqd-X9f",
+      "city": "prague",
+      "date": "2026-12-31 10:00",
+      "title": "Рождественская ярмарка на Староместской площади",
+      "url": "https://poidem.cz/events/2Zqd-X9f"
+    },
+    {
+      "key": "oldtown",
+      "id": "b32c691b-4c52-4dfa-813e-f30e5a95a9cc",
+      "slug": "2PKTcWpo",
+      "city": "prague",
+      "date": "2027-01-01 10:00",
+      "title": "Рождественская ярмарка на Староместской площади",
+      "url": "https://poidem.cz/events/2PKTcWpo"
+    },
+    {
+      "key": "oldtown",
+      "id": "87f99794-706f-40fc-91e9-7dda0c6db7eb",
+      "slug": "gHixvI9i",
+      "city": "prague",
+      "date": "2027-01-02 10:00",
+      "title": "Рождественская ярмарка на Староместской площади",
+      "url": "https://poidem.cz/events/gHixvI9i"
+    },
+    {
+      "key": "oldtown",
+      "id": "ab7c649a-fb46-47ad-a276-0db7e5d885d3",
+      "slug": "QM6pa-K_",
+      "city": "prague",
+      "date": "2027-01-03 10:00",
+      "title": "Рождественская ярмарка на Староместской площади",
+      "url": "https://poidem.cz/events/QM6pa-K_"
+    },
+    {
+      "key": "oldtown",
+      "id": "19b36f6d-26a9-48c0-aa0d-8031dfef3fd6",
+      "slug": "0G1PXRAb",
+      "city": "prague",
+      "date": "2027-01-04 10:00",
+      "title": "Рождественская ярмарка на Староместской площади",
+      "url": "https://poidem.cz/events/0G1PXRAb"
+    },
+    {
+      "key": "oldtown",
+      "id": "7cd56d0e-421a-4093-a62b-5b7187730de8",
+      "slug": "wARE6zIJ",
+      "city": "prague",
+      "date": "2027-01-05 10:00",
+      "title": "Рождественская ярмарка на Староместской площади",
+      "url": "https://poidem.cz/events/wARE6zIJ"
+    },
+    {
+      "key": "oldtown",
+      "id": "5ded65cd-2254-4c91-a284-8b6f00dec1c4",
+      "slug": "xCckuUIg",
+      "city": "prague",
+      "date": "2027-01-06 10:00",
+      "title": "Рождественская ярмарка на Староместской площади",
+      "url": "https://poidem.cz/events/xCckuUIg"
+    },
+    {
+      "key": "wenceslas",
+      "id": "8b130e1b-c271-4412-a3c1-3638a05460d6",
+      "slug": "hvJcTY-Z",
+      "city": "prague",
+      "date": "2026-12-30 10:00",
+      "title": "Рождественская ярмарка на Вацлавской площади",
+      "url": "https://poidem.cz/events/hvJcTY-Z"
+    },
+    {
+      "key": "wenceslas",
+      "id": "92b088ef-f16f-49e1-84fd-fac0d6473f97",
+      "slug": "gO5skRvH",
+      "city": "prague",
+      "date": "2026-12-31 10:00",
+      "title": "Рождественская ярмарка на Вацлавской площади",
+      "url": "https://poidem.cz/events/gO5skRvH"
+    },
+    {
+      "key": "wenceslas",
+      "id": "83b8612d-6ca3-451d-92d8-8d894db824f6",
+      "slug": "6I3MFI57",
+      "city": "prague",
+      "date": "2027-01-01 10:00",
+      "title": "Рождественская ярмарка на Вацлавской площади",
+      "url": "https://poidem.cz/events/6I3MFI57"
+    },
+    {
+      "key": "wenceslas",
+      "id": "844196ff-7756-496b-81cd-71fab83183db",
+      "slug": "shOqmxiJ",
+      "city": "prague",
+      "date": "2027-01-02 10:00",
+      "title": "Рождественская ярмарка на Вацлавской площади",
+      "url": "https://poidem.cz/events/shOqmxiJ"
+    },
+    {
+      "key": "wenceslas",
+      "id": "0f943f31-15d8-4765-ab5e-78c7658d2d33",
+      "slug": "dFwJZoQd",
+      "city": "prague",
+      "date": "2027-01-03 10:00",
+      "title": "Рождественская ярмарка на Вацлавской площади",
+      "url": "https://poidem.cz/events/dFwJZoQd"
+    },
+    {
+      "key": "wenceslas",
+      "id": "c1dd146a-7c75-481e-919a-2f2aff26161e",
+      "slug": "Tl8y-wKq",
+      "city": "prague",
+      "date": "2027-01-04 10:00",
+      "title": "Рождественская ярмарка на Вацлавской площади",
+      "url": "https://poidem.cz/events/Tl8y-wKq"
+    },
+    {
+      "key": "wenceslas",
+      "id": "bc0ddee4-280a-4714-9ae6-d82d9142443e",
+      "slug": "qyGhkTA0",
+      "city": "prague",
+      "date": "2027-01-05 10:00",
+      "title": "Рождественская ярмарка на Вацлавской площади",
+      "url": "https://poidem.cz/events/qyGhkTA0"
+    },
+    {
+      "key": "wenceslas",
+      "id": "1593d194-554c-4f41-b4a5-ff336ae3d7d4",
+      "slug": "-24zFfWa",
+      "city": "prague",
+      "date": "2027-01-06 10:00",
+      "title": "Рождественская ярмарка на Вацлавской площади",
+      "url": "https://poidem.cz/events/-24zFfWa"
+    },
+    {
+      "key": "vecernicek",
+      "id": "61f81640-93b4-4f9e-8df4-355665112565",
+      "slug": "C02P_CHm",
+      "city": "prague",
+      "date": "2026-12-30 11:00",
+      "title": "Рождество с героями Večerníček на Марианской площади",
+      "url": "https://poidem.cz/events/C02P_CHm"
+    },
+    {
+      "key": "vecernicek",
+      "id": "e0a6a9f1-e52e-43c7-9bc2-c0cbeff9c2ca",
+      "slug": "oY7jLfnn",
+      "city": "prague",
+      "date": "2026-12-31 11:00",
+      "title": "Рождество с героями Večerníček на Марианской площади",
+      "url": "https://poidem.cz/events/oY7jLfnn"
+    },
+    {
+      "key": "vecernicek",
+      "id": "3a47db13-88ac-4172-8197-809bf2d8497e",
+      "slug": "Nx6sucdF",
+      "city": "prague",
+      "date": "2027-01-01 11:00",
+      "title": "Рождество с героями Večerníček на Марианской площади",
+      "url": "https://poidem.cz/events/Nx6sucdF"
+    },
+    {
+      "key": "vecernicek",
+      "id": "20fcccde-b4d9-42cd-aeb0-abfa3a54ee63",
+      "slug": "j_ecKYSI",
+      "city": "prague",
+      "date": "2027-01-02 11:00",
+      "title": "Рождество с героями Večerníček на Марианской площади",
+      "url": "https://poidem.cz/events/j_ecKYSI"
+    },
+    {
+      "key": "vecernicek",
+      "id": "6b372c54-a26c-4ae1-bca2-024684dd46a9",
+      "slug": "v3_OjPlN",
+      "city": "prague",
+      "date": "2027-01-03 11:00",
+      "title": "Рождество с героями Večerníček на Марианской площади",
+      "url": "https://poidem.cz/events/v3_OjPlN"
+    },
+    {
+      "key": "vecernicek",
+      "id": "bfaf0e17-be6d-4e2f-a946-58943d353c38",
+      "slug": "gXokTCuA",
+      "city": "prague",
+      "date": "2027-01-04 11:00",
+      "title": "Рождество с героями Večerníček на Марианской площади",
+      "url": "https://poidem.cz/events/gXokTCuA"
+    },
+    {
+      "key": "vecernicek",
+      "id": "45eb7407-86d1-4694-90b2-7e448bcab3fd",
+      "slug": "2QLR0Izs",
+      "city": "prague",
+      "date": "2027-01-05 11:00",
+      "title": "Рождество с героями Večerníček на Марианской площади",
+      "url": "https://poidem.cz/events/2QLR0Izs"
+    },
+    {
+      "key": "vecernicek",
+      "id": "f771d6a0-d5b8-4054-a1ca-e106500b5e31",
+      "slug": "tNz1xti5",
+      "city": "prague",
+      "date": "2027-01-06 11:00",
+      "title": "Рождество с героями Večerníček на Марианской площади",
+      "url": "https://poidem.cz/events/tNz1xti5"
+    },
+    {
+      "key": "quest",
+      "id": "583f80d9-1bab-486f-a160-b2b2ef827828",
+      "slug": "HZQzByCJ",
+      "city": "prague",
+      "date": "2027-01-09 12:00",
+      "title": "Послерождественский обмен вещами в QUEST!",
+      "url": "https://poidem.cz/events/HZQzByCJ"
+    },
+    {
+      "key": "plecharna",
+      "id": "70d710ad-a9c6-424a-b859-d9f8b9bf2873",
+      "slug": "IwEQxEaY",
+      "city": "prague",
+      "date": "2027-01-10 10:00",
+      "title": "Новогодний обмен вещами и барахолка в Plechárna",
+      "url": "https://poidem.cz/events/IwEQxEaY"
+    },
+    {
+      "key": "hermanak",
+      "id": "9cea5303-9348-4fe2-abe4-839a2161bd32",
+      "slug": "HX-6GSuT",
+      "city": "prague",
+      "date": "2027-01-16 09:00",
+      "title": "Фермерская ярмарка Heřmaňák",
+      "url": "https://poidem.cz/events/HX-6GSuT"
+    },
+    {
+      "key": "vinyl",
+      "id": "b1177a6d-1c12-4e83-8d09-9c197fffc331",
+      "slug": "zJRVY80f",
+      "city": "prague",
+      "date": "2027-01-16 10:00",
+      "title": "Ярмарка виниловых пластинок и CD",
+      "url": "https://poidem.cz/events/zJRVY80f"
+    },
+    {
+      "key": "libre",
+      "id": "a932f5c6-df0c-43b8-a898-732dc31e0d21",
+      "slug": "LH1T85DN",
+      "city": "prague",
+      "date": "2027-01-19 00:00",
+      "title": "Обмен ненужными рождественскими подарками в LIBRE",
+      "url": "https://poidem.cz/events/LH1T85DN"
+    },
+    {
+      "key": "libre",
+      "id": "0dcb478a-2029-4892-a4d6-60ad47b6b0f2",
+      "slug": "xmpMu-0h",
+      "city": "prague",
+      "date": "2027-01-20 00:00",
+      "title": "Обмен ненужными рождественскими подарками в LIBRE",
+      "url": "https://poidem.cz/events/xmpMu-0h"
+    },
+    {
+      "key": "libre",
+      "id": "631ab3d3-d600-40bc-8a1e-03cb8f2cb688",
+      "slug": "qWiBuGrq",
+      "city": "prague",
+      "date": "2027-01-21 00:00",
+      "title": "Обмен ненужными рождественскими подарками в LIBRE",
+      "url": "https://poidem.cz/events/qWiBuGrq"
+    },
+    {
+      "key": "libre",
+      "id": "fa69e30d-fec8-4c8c-8799-e21e018e9b13",
+      "slug": "_SCfk4en",
+      "city": "prague",
+      "date": "2027-01-22 00:00",
+      "title": "Обмен ненужными рождественскими подарками в LIBRE",
+      "url": "https://poidem.cz/events/_SCfk4en"
+    },
+    {
+      "key": "libre",
+      "id": "4784d128-0cf3-46be-9847-a7e4eeceb968",
+      "slug": "A_UF6DdS",
+      "city": "prague",
+      "date": "2027-01-23 00:00",
+      "title": "Обмен ненужными рождественскими подарками в LIBRE",
+      "url": "https://poidem.cz/events/A_UF6DdS"
+    },
+    {
+      "key": "aquarium",
+      "id": "37efc7fc-be2f-4347-a9a3-5707d45acfdf",
+      "slug": "z9W_69A1",
+      "city": "prague",
+      "date": "2027-01-23 09:00",
+      "title": "Ярмарка аквариумистики Burza rybiček",
+      "url": "https://poidem.cz/events/z9W_69A1"
+    },
+    {
+      "key": "charity",
+      "id": "b3ea208f-5603-4d13-84ed-dab45ea94fce",
+      "slug": "OUw28Nfh",
+      "city": "prague",
+      "date": "2027-01-23 10:00",
+      "title": "Благотворительная ярмарка Trh pro dobrou věc",
+      "url": "https://poidem.cz/events/OUw28Nfh"
+    },
+    {
+      "key": "charity",
+      "id": "8587f50b-cf1c-421b-9866-8e622c463092",
+      "slug": "wjfuKsZF",
+      "city": "prague",
+      "date": "2027-01-24 10:00",
+      "title": "Благотворительная ярмарка Trh pro dobrou věc",
+      "url": "https://poidem.cz/events/wjfuKsZF"
+    },
+    {
+      "key": "charity",
+      "id": "cde358be-6a81-4322-927f-977daf09dee4",
+      "slug": "I6mPOwTu",
+      "city": "prague",
+      "date": "2027-01-25 10:00",
+      "title": "Благотворительная ярмарка Trh pro dobrou věc",
+      "url": "https://poidem.cz/events/I6mPOwTu"
+    },
+    {
+      "key": "elektry",
+      "id": "dfb3769a-c086-4539-9ed1-c3f8aa5f8ba6",
+      "slug": "L0bSIox2",
+      "city": "prague",
+      "date": "2027-01-02 06:00",
+      "title": "Блошиный рынок U Elektry",
+      "url": "https://poidem.cz/events/L0bSIox2"
+    },
+    {
+      "key": "elektry",
+      "id": "d50bfd8c-96df-4ac0-a0e2-9ddcf8385504",
+      "slug": "IMiKrjMq",
+      "city": "prague",
+      "date": "2027-01-03 06:00",
+      "title": "Блошиный рынок U Elektry",
+      "url": "https://poidem.cz/events/IMiKrjMq"
+    },
+    {
+      "key": "elektry",
+      "id": "5dc2e36b-14e7-4ca6-b8ca-c6a9a9f02576",
+      "slug": "E4sNF0bh",
+      "city": "prague",
+      "date": "2027-01-09 06:00",
+      "title": "Блошиный рынок U Elektry",
+      "url": "https://poidem.cz/events/E4sNF0bh"
+    },
+    {
+      "key": "elektry",
+      "id": "4d37d8f3-d736-4064-8a47-1b1bef8bbd79",
+      "slug": "9UybV0Ol",
+      "city": "prague",
+      "date": "2027-01-10 06:00",
+      "title": "Блошиный рынок U Elektry",
+      "url": "https://poidem.cz/events/9UybV0Ol"
+    },
+    {
+      "key": "elektry",
+      "id": "c356fb87-af39-49ae-b112-680e2b5ea6ba",
+      "slug": "HEKG7xV1",
+      "city": "prague",
+      "date": "2027-01-16 06:00",
+      "title": "Блошиный рынок U Elektry",
+      "url": "https://poidem.cz/events/HEKG7xV1"
+    },
+    {
+      "key": "elektry",
+      "id": "2393b38b-1029-43a6-86b9-210e5c154f56",
+      "slug": "vQGGPd_v",
+      "city": "prague",
+      "date": "2027-01-17 06:00",
+      "title": "Блошиный рынок U Elektry",
+      "url": "https://poidem.cz/events/vQGGPd_v"
+    },
+    {
+      "key": "elektry",
+      "id": "12d947c7-a53a-4b54-b014-e05f2d08634f",
+      "slug": "wv_zjZ8c",
+      "city": "prague",
+      "date": "2027-01-23 06:00",
+      "title": "Блошиный рынок U Elektry",
+      "url": "https://poidem.cz/events/wv_zjZ8c"
+    },
+    {
+      "key": "elektry",
+      "id": "8abbcea1-d510-4d90-859e-79fa7c1520c5",
+      "slug": "i0T_pjoI",
+      "city": "prague",
+      "date": "2027-01-24 06:00",
+      "title": "Блошиный рынок U Elektry",
+      "url": "https://poidem.cz/events/i0T_pjoI"
+    },
+    {
+      "key": "elektry",
+      "id": "63e22fd4-95ea-4c77-b3c1-44b6f0b48b86",
+      "slug": "vLji5yVQ",
+      "city": "prague",
+      "date": "2027-01-30 06:00",
+      "title": "Блошиный рынок U Elektry",
+      "url": "https://poidem.cz/events/vLji5yVQ"
+    },
+    {
+      "key": "elektry",
+      "id": "04ece527-17b4-42e4-8c14-d023be1baba3",
+      "slug": "qBojha41",
+      "city": "prague",
+      "date": "2027-01-31 06:00",
+      "title": "Блошиный рынок U Elektry",
+      "url": "https://poidem.cz/events/qBojha41"
+    },
+    {
+      "key": "expo",
+      "id": "2b6b50da-9893-43d3-9a1d-89f28198dd40",
+      "slug": "ByEIw0Zi",
+      "city": "prague",
+      "date": "2027-01-30 10:00",
+      "title": "Свадебная ярмарка SVATEBNÍ EXPO",
+      "url": "https://poidem.cz/events/ByEIw0Zi"
+    },
+    {
+      "key": "zelny",
+      "id": "85802327-729c-4cb9-9d05-8d388bba083b",
+      "slug": "P5vYj7F4",
+      "city": "brno",
+      "date": "2026-12-30 00:00",
+      "title": "Рождественская ярмарка Zelný trh в Брно",
+      "url": "https://poidem.cz/events/P5vYj7F4"
+    },
+    {
+      "key": "zelny",
+      "id": "729c7eae-b448-4600-bb3f-8d1e95cde163",
+      "slug": "xf0QqNRF",
+      "city": "brno",
+      "date": "2026-12-31 00:00",
+      "title": "Рождественская ярмарка Zelný trh в Брно",
+      "url": "https://poidem.cz/events/xf0QqNRF"
+    },
+    {
+      "key": "medlanky",
+      "id": "c0384775-da4d-45d7-a883-201a0283afd1",
+      "slug": "ojYfJmGc",
+      "city": "brno",
+      "date": "2027-01-09 09:00",
+      "title": "Фермерская ярмарка Medlánky в Брно",
+      "url": "https://poidem.cz/events/ojYfJmGc"
+    },
+    {
+      "key": "fauna",
+      "id": "7279744d-674b-4b90-bf7a-9c3b20f66db7",
+      "slug": "rQztYcfE",
+      "city": "brno",
+      "date": "2027-01-10 09:00",
+      "title": "Террариумная и аквариумная ярмарка Fauna Hobby Brno",
+      "url": "https://poidem.cz/events/rQztYcfE"
+    },
+    {
+      "key": "brno-wedding",
+      "id": "415d9e31-75c6-4efd-bd7d-5a8a42e51a45",
+      "slug": "hjF5ylJ8",
+      "city": "brno",
+      "date": "2027-01-15 15:00",
+      "title": "Свадебный фестиваль в Брно",
+      "url": "https://poidem.cz/events/hjF5ylJ8"
+    },
+    {
+      "key": "brno-wedding",
+      "id": "5d045ec0-e3b2-4314-98cc-94b46bfbeeea",
+      "slug": "aGZYBL2c",
+      "city": "brno",
+      "date": "2027-01-16 10:00",
+      "title": "Свадебный фестиваль в Брно",
+      "url": "https://poidem.cz/events/aGZYBL2c"
+    }
+  ],
+  "skipped": []
+}

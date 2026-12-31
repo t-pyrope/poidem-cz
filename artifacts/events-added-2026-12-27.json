@@ -1,0 +1,771 @@
+{
+  "added": [
+    {
+      "id": "8c60bc60-443e-41a5-a909-c4179a53038c",
+      "slug": "0g_32K6b",
+      "title": "Концерт Квітославы Гіги и Степана Гіги-младшего",
+      "city": "prague",
+      "date": "2027-01-16 20:00",
+      "address": "Na Maninách 32a",
+      "url": "https://poidem.cz/events/0g_32K6b"
+    },
+    {
+      "id": "2c6db127-5f3d-48e4-9fb2-2c32d8f1ffc1",
+      "slug": "_ePWzVcv",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-27 12:40",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/_ePWzVcv"
+    },
+    {
+      "id": "0bc829bc-5249-405f-81be-b19cf1041d47",
+      "slug": "1_FKreXb",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2026-12-27 14:20",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/1_FKreXb"
+    },
+    {
+      "id": "a8898a9c-5080-4d27-ac05-261996e6b016",
+      "slug": "PEb2ujDx",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-27 15:50",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/PEb2ujDx"
+    },
+    {
+      "id": "7fa1aeb9-7aad-471e-9d8b-f9c3c254a184",
+      "slug": "Gmoe6dqS",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2026-12-27 17:00",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/Gmoe6dqS"
+    },
+    {
+      "id": "63ed7332-fcce-4173-963d-5c059d4650a4",
+      "slug": "vYtHWqIf",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2026-12-27 19:30",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/vYtHWqIf"
+    },
+    {
+      "id": "4db629dc-f3f6-4343-8a1a-014993587ca9",
+      "slug": "ImL0cTDo",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-27 21:30",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/ImL0cTDo"
+    },
+    {
+      "id": "46f14ca1-c62b-4837-b6c3-fb82c833e119",
+      "slug": "NiMQPQuK",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2026-12-27 22:00",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/NiMQPQuK"
+    },
+    {
+      "id": "1774fb7c-da31-4ce0-9bed-02edf9dfd4d9",
+      "slug": "ZKmyVGJz",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-28 12:40",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/ZKmyVGJz"
+    },
+    {
+      "id": "e0dc2699-36b7-496f-8f00-6a98ca9b0035",
+      "slug": "LY1c1rCZ",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2026-12-28 14:20",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/LY1c1rCZ"
+    },
+    {
+      "id": "35365de5-c41d-4b5a-b227-b3e231af5d3a",
+      "slug": "JtetJhDs",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-28 15:50",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/JtetJhDs"
+    },
+    {
+      "id": "a9ffed34-2a3a-40a2-b642-1a18a7e96a60",
+      "slug": "eye0PTZi",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2026-12-28 17:00",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/eye0PTZi"
+    },
+    {
+      "id": "bafc9497-4e4e-4339-a24c-ed2efa8a05b2",
+      "slug": "lrvs_VCC",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2026-12-28 19:30",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/lrvs_VCC"
+    },
+    {
+      "id": "5bc206b3-7864-4325-9ba5-c343b35c134d",
+      "slug": "GjxcOli4",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-28 22:00",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/GjxcOli4"
+    },
+    {
+      "id": "9bedae93-c6b1-4a19-a71b-17995c3d8309",
+      "slug": "eMZBhMwO",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-29 12:40",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/eMZBhMwO"
+    },
+    {
+      "id": "14a054eb-5d05-4140-8e2f-91fae2896595",
+      "slug": "QmFmc_ZV",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2026-12-29 14:20",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/QmFmc_ZV"
+    },
+    {
+      "id": "bb9bb171-ed3a-4007-8b89-f14a9d558556",
+      "slug": "Skb9lGOX",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-29 15:50",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/Skb9lGOX"
+    },
+    {
+      "id": "191963d8-ae93-4198-b7e9-0703e2ef9ee0",
+      "slug": "UbmGbNGg",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2026-12-29 17:00",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/UbmGbNGg"
+    },
+    {
+      "id": "c81986fc-bcd4-408b-ac3e-57fc7b210cfc",
+      "slug": "xfzzyCxs",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2026-12-29 19:30",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/xfzzyCxs"
+    },
+    {
+      "id": "5052c6bb-f241-4a16-8227-d5cc2bb974a2",
+      "slug": "3zzKNhbC",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-29 22:00",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/3zzKNhbC"
+    },
+    {
+      "id": "82cebeae-edff-4ead-a835-788783bd970e",
+      "slug": "iGt7Xnxq",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-30 12:40",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/iGt7Xnxq"
+    },
+    {
+      "id": "2e0c66b0-9dd7-49dc-add6-17a5f75a6146",
+      "slug": "E7uWX2yy",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2026-12-30 14:20",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/E7uWX2yy"
+    },
+    {
+      "id": "a8d14c3f-ee99-4caa-85ce-dabd48fbbbed",
+      "slug": "NcWft5yX",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-30 15:50",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/NcWft5yX"
+    },
+    {
+      "id": "1c1138af-b37e-43d4-970f-f1a4f88eed25",
+      "slug": "4e4YyDt0",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2026-12-30 17:00",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/4e4YyDt0"
+    },
+    {
+      "id": "61d6dd50-32ae-4e50-8363-7ebb01d3aab5",
+      "slug": "rvX3GI1q",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2026-12-30 19:30",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/rvX3GI1q"
+    },
+    {
+      "id": "9c8b04c0-bc72-4147-95b8-1d6eb4e7c2db",
+      "slug": "_c157pdW",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-30 22:00",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/_c157pdW"
+    },
+    {
+      "id": "1b4fc915-735d-49b7-a688-d1ddd18348ec",
+      "slug": "stL5w94S",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-31 10:00",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/stL5w94S"
+    },
+    {
+      "id": "5f5e3bdd-035b-428c-9f9c-bf31f0dda472",
+      "slug": "oqvdKzpA",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-01 15:10",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/oqvdKzpA"
+    },
+    {
+      "id": "dabb3b99-e35e-4d69-bc5f-ac254a64e00b",
+      "slug": "BrtHsGkk",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2027-01-01 16:00",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/BrtHsGkk"
+    },
+    {
+      "id": "3ea1cd9f-8f2b-4785-9a6b-af4946106144",
+      "slug": "ImImk9Nk",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-01 20:50",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/ImImk9Nk"
+    },
+    {
+      "id": "a8b34610-b0c8-4275-a67b-afb6253e44a2",
+      "slug": "GD2QwGQI",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-02 12:40",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/GD2QwGQI"
+    },
+    {
+      "id": "a0628d68-bbfe-4cce-ae86-b6a3039a0f32",
+      "slug": "ZzxgOvG9",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-02 15:50",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/ZzxgOvG9"
+    },
+    {
+      "id": "ae17d47d-61d6-435e-bbc5-22cf86fab03e",
+      "slug": "JnY9mrgU",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2027-01-02 16:00",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/JnY9mrgU"
+    },
+    {
+      "id": "0057be07-dc97-4573-aa92-6080f3c22af4",
+      "slug": "nNf78vHg",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-02 21:30",
+      "address": "Plzeňská 8",
+      "url": "https://poidem.cz/events/nNf78vHg"
+    },
+    {
+      "id": "a884831f-d05b-4f7d-9b35-29eb36c00330",
+      "slug": "1wcZT2Jv",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-27 14:20",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/1wcZT2Jv"
+    },
+    {
+      "id": "89f334f2-c373-4a1f-97d8-f05ce28670f0",
+      "slug": "12ERTFDq",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2026-12-27 15:50",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/12ERTFDq"
+    },
+    {
+      "id": "98bb7b80-a484-44ec-8064-7c393ff60502",
+      "slug": "Bjp6qDCG",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2026-12-27 17:30",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/Bjp6qDCG"
+    },
+    {
+      "id": "8f701aa0-5d89-4f36-b120-8fd0f712547c",
+      "slug": "CtvEFYfc",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-27 17:30",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/CtvEFYfc"
+    },
+    {
+      "id": "0ecd707c-2072-420b-b88e-2fcdb8fda4d9",
+      "slug": "I2GGfsMl",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-27 20:40",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/I2GGfsMl"
+    },
+    {
+      "id": "454c170b-87d5-4ae1-9a04-3700f3630fbc",
+      "slug": "Zq9jnFBg",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-28 14:20",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/Zq9jnFBg"
+    },
+    {
+      "id": "3c5eed4e-f1b2-4a22-b596-bd0d406f08b7",
+      "slug": "ivnZS9zs",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-28 17:30",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/ivnZS9zs"
+    },
+    {
+      "id": "9a86ef8f-d2bc-4c97-9d56-4bb49a619754",
+      "slug": "93XNU43f",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2026-12-28 17:30",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/93XNU43f"
+    },
+    {
+      "id": "4854f6da-4411-4df7-bc46-fc3183692847",
+      "slug": "shVMNCo6",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2026-12-28 19:30",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/shVMNCo6"
+    },
+    {
+      "id": "b7e84c7e-4a61-4261-91b1-ccd9766133bf",
+      "slug": "m8ceJhgj",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-28 20:40",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/m8ceJhgj"
+    },
+    {
+      "id": "ecea0deb-a906-45a2-91ba-aaa828c2833c",
+      "slug": "AEoJ4mCv",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-29 14:20",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/AEoJ4mCv"
+    },
+    {
+      "id": "1332470b-21c5-45b5-ad9e-faeef8ae09ac",
+      "slug": "t5Iweeo-",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-29 17:30",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/t5Iweeo-"
+    },
+    {
+      "id": "9205c313-dfd8-416f-aada-2ecf9c40c743",
+      "slug": "UYaUvmFV",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2026-12-29 17:30",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/UYaUvmFV"
+    },
+    {
+      "id": "9a5c2aa3-643f-4ebc-8c78-ba1ee27fe684",
+      "slug": "bq-MaJ8P",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2026-12-29 19:30",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/bq-MaJ8P"
+    },
+    {
+      "id": "9e6b4dd1-ae68-42a0-b61d-6e102640a8f9",
+      "slug": "mdaakiVO",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-29 20:40",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/mdaakiVO"
+    },
+    {
+      "id": "763db6e3-69fb-43b2-9cdc-7d17036ba9f2",
+      "slug": "DwYqV6E7",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-30 14:20",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/DwYqV6E7"
+    },
+    {
+      "id": "74681791-9b7a-4ae1-89b3-5366702385b1",
+      "slug": "FHNJMKBE",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-30 17:30",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/FHNJMKBE"
+    },
+    {
+      "id": "cad3d872-27c9-40da-9794-07ab1a6ee534",
+      "slug": "jTx6V3s2",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2026-12-30 17:30",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/jTx6V3s2"
+    },
+    {
+      "id": "ed1dd581-3943-4bb8-8deb-454a53b569b9",
+      "slug": "h5I8d3vX",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2026-12-30 19:30",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/h5I8d3vX"
+    },
+    {
+      "id": "0c7a8b02-e29f-4029-921a-5b37004740b6",
+      "slug": "Cc_jGKr9",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2026-12-30 20:40",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/Cc_jGKr9"
+    },
+    {
+      "id": "d69131d1-297f-49ff-8cbd-106cd94cb6a4",
+      "slug": "sp7s0eGL",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2026-12-31 14:20",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/sp7s0eGL"
+    },
+    {
+      "id": "05f7aafe-7e24-44d2-8326-7e80467a2bde",
+      "slug": "sOIExFCL",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-01 14:20",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/sOIExFCL"
+    },
+    {
+      "id": "a56e437f-92eb-4911-a73f-601ac192e261",
+      "slug": "AZ8OBvKD",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2027-01-01 17:30",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/AZ8OBvKD"
+    },
+    {
+      "id": "97c93465-9cff-4c35-8292-c1937b39aad6",
+      "slug": "7dQ1xErm",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-01 17:30",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/7dQ1xErm"
+    },
+    {
+      "id": "ebfdf24b-498f-4885-a3f1-c7e02d94c7f7",
+      "slug": "bqmc_NWG",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2027-01-01 20:10",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/bqmc_NWG"
+    },
+    {
+      "id": "5701dd50-5305-43d6-9ca9-dddbe31712b5",
+      "slug": "nh1XR3AL",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-02 14:20",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/nh1XR3AL"
+    },
+    {
+      "id": "15e29952-584e-4349-b3ec-ad36a994fe56",
+      "slug": "ngSvXI91",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2027-01-02 17:30",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/ngSvXI91"
+    },
+    {
+      "id": "55a7d57c-79c1-4a7e-943d-a94875054110",
+      "slug": "xhh-JBGi",
+      "title": "Мстители: Судный день",
+      "city": "prague",
+      "date": "2027-01-02 17:30",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/xhh-JBGi"
+    },
+    {
+      "id": "5061941b-4358-43b3-97db-d441d278e94b",
+      "slug": "3JfbcDFm",
+      "title": "Джуманджи: Большой побег",
+      "city": "prague",
+      "date": "2027-01-02 20:10",
+      "address": "Na Příkopě 22",
+      "url": "https://poidem.cz/events/3JfbcDFm"
+    },
+    {
+      "id": "0d4f98d1-cc6b-434f-91fa-8d8d275f6bef",
+      "slug": "p5JDcGKe",
+      "title": "Мстители: Судный день",
+      "city": "brno",
+      "date": "2026-12-27 20:10",
+      "address": "U Dálnice 777, Модржице",
+      "url": "https://poidem.cz/events/p5JDcGKe"
+    },
+    {
+      "id": "cde32260-a0f9-4887-99f2-7caceaf2a746",
+      "slug": "c5e7cpVd",
+      "title": "Мстители: Судный день",
+      "city": "brno",
+      "date": "2026-12-28 20:10",
+      "address": "U Dálnice 777, Модржице",
+      "url": "https://poidem.cz/events/c5e7cpVd"
+    },
+    {
+      "id": "d833e75b-9801-4a97-a572-813aa2ac469b",
+      "slug": "t-WNSckx",
+      "title": "Мстители: Судный день",
+      "city": "brno",
+      "date": "2026-12-29 20:10",
+      "address": "U Dálnice 777, Модржице",
+      "url": "https://poidem.cz/events/t-WNSckx"
+    },
+    {
+      "id": "e9345a8b-eb40-4591-937e-eb58385d77d1",
+      "slug": "rVslA8UR",
+      "title": "Мстители: Судный день",
+      "city": "brno",
+      "date": "2026-12-30 20:10",
+      "address": "U Dálnice 777, Модржице",
+      "url": "https://poidem.cz/events/rVslA8UR"
+    },
+    {
+      "id": "227eab97-9e21-462f-83ca-6bdbbdabe78a",
+      "slug": "UjYGZUbq",
+      "title": "Мстители: Судный день",
+      "city": "brno",
+      "date": "2026-12-31 10:40",
+      "address": "U Dálnice 777, Модржице",
+      "url": "https://poidem.cz/events/UjYGZUbq"
+    },
+    {
+      "id": "2376a596-90cf-4c86-92ad-a9c0eb7e1576",
+      "slug": "Zd7H1AUu",
+      "title": "Мстители: Судный день",
+      "city": "brno",
+      "date": "2027-01-01 20:10",
+      "address": "U Dálnice 777, Модржице",
+      "url": "https://poidem.cz/events/Zd7H1AUu"
+    },
+    {
+      "id": "025258b0-507d-4121-aa24-c780e49a54a8",
+      "slug": "SvvsW4dP",
+      "title": "Мстители: Судный день",
+      "city": "brno",
+      "date": "2027-01-02 20:10",
+      "address": "U Dálnice 777, Модржице",
+      "url": "https://poidem.cz/events/SvvsW4dP"
+    },
+    {
+      "id": "20261def-4023-4fb8-9de1-19ce570670c8",
+      "slug": "3_0vXbmz",
+      "title": "Мстители: Судный день",
+      "city": "brno",
+      "date": "2027-01-03 20:10",
+      "address": "U Dálnice 777, Модржице",
+      "url": "https://poidem.cz/events/3_0vXbmz"
+    },
+    {
+      "id": "4b7a33e8-7826-4337-8d4c-a402b2046388",
+      "slug": "B_sArLHI",
+      "title": "Мстители: Судный день",
+      "city": "brno",
+      "date": "2027-01-04 20:10",
+      "address": "U Dálnice 777, Модржице",
+      "url": "https://poidem.cz/events/B_sArLHI"
+    },
+    {
+      "id": "57418632-92ed-4894-8c03-9b8a4f40ceaa",
+      "slug": "qFQmRrsp",
+      "title": "Мстители: Судный день",
+      "city": "brno",
+      "date": "2027-01-05 20:10",
+      "address": "U Dálnice 777, Модржице",
+      "url": "https://poidem.cz/events/qFQmRrsp"
+    },
+    {
+      "id": "e99676a2-141d-45cd-b16a-b77ac01f5434",
+      "slug": "ugJg39fT",
+      "title": "Мстители: Судный день",
+      "city": "brno",
+      "date": "2027-01-06 20:10",
+      "address": "U Dálnice 777, Модржице",
+      "url": "https://poidem.cz/events/ugJg39fT"
+    },
+    {
+      "id": "7d390d45-ece8-48a0-a483-782bf57e94aa",
+      "slug": "W88KwFDY",
+      "title": "Поступление в средние школы и университеты Чехии",
+      "city": "brno",
+      "date": "2027-01-14 16:00",
+      "address": "Kounicova 271/13",
+      "url": "https://poidem.cz/events/W88KwFDY"
+    },
+    {
+      "id": "e9b88d8d-be17-4662-8084-d676d54e30b9",
+      "slug": "TCthGsE9",
+      "title": "Спектакль «Потяг до щастя»",
+      "city": "brno",
+      "date": "2027-01-23 18:30",
+      "address": "Křížová 95/20",
+      "url": "https://poidem.cz/events/TCthGsE9"
+    },
+    {
+      "id": "8d912a6d-3cbb-4b61-a793-d48f4ffe658c",
+      "slug": "pwJ5Mevj",
+      "title": "Малышкина ёлка",
+      "city": "bratislava",
+      "date": "2026-12-28 10:30",
+      "address": "Topoľčianska 3203/20",
+      "url": "https://poidem.cz/events/pwJ5Mevj"
+    },
+    {
+      "id": "585e977e-79b9-437d-b989-19c252038eb4",
+      "slug": "kPi2rLBv",
+      "title": "Кукольный спектакль «Морозко»",
+      "city": "bratislava",
+      "date": "2026-12-29 11:30",
+      "address": "Topoľčianska 3203/20",
+      "url": "https://poidem.cz/events/kPi2rLBv"
+    },
+    {
+      "id": "ce6fea26-8f92-4326-ab0a-a8ba4d841c5e",
+      "slug": "WcjIn8jP",
+      "title": "Стендап: день рождения Андрея Вороного",
+      "city": "warsaw",
+      "date": "2026-12-28 19:30",
+      "address": "Jagiellońska 13",
+      "url": "https://poidem.cz/events/WcjIn8jP"
+    },
+    {
+      "id": "91bcdc14-4b56-4b9d-b3ee-b0c9e2bcbd0f",
+      "slug": "hJNFpAjk",
+      "title": "Новогоднее шоу Stand Up Lokal",
+      "city": "warsaw",
+      "date": "2026-12-31 20:00",
+      "address": "Stanisława Noakowskiego 16",
+      "url": "https://poidem.cz/events/hJNFpAjk"
+    },
+    {
+      "id": "3f53c03f-1e83-4f9f-8502-c6c92211e19e",
+      "slug": "ecEHTvc4",
+      "title": "Квиз «Угадай кино и сериалы»",
+      "city": "warsaw",
+      "date": "2027-01-07 19:00",
+      "address": "Świętokrzyska 18",
+      "url": "https://poidem.cz/events/ecEHTvc4"
+    },
+    {
+      "id": "9abc5d25-045a-4374-927a-236675e05579",
+      "slug": "v_wc6QOY",
+      "title": "Квиз «Гарри Поттер: книги и фильмы»",
+      "city": "warsaw",
+      "date": "2027-01-14 19:00",
+      "address": "Świętokrzyska 18",
+      "url": "https://poidem.cz/events/v_wc6QOY"
+    },
+    {
+      "id": "1f9b510e-3f54-4940-b855-85b5fdde0cff",
+      "slug": "ATufXxKl",
+      "title": "Музыкальный квиз «Даёшь РОООК!»",
+      "city": "warsaw",
+      "date": "2027-01-28 19:00",
+      "address": "Świętokrzyska 18",
+      "url": "https://poidem.cz/events/ATufXxKl"
+    },
+    {
+      "id": "fb31064c-acf5-4fec-bfee-eb57e21745f1",
+      "slug": "Bn3QXQNa",
+      "title": "ArchiTech MeetUp: умный дом, безопасность и VR",
+      "city": "warsaw",
+      "date": "2027-01-30 12:00",
+      "address": "Grochowska 278, вход A, 4-й этаж, каб. 403",
+      "url": "https://poidem.cz/events/Bn3QXQNa"
+    }
+  ],
+  "skipped": [],
+  "corrected": [
+    {
+      "slug": "WutJXsrx",
+      "title": "Квиз «Советское кино»",
+      "before": "2027-01-14 19:00:00",
+      "after": "2027-01-21 19:00",
+      "end_date": "2027-01-21 21:30",
+      "url": "https://poidem.cz/events/WutJXsrx"
+    }
+  ]
+}

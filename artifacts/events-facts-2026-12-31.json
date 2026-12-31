@@ -1,0 +1,2233 @@
+[
+  {
+    "key": "detective",
+    "city": "prague",
+    "date": "2027-01-05 19:15",
+    "end_date": null,
+    "address": "Bulharská 924/26, Praha",
+    "venue_name": "Nerd Alert",
+    "source_url": "https://tickettreat.eu/events/19",
+    "link": "https://tickettreat.eu/events/19",
+    "tags": [
+      "quiz"
+    ],
+    "lang": "ru",
+    "prices": [
+      [
+        "Участие",
+        350
+      ]
+    ],
+    "organization": "Amber Events",
+    "organizer": null
+  },
+  {
+    "key": "waf-bingo",
+    "city": "prague",
+    "date": "2027-01-06 19:00",
+    "end_date": null,
+    "address": "Прага",
+    "venue_name": "Myata Lounge",
+    "source_url": "https://wafquiz.com/praha",
+    "link": "https://wafquiz.com/praha",
+    "tags": [
+      "quiz"
+    ],
+    "lang": "ru",
+    "prices": [
+      [
+        "Предоплата",
+        300
+      ],
+      [
+        "На входе",
+        350
+      ]
+    ],
+    "organization": "WAF Quiz",
+    "organizer": null
+  },
+  {
+    "key": "waf-brain",
+    "city": "prague",
+    "date": "2027-01-13 19:00",
+    "end_date": null,
+    "address": "Прага",
+    "venue_name": "Myata Lounge",
+    "source_url": "https://wafquiz.com/praha",
+    "link": "https://wafquiz.com/praha",
+    "tags": [
+      "quiz"
+    ],
+    "lang": "ru",
+    "prices": [
+      [
+        "Предоплата",
+        300
+      ],
+      [
+        "На входе",
+        350
+      ]
+    ],
+    "organization": "WAF Quiz",
+    "organizer": null
+  },
+  {
+    "key": "waf-movie",
+    "city": "prague",
+    "date": "2027-01-17 18:00",
+    "end_date": null,
+    "address": "Прага",
+    "venue_name": "Myata Lounge",
+    "source_url": "https://wafquiz.com/praha",
+    "link": "https://wafquiz.com/praha",
+    "tags": [
+      "quiz"
+    ],
+    "lang": "ru",
+    "prices": [
+      [
+        "Предоплата",
+        300
+      ],
+      [
+        "На входе",
+        350
+      ]
+    ],
+    "organization": "WAF Quiz",
+    "organizer": null
+  },
+  {
+    "key": "waf-2000",
+    "city": "prague",
+    "date": "2027-01-20 19:00",
+    "end_date": null,
+    "address": "Прага",
+    "venue_name": "Myata Lounge",
+    "source_url": "https://wafquiz.com/praha",
+    "link": "https://wafquiz.com/praha",
+    "tags": [
+      "quiz"
+    ],
+    "lang": "ru",
+    "prices": [
+      [
+        "Предоплата",
+        300
+      ],
+      [
+        "На входе",
+        350
+      ]
+    ],
+    "organization": "WAF Quiz",
+    "organizer": null
+  },
+  {
+    "key": "waf-potter",
+    "city": "prague",
+    "date": "2027-01-27 19:00",
+    "end_date": null,
+    "address": "Прага",
+    "venue_name": "Myata Lounge",
+    "source_url": "https://wafquiz.com/praha",
+    "link": "https://wafquiz.com/praha",
+    "tags": [
+      "quiz"
+    ],
+    "lang": "ru",
+    "prices": [
+      [
+        "Предоплата",
+        300
+      ],
+      [
+        "На входе",
+        350
+      ]
+    ],
+    "organization": "WAF Quiz",
+    "organizer": null
+  },
+  {
+    "key": "waf-adult",
+    "city": "prague",
+    "date": "2027-01-31 18:00",
+    "end_date": null,
+    "address": "Прага",
+    "venue_name": "Myata Lounge",
+    "source_url": "https://wafquiz.com/praha",
+    "link": "https://wafquiz.com/praha",
+    "tags": [
+      "quiz"
+    ],
+    "lang": "ru",
+    "prices": [
+      [
+        "Предоплата",
+        300
+      ],
+      [
+        "На входе",
+        350
+      ]
+    ],
+    "organization": "WAF Quiz",
+    "organizer": null
+  },
+  {
+    "key": "pension",
+    "city": "prague",
+    "date": "2027-01-08 18:00",
+    "end_date": null,
+    "address": "Rokycanova 707/29, Praha 3 – Žižkov",
+    "venue_name": "UCCC / Unity Hub Prague",
+    "source_url": "https://t.me/uccprague/915",
+    "link": "https://forms.gle/iybYZCCFp4dix7FV8",
+    "tags": [
+      "lecture"
+    ],
+    "lang": "und",
+    "prices": [],
+    "organization": "UCCC / Unity Hub Prague",
+    "organizer": null
+  },
+  {
+    "key": "vasiliev",
+    "city": "prague",
+    "date": "2027-01-20 19:00",
+    "end_date": "2027-01-20 22:30",
+    "address": "Národní 25, Praha 1",
+    "venue_name": "Image Theatre",
+    "source_url": "https://www.tickettailor.com/events/sialtd/2442871",
+    "link": "https://www.tickettailor.com/events/sialtd/2442871",
+    "tags": [
+      "lecture"
+    ],
+    "lang": "ru",
+    "prices": [],
+    "organization": null,
+    "organizer": null
+  },
+  {
+    "key": "winter",
+    "city": "prague",
+    "date": "2027-01-21 18:00",
+    "end_date": null,
+    "address": "Na Zátorce 16, Praha 6",
+    "venue_name": "Русский дом",
+    "source_url": "https://rsvk.cz/ru/2027/01/21/muzykalnyy-zimniy-vecher/",
+    "link": "https://rsvk.cz/ru/2027/01/21/muzykalnyy-zimniy-vecher/",
+    "tags": [
+      "music"
+    ],
+    "lang": "und",
+    "prices": [],
+    "organization": "Русский дом в Праге",
+    "organizer": null
+  },
+  {
+    "key": "soul",
+    "city": "prague",
+    "date": "2027-01-29 18:30",
+    "end_date": null,
+    "address": "Na Zátorce 16, Praha 6",
+    "venue_name": "Русский дом",
+    "source_url": "https://rsvk.cz/ru/2027/01/29/ansambl-russkaya-dusha-kontsert-k-10-letiyu/",
+    "link": "https://rsvk.cz/ru/2027/01/29/ansambl-russkaya-dusha-kontsert-k-10-letiyu/",
+    "tags": [
+      "music"
+    ],
+    "lang": "und",
+    "prices": [],
+    "organization": "Русский дом в Праге",
+    "organizer": null
+  },
+  {
+    "key": "ryby",
+    "city": "prague",
+    "date": "2027-01-03 08:30",
+    "end_date": "2027-01-03 11:30",
+    "address": "Horáčkova 1100, Praha 4",
+    "venue_name": "První jazyková základní škola",
+    "source_url": "https://rybyarybicky.cz/",
+    "link": "https://rybyarybicky.cz/",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "prices": [
+      [
+        "С 08:30 онлайн",
+        80
+      ],
+      [
+        "С 08:30 на месте",
+        90
+      ],
+      [
+        "С 09:30 онлайн",
+        60
+      ],
+      [
+        "С 09:30 на месте",
+        70
+      ],
+      [
+        "С 11:00 онлайн",
+        40
+      ],
+      [
+        "С 11:00 на месте",
+        50
+      ]
+    ],
+    "organization": null,
+    "organizer": null
+  },
+  {
+    "key": "ryby",
+    "city": "prague",
+    "date": "2027-01-10 08:30",
+    "end_date": "2027-01-10 11:30",
+    "address": "Horáčkova 1100, Praha 4",
+    "venue_name": "První jazyková základní škola",
+    "source_url": "https://rybyarybicky.cz/",
+    "link": "https://rybyarybicky.cz/",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "prices": [
+      [
+        "С 08:30 онлайн",
+        80
+      ],
+      [
+        "С 08:30 на месте",
+        90
+      ],
+      [
+        "С 09:30 онлайн",
+        60
+      ],
+      [
+        "С 09:30 на месте",
+        70
+      ],
+      [
+        "С 11:00 онлайн",
+        40
+      ],
+      [
+        "С 11:00 на месте",
+        50
+      ]
+    ],
+    "organization": null,
+    "organizer": null
+  },
+  {
+    "key": "ryby",
+    "city": "prague",
+    "date": "2027-01-17 08:30",
+    "end_date": "2027-01-17 11:30",
+    "address": "Horáčkova 1100, Praha 4",
+    "venue_name": "První jazyková základní škola",
+    "source_url": "https://rybyarybicky.cz/",
+    "link": "https://rybyarybicky.cz/",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "prices": [
+      [
+        "С 08:30 онлайн",
+        80
+      ],
+      [
+        "С 08:30 на месте",
+        90
+      ],
+      [
+        "С 09:30 онлайн",
+        60
+      ],
+      [
+        "С 09:30 на месте",
+        70
+      ],
+      [
+        "С 11:00 онлайн",
+        40
+      ],
+      [
+        "С 11:00 на месте",
+        50
+      ]
+    ],
+    "organization": null,
+    "organizer": null
+  },
+  {
+    "key": "ryby",
+    "city": "prague",
+    "date": "2027-01-24 08:30",
+    "end_date": "2027-01-24 11:30",
+    "address": "Horáčkova 1100, Praha 4",
+    "venue_name": "První jazyková základní škola",
+    "source_url": "https://rybyarybicky.cz/",
+    "link": "https://rybyarybicky.cz/",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "prices": [
+      [
+        "С 08:30 онлайн",
+        80
+      ],
+      [
+        "С 08:30 на месте",
+        90
+      ],
+      [
+        "С 09:30 онлайн",
+        60
+      ],
+      [
+        "С 09:30 на месте",
+        70
+      ],
+      [
+        "С 11:00 онлайн",
+        40
+      ],
+      [
+        "С 11:00 на месте",
+        50
+      ]
+    ],
+    "organization": null,
+    "organizer": null
+  },
+  {
+    "key": "ryby",
+    "city": "prague",
+    "date": "2027-01-31 08:30",
+    "end_date": "2027-01-31 11:30",
+    "address": "Horáčkova 1100, Praha 4",
+    "venue_name": "První jazyková základní škola",
+    "source_url": "https://rybyarybicky.cz/",
+    "link": "https://rybyarybicky.cz/",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "prices": [
+      [
+        "С 08:30 онлайн",
+        80
+      ],
+      [
+        "С 08:30 на месте",
+        90
+      ],
+      [
+        "С 09:30 онлайн",
+        60
+      ],
+      [
+        "С 09:30 на месте",
+        70
+      ],
+      [
+        "С 11:00 онлайн",
+        40
+      ],
+      [
+        "С 11:00 на месте",
+        50
+      ]
+    ],
+    "organization": null,
+    "organizer": null
+  },
+  {
+    "key": "botanika",
+    "city": "prague",
+    "date": "2027-01-16 09:00",
+    "end_date": "2027-01-16 14:00",
+    "address": "Blažimská 1781/4, Praha 4 – Chodov",
+    "venue_name": "TOP HOTEL Praha",
+    "source_url": "https://zivabotanika.cz/",
+    "link": "https://zivabotanika.cz/",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "prices": [
+      [
+        "Botanika: с 10:00 онлайн",
+        130
+      ],
+      [
+        "Botanika: с 10:00 на месте",
+        150
+      ],
+      [
+        "Botanika: с 12:00",
+        100
+      ],
+      [
+        "Botanika: дети 6–15 лет, ZTP",
+        50
+      ],
+      [
+        "VIP с 09:00, оба зала, онлайн",
+        450
+      ]
+    ],
+    "organization": null,
+    "organizer": null
+  },
+  {
+    "key": "nova",
+    "city": "prague",
+    "date": "2027-01-16 11:00",
+    "end_date": null,
+    "address": "Прага",
+    "venue_name": "O2 universum",
+    "source_url": "https://www.o2universum.cz/events/nova-festival-chuti-2027/",
+    "link": "https://www.o2universum.cz/events/nova-festival-chuti-2027/",
+    "tags": [
+      "festival",
+      "food"
+    ],
+    "lang": "und",
+    "prices": [
+      [
+        "Взрослый, тариф 1",
+        550
+      ],
+      [
+        "Взрослый, тариф 2",
+        650
+      ],
+      [
+        "Ребёнок ростом до 120 см, тариф 1",
+        225
+      ],
+      [
+        "Ребёнок ростом до 120 см, тариф 2",
+        275
+      ]
+    ],
+    "organization": "Bestsport, a.s.",
+    "organizer": null
+  },
+  {
+    "key": "nova",
+    "city": "prague",
+    "date": "2027-01-17 11:00",
+    "end_date": null,
+    "address": "Прага",
+    "venue_name": "O2 universum",
+    "source_url": "https://www.o2universum.cz/events/nova-festival-chuti-2027/",
+    "link": "https://www.o2universum.cz/events/nova-festival-chuti-2027/",
+    "tags": [
+      "festival",
+      "food"
+    ],
+    "lang": "und",
+    "prices": [
+      [
+        "Взрослый, тариф 1",
+        550
+      ],
+      [
+        "Взрослый, тариф 2",
+        650
+      ],
+      [
+        "Ребёнок ростом до 120 см, тариф 1",
+        225
+      ],
+      [
+        "Ребёнок ростом до 120 см, тариф 2",
+        275
+      ]
+    ],
+    "organization": "Bestsport, a.s.",
+    "organizer": null
+  },
+  {
+    "key": "gaudeamus",
+    "city": "prague",
+    "date": "2027-01-19 08:30",
+    "end_date": "2027-01-19 16:00",
+    "address": "Beranových 667, Praha 9 – Letňany",
+    "venue_name": "PVA EXPO PRAHA",
+    "source_url": "https://pvaexpo.cz/akce/gaudeamus-2027/",
+    "link": "https://pvaexpo.cz/akce/gaudeamus-2027/",
+    "tags": [
+      "market",
+      "studenti"
+    ],
+    "lang": "und",
+    "prices": [
+      [
+        "Обычный",
+        180
+      ],
+      [
+        "Студент после регистрации",
+        140
+      ]
+    ],
+    "organization": null,
+    "organizer": null
+  },
+  {
+    "key": "gaudeamus",
+    "city": "prague",
+    "date": "2027-01-20 08:30",
+    "end_date": "2027-01-20 16:00",
+    "address": "Beranových 667, Praha 9 – Letňany",
+    "venue_name": "PVA EXPO PRAHA",
+    "source_url": "https://pvaexpo.cz/akce/gaudeamus-2027/",
+    "link": "https://pvaexpo.cz/akce/gaudeamus-2027/",
+    "tags": [
+      "market",
+      "studenti"
+    ],
+    "lang": "und",
+    "prices": [
+      [
+        "Обычный",
+        180
+      ],
+      [
+        "Студент после регистрации",
+        140
+      ]
+    ],
+    "organization": null,
+    "organizer": null
+  },
+  {
+    "key": "gaudeamus",
+    "city": "prague",
+    "date": "2027-01-21 08:30",
+    "end_date": "2027-01-21 15:00",
+    "address": "Beranových 667, Praha 9 – Letňany",
+    "venue_name": "PVA EXPO PRAHA",
+    "source_url": "https://pvaexpo.cz/akce/gaudeamus-2027/",
+    "link": "https://pvaexpo.cz/akce/gaudeamus-2027/",
+    "tags": [
+      "market",
+      "studenti"
+    ],
+    "lang": "und",
+    "prices": [
+      [
+        "Обычный",
+        180
+      ],
+      [
+        "Студент после регистрации",
+        140
+      ]
+    ],
+    "organization": null,
+    "organizer": null
+  },
+  {
+    "key": "poke",
+    "city": "prague",
+    "date": "2027-01-23 10:00",
+    "end_date": "2027-01-23 18:00",
+    "address": "Прага",
+    "venue_name": "OC Šestka",
+    "source_url": "https://www.oc-sestka.cz/blog/detail/poketour-se-vraci-na-sestku/",
+    "link": "https://www.oc-sestka.cz/blog/detail/poketour-se-vraci-na-sestku/",
+    "tags": [
+      "market",
+      "děti"
+    ],
+    "lang": "und",
+    "prices": [
+      [
+        "Вход",
+        0
+      ]
+    ],
+    "organization": null,
+    "organizer": null
+  },
+  {
+    "key": "terra",
+    "city": "prague",
+    "date": "2027-01-23 09:00",
+    "end_date": "2027-01-23 12:00",
+    "address": "Horáčkova 1100, Praha 4",
+    "venue_name": "První jazyková základní škola",
+    "source_url": "https://www.terrabazar.cz/",
+    "link": "https://www.terrabazar.cz/",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "prices": [
+      [
+        "С 09:00 онлайн",
+        180
+      ],
+      [
+        "С 09:00 на месте",
+        210
+      ],
+      [
+        "С 11:00 онлайн",
+        80
+      ],
+      [
+        "С 11:00 на месте",
+        100
+      ],
+      [
+        "Дети 6–15 лет, ZTP",
+        80
+      ]
+    ],
+    "organization": null,
+    "organizer": null
+  },
+  {
+    "key": "masopust",
+    "city": "prague",
+    "date": "2027-01-23 10:00",
+    "end_date": "2027-01-23 17:00",
+    "address": "Kostelní 44, Praha 7",
+    "venue_name": "Národní zemědělské muzeum",
+    "source_url": "https://www.nzm.cz/aktualne-v-muzeu/akce/letenske-prase-a-letensky-masopust3",
+    "link": "https://www.nzm.cz/aktualne-v-muzeu/akce/letenske-prase-a-letensky-masopust3",
+    "tags": [
+      "festival",
+      "food",
+      "music"
+    ],
+    "lang": "und",
+    "prices": [
+      [
+        "Взрослый",
+        100
+      ],
+      [
+        "Дети от 3 лет, студенты, 65+",
+        50
+      ]
+    ],
+    "organization": "Národní zemědělské muzeum",
+    "organizer": null
+  },
+  {
+    "key": "hermanak",
+    "city": "prague",
+    "date": "2027-01-23 09:00",
+    "end_date": "2027-01-23 13:00",
+    "address": "Řezáčovo náměstí, Praha 7",
+    "venue_name": "Řezáčovo náměstí",
+    "source_url": "https://prague.eu/cs/akce/farmarsky-trh-hermanak/",
+    "link": "https://prague.eu/cs/akce/farmarsky-trh-hermanak/",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "prices": [],
+    "organization": "Archetyp, z. s.",
+    "organizer": null
+  },
+  {
+    "key": "hermanak",
+    "city": "prague",
+    "date": "2027-01-30 09:00",
+    "end_date": "2027-01-30 13:00",
+    "address": "Řezáčovo náměstí, Praha 7",
+    "venue_name": "Řezáčovo náměstí",
+    "source_url": "https://prague.eu/cs/akce/farmarsky-trh-hermanak/",
+    "link": "https://prague.eu/cs/akce/farmarsky-trh-hermanak/",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "prices": [],
+    "organization": "Archetyp, z. s.",
+    "organizer": null
+  },
+  {
+    "key": "luxury",
+    "city": "prague",
+    "date": "2027-01-26 19:00",
+    "end_date": null,
+    "address": "Holečkova 106/10, Praha",
+    "venue_name": "Gabriel Loci",
+    "source_url": "https://goout.net/cs/charitativni-bazar-luxury-bags-x-nfvk/szuiuqy/",
+    "link": "https://goout.net/cs/charitativni-bazar-luxury-bags-x-nfvk/szuiuqy/",
+    "tags": [
+      "market",
+      "charita"
+    ],
+    "lang": "und",
+    "prices": [
+      [
+        "Вход",
+        290
+      ]
+    ],
+    "organization": null,
+    "organizer": null
+  },
+  {
+    "key": "collectors",
+    "city": "prague",
+    "date": "2027-01-30 10:15",
+    "end_date": "2027-01-30 13:45",
+    "address": "Прага",
+    "venue_name": null,
+    "source_url": "https://www.sberatel-ksk.cz/akce.php",
+    "link": "https://www.sberatel-ksk.cz/akce.php",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "prices": [
+      [
+        "От",
+        30
+      ],
+      [
+        "До",
+        60
+      ]
+    ],
+    "organization": null,
+    "organizer": null,
+    "source_checked_at": null
+  },
+  {
+    "key": "cats",
+    "city": "prague",
+    "date": "2027-01-30 10:00",
+    "end_date": "2027-01-30 16:00",
+    "address": "Beranových 667, Praha 9 – Letňany",
+    "venue_name": "PVA EXPO PRAHA",
+    "source_url": "https://pvaexpo.cz/akce/mezinarodni-vystava-kocek-2027/",
+    "link": "https://pvaexpo.cz/akce/mezinarodni-vystava-kocek-2027/",
+    "tags": [
+      "výstava",
+      "market"
+    ],
+    "lang": "und",
+    "prices": [],
+    "organization": "SCHK SO Praha 4",
+    "organizer": null
+  },
+  {
+    "key": "cats",
+    "city": "prague",
+    "date": "2027-01-31 10:00",
+    "end_date": "2027-01-31 16:00",
+    "address": "Beranových 667, Praha 9 – Letňany",
+    "venue_name": "PVA EXPO PRAHA",
+    "source_url": "https://pvaexpo.cz/akce/mezinarodni-vystava-kocek-2027/",
+    "link": "https://pvaexpo.cz/akce/mezinarodni-vystava-kocek-2027/",
+    "tags": [
+      "výstava",
+      "market"
+    ],
+    "lang": "und",
+    "prices": [],
+    "organization": "SCHK SO Praha 4",
+    "organizer": null
+  },
+  {
+    "key": "pilates-brno",
+    "city": "brno",
+    "date": "2027-01-03 13:30",
+    "end_date": "2027-01-03 14:30",
+    "address": "Брно",
+    "venue_name": null,
+    "source_url": "https://www.threads.com/@pilates.by.naty/post/DhlELcokSYo",
+    "link": "https://www.threads.com/@pilates.by.naty/post/DhlELcokSYo",
+    "tags": [
+      "sport"
+    ],
+    "lang": "uk",
+    "prices": [
+      [
+        "Занятие",
+        350
+      ]
+    ],
+    "organization": null,
+    "organizer": null
+  },
+  {
+    "key": "dogs",
+    "city": "brno",
+    "date": "2027-01-09 08:00",
+    "end_date": "2027-01-09 16:00",
+    "address": "Брно",
+    "venue_name": "Výstaviště Brno",
+    "source_url": "https://www.bvv.cz/vystavy-psu/brnenska-narodni-vystava-psu",
+    "link": "https://www.bvv.cz/vystavy-psu/brnenska-narodni-vystava-psu",
+    "tags": [
+      "výstava",
+      "market"
+    ],
+    "lang": "und",
+    "prices": [
+      [
+        "Основной",
+        150
+      ],
+      [
+        "Льготный",
+        80
+      ]
+    ],
+    "organization": "Moravskoslezský kynologický svaz",
+    "organizer": null
+  },
+  {
+    "key": "dogs",
+    "city": "brno",
+    "date": "2027-01-10 08:00",
+    "end_date": "2027-01-10 16:00",
+    "address": "Брно",
+    "venue_name": "Výstaviště Brno",
+    "source_url": "https://www.bvv.cz/vystavy-psu/brnenska-narodni-vystava-psu",
+    "link": "https://www.bvv.cz/vystavy-psu/brnenska-narodni-vystava-psu",
+    "tags": [
+      "výstava",
+      "market"
+    ],
+    "lang": "und",
+    "prices": [
+      [
+        "Основной",
+        150
+      ],
+      [
+        "Льготный",
+        80
+      ]
+    ],
+    "organization": "Moravskoslezský kynologický svaz",
+    "organizer": null
+  },
+  {
+    "key": "stamps-exchange",
+    "city": "brno",
+    "date": "2027-01-09 00:00",
+    "end_date": null,
+    "address": "Брно",
+    "venue_name": null,
+    "source_url": "https://www.filabrno.net/zpravodaje/Zpravod_104_2026.pdf",
+    "link": "https://www.filabrno.net/zpravodaje/Zpravod_104_2026.pdf",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "prices": [],
+    "organization": "Klub filatelistů Alfonse Muchy",
+    "organizer": null
+  },
+  {
+    "key": "stamps-auction",
+    "city": "brno",
+    "date": "2027-01-30 00:00",
+    "end_date": null,
+    "address": "Брно",
+    "venue_name": null,
+    "source_url": "https://www.filabrno.net/zpravodaje/Zpravod_104_2026.pdf",
+    "link": "https://www.filabrno.net/zpravodaje/Zpravod_104_2026.pdf",
+    "tags": [
+      "market"
+    ],
+    "lang": "und",
+    "prices": [],
+    "organization": "Klub filatelistů Alfonse Muchy",
+    "organizer": null
+  },
+  {
+    "key": "swap",
+    "city": "brno",
+    "date": "2027-01-23 10:00",
+    "end_date": "2027-01-23 17:00",
+    "address": "Брно",
+    "venue_name": "Brno Era Social Club, Alfa pasáž, 1. patro",
+    "source_url": "https://luma.com/brnoera-cxr3",
+    "link": "https://luma.com/brnoera-cxr3",
+    "tags": [
+      "market",
+      "meetup"
+    ],
+    "lang": "und",
+    "prices": [
+      [
+        "Участие с напитками и угощением",
+        50
+      ]
+    ],
+    "organization": "Brno Era Social Club",
+    "organizer": null
+  },
+  {
+    "key": "jost",
+    "city": "brno",
+    "date": "2026-12-31 00:00",
+    "end_date": "2026-12-31 22:00",
+    "address": "Moravské náměstí, Brno",
+    "venue_name": "Moravské náměstí, у памятника Йошту",
+    "source_url": "https://www.brno-stred.cz/kalendar-akci/vanoce-brno-2026-na-moravskem-namesti-u-josta~cal32013",
+    "link": "https://www.brno-stred.cz/kalendar-akci/vanoce-brno-2026-na-moravskem-namesti-u-josta~cal32013",
+    "tags": [
+      "market",
+      "charita"
+    ],
+    "lang": "und",
+    "prices": [],
+    "organization": null,
+    "organizer": null
+  },
+  {
+    "key": "quest1",
+    "city": "bratislava",
+    "date": "2026-12-31 00:00",
+    "end_date": null,
+    "address": "Братислава",
+    "venue_name": null,
+    "source_url": "https://www.citykey.quest/ru/quests/bratislava/volshebnoe-rozhdestvo-v-bratislave-2025/",
+    "link": "https://www.citykey.quest/ru/quests/bratislava/volshebnoe-rozhdestvo-v-bratislave-2025/",
+    "tags": [
+      "tour",
+      "quiz"
+    ],
+    "lang": "ru",
+    "prices": [],
+    "organization": "CityKey Quest",
+    "organizer": null
+  },
+  {
+    "key": "quest1",
+    "city": "bratislava",
+    "date": "2027-01-01 00:00",
+    "end_date": null,
+    "address": "Братислава",
+    "venue_name": null,
+    "source_url": "https://www.citykey.quest/ru/quests/bratislava/volshebnoe-rozhdestvo-v-bratislave-2025/",
+    "link": "https://www.citykey.quest/ru/quests/bratislava/volshebnoe-rozhdestvo-v-bratislave-2025/",
+    "tags": [
+      "tour",
+      "quiz"
+    ],
+    "lang": "ru",
+    "prices": [],
+    "organization": "CityKey Quest",
+    "organizer": null
+  },
+  {
+    "key": "quest1",
+    "city": "bratislava",
+    "date": "2027-01-02 00:00",
+    "end_date": null,
+    "address": "Братислава",
+    "venue_name": null,
+    "source_url": "https://www.citykey.quest/ru/quests/bratislava/volshebnoe-rozhdestvo-v-bratislave-2025/",
+    "link": "https://www.citykey.quest/ru/quests/bratislava/volshebnoe-rozhdestvo-v-bratislave-2025/",
+    "tags": [
+      "tour",
+      "quiz"
+    ],
+    "lang": "ru",
+    "prices": [],
+    "organization": "CityKey Quest",
+    "organizer": null
+  },
+  {
+    "key": "quest1",
+    "city": "bratislava",
+    "date": "2027-01-03 00:00",
+    "end_date": null,
+    "address": "Братислава",
+    "venue_name": null,
+    "source_url": "https://www.citykey.quest/ru/quests/bratislava/volshebnoe-rozhdestvo-v-bratislave-2025/",
+    "link": "https://www.citykey.quest/ru/quests/bratislava/volshebnoe-rozhdestvo-v-bratislave-2025/",
+    "tags": [
+      "tour",
+      "quiz"
+    ],
+    "lang": "ru",
+    "prices": [],
+    "organization": "CityKey Quest",
+    "organizer": null
+  },
+  {
+    "key": "quest1",
+    "city": "bratislava",
+    "date": "2027-01-04 00:00",
+    "end_date": null,
+    "address": "Братислава",
+    "venue_name": null,
+    "source_url": "https://www.citykey.quest/ru/quests/bratislava/volshebnoe-rozhdestvo-v-bratislave-2025/",
+    "link": "https://www.citykey.quest/ru/quests/bratislava/volshebnoe-rozhdestvo-v-bratislave-2025/",
+    "tags": [
+      "tour",
+      "quiz"
+    ],
+    "lang": "ru",
+    "prices": [],
+    "organization": "CityKey Quest",
+    "organizer": null
+  },
+  {
+    "key": "quest1",
+    "city": "bratislava",
+    "date": "2027-01-05 00:00",
+    "end_date": null,
+    "address": "Братислава",
+    "venue_name": null,
+    "source_url": "https://www.citykey.quest/ru/quests/bratislava/volshebnoe-rozhdestvo-v-bratislave-2025/",
+    "link": "https://www.citykey.quest/ru/quests/bratislava/volshebnoe-rozhdestvo-v-bratislave-2025/",
+    "tags": [
+      "tour",
+      "quiz"
+    ],
+    "lang": "ru",
+    "prices": [],
+    "organization": "CityKey Quest",
+    "organizer": null
+  },
+  {
+    "key": "quest1",
+    "city": "bratislava",
+    "date": "2027-01-06 00:00",
+    "end_date": null,
+    "address": "Братислава",
+    "venue_name": null,
+    "source_url": "https://www.citykey.quest/ru/quests/bratislava/volshebnoe-rozhdestvo-v-bratislave-2025/",
+    "link": "https://www.citykey.quest/ru/quests/bratislava/volshebnoe-rozhdestvo-v-bratislave-2025/",
+    "tags": [
+      "tour",
+      "quiz"
+    ],
+    "lang": "ru",
+    "prices": [],
+    "organization": "CityKey Quest",
+    "organizer": null
+  },
+  {
+    "key": "quest2",
+    "city": "bratislava",
+    "date": "2026-12-31 00:00",
+    "end_date": null,
+    "address": "Братислава",
+    "venue_name": null,
+    "source_url": "https://www.citykey.quest/ru/quests/bratislava/christmas-magic-quest-bratislava-2026/",
+    "link": "https://www.citykey.quest/ru/quests/bratislava/christmas-magic-quest-bratislava-2026/",
+    "tags": [
+      "tour",
+      "quiz"
+    ],
+    "lang": "ru",
+    "prices": [],
+    "organization": "CityKey Quest",
+    "organizer": null
+  },
+  {
+    "key": "quest2",
+    "city": "bratislava",
+    "date": "2027-01-01 00:00",
+    "end_date": null,
+    "address": "Братислава",
+    "venue_name": null,
+    "source_url": "https://www.citykey.quest/ru/quests/bratislava/christmas-magic-quest-bratislava-2026/",
+    "link": "https://www.citykey.quest/ru/quests/bratislava/christmas-magic-quest-bratislava-2026/",
+    "tags": [
+      "tour",
+      "quiz"
+    ],
+    "lang": "ru",
+    "prices": [],
+    "organization": "CityKey Quest",
+    "organizer": null
+  },
+  {
+    "key": "quest2",
+    "city": "bratislava",
+    "date": "2027-01-02 00:00",
+    "end_date": null,
+    "address": "Братислава",
+    "venue_name": null,
+    "source_url": "https://www.citykey.quest/ru/quests/bratislava/christmas-magic-quest-bratislava-2026/",
+    "link": "https://www.citykey.quest/ru/quests/bratislava/christmas-magic-quest-bratislava-2026/",
+    "tags": [
+      "tour",
+      "quiz"
+    ],
+    "lang": "ru",
+    "prices": [],
+    "organization": "CityKey Quest",
+    "organizer": null
+  },
+  {
+    "key": "quest2",
+    "city": "bratislava",
+    "date": "2027-01-03 00:00",
+    "end_date": null,
+    "address": "Братислава",
+    "venue_name": null,
+    "source_url": "https://www.citykey.quest/ru/quests/bratislava/christmas-magic-quest-bratislava-2026/",
+    "link": "https://www.citykey.quest/ru/quests/bratislava/christmas-magic-quest-bratislava-2026/",
+    "tags": [
+      "tour",
+      "quiz"
+    ],
+    "lang": "ru",
+    "prices": [],
+    "organization": "CityKey Quest",
+    "organizer": null
+  },
+  {
+    "key": "quest2",
+    "city": "bratislava",
+    "date": "2027-01-04 00:00",
+    "end_date": null,
+    "address": "Братислава",
+    "venue_name": null,
+    "source_url": "https://www.citykey.quest/ru/quests/bratislava/christmas-magic-quest-bratislava-2026/",
+    "link": "https://www.citykey.quest/ru/quests/bratislava/christmas-magic-quest-bratislava-2026/",
+    "tags": [
+      "tour",
+      "quiz"
+    ],
+    "lang": "ru",
+    "prices": [],
+    "organization": "CityKey Quest",
+    "organizer": null
+  },
+  {
+    "key": "quest2",
+    "city": "bratislava",
+    "date": "2027-01-05 00:00",
+    "end_date": null,
+    "address": "Братислава",
+    "venue_name": null,
+    "source_url": "https://www.citykey.quest/ru/quests/bratislava/christmas-magic-quest-bratislava-2026/",
+    "link": "https://www.citykey.quest/ru/quests/bratislava/christmas-magic-quest-bratislava-2026/",
+    "tags": [
+      "tour",
+      "quiz"
+    ],
+    "lang": "ru",
+    "prices": [],
+    "organization": "CityKey Quest",
+    "organizer": null
+  },
+  {
+    "key": "quest2",
+    "city": "bratislava",
+    "date": "2027-01-06 00:00",
+    "end_date": null,
+    "address": "Братислава",
+    "venue_name": null,
+    "source_url": "https://www.citykey.quest/ru/quests/bratislava/christmas-magic-quest-bratislava-2026/",
+    "link": "https://www.citykey.quest/ru/quests/bratislava/christmas-magic-quest-bratislava-2026/",
+    "tags": [
+      "tour",
+      "quiz"
+    ],
+    "lang": "ru",
+    "prices": [],
+    "organization": "CityKey Quest",
+    "organizer": null
+  },
+  {
+    "key": "quest2",
+    "city": "bratislava",
+    "date": "2027-01-07 00:00",
+    "end_date": null,
+    "address": "Братислава",
+    "venue_name": null,
+    "source_url": "https://www.citykey.quest/ru/quests/bratislava/christmas-magic-quest-bratislava-2026/",
+    "link": "https://www.citykey.quest/ru/quests/bratislava/christmas-magic-quest-bratislava-2026/",
+    "tags": [
+      "tour",
+      "quiz"
+    ],
+    "lang": "ru",
+    "prices": [],
+    "organization": "CityKey Quest",
+    "organizer": null
+  },
+  {
+    "key": "pilates",
+    "city": "bratislava",
+    "date": "2027-01-11 17:00",
+    "end_date": null,
+    "address": "Račianska 69/B, Bratislava",
+    "venue_name": "Poseidon Sports, Manhattan",
+    "source_url": "https://www.poseidonsports.sk/uk/pilates-ukrainskoiu/",
+    "link": "https://booqme.sk/uk/reservation/poseidon-sports-sro",
+    "tags": [
+      "sport"
+    ],
+    "lang": "uk",
+    "prices": [
+      [
+        "Занятие",
+        9
+      ]
+    ],
+    "organization": "Poseidon Sports",
+    "organizer": null
+  },
+  {
+    "key": "pilates",
+    "city": "bratislava",
+    "date": "2027-01-11 18:00",
+    "end_date": null,
+    "address": "Račianska 69/B, Bratislava",
+    "venue_name": "Poseidon Sports, Manhattan",
+    "source_url": "https://www.poseidonsports.sk/uk/pilates-ukrainskoiu/",
+    "link": "https://booqme.sk/uk/reservation/poseidon-sports-sro",
+    "tags": [
+      "sport"
+    ],
+    "lang": "uk",
+    "prices": [
+      [
+        "Занятие",
+        9
+      ]
+    ],
+    "organization": "Poseidon Sports",
+    "organizer": null
+  },
+  {
+    "key": "pilates",
+    "city": "bratislava",
+    "date": "2027-01-13 17:00",
+    "end_date": null,
+    "address": "Račianska 69/B, Bratislava",
+    "venue_name": "Poseidon Sports, Manhattan",
+    "source_url": "https://www.poseidonsports.sk/uk/pilates-ukrainskoiu/",
+    "link": "https://booqme.sk/uk/reservation/poseidon-sports-sro",
+    "tags": [
+      "sport"
+    ],
+    "lang": "uk",
+    "prices": [
+      [
+        "Занятие",
+        9
+      ]
+    ],
+    "organization": "Poseidon Sports",
+    "organizer": null
+  },
+  {
+    "key": "pilates",
+    "city": "bratislava",
+    "date": "2027-01-13 18:00",
+    "end_date": null,
+    "address": "Račianska 69/B, Bratislava",
+    "venue_name": "Poseidon Sports, Manhattan",
+    "source_url": "https://www.poseidonsports.sk/uk/pilates-ukrainskoiu/",
+    "link": "https://booqme.sk/uk/reservation/poseidon-sports-sro",
+    "tags": [
+      "sport"
+    ],
+    "lang": "uk",
+    "prices": [
+      [
+        "Занятие",
+        9
+      ]
+    ],
+    "organization": "Poseidon Sports",
+    "organizer": null
+  },
+  {
+    "key": "pilates",
+    "city": "bratislava",
+    "date": "2027-01-18 17:00",
+    "end_date": null,
+    "address": "Račianska 69/B, Bratislava",
+    "venue_name": "Poseidon Sports, Manhattan",
+    "source_url": "https://www.poseidonsports.sk/uk/pilates-ukrainskoiu/",
+    "link": "https://booqme.sk/uk/reservation/poseidon-sports-sro",
+    "tags": [
+      "sport"
+    ],
+    "lang": "uk",
+    "prices": [
+      [
+        "Занятие",
+        9
+      ]
+    ],
+    "organization": "Poseidon Sports",
+    "organizer": null
+  },
+  {
+    "key": "pilates",
+    "city": "bratislava",
+    "date": "2027-01-18 18:00",
+    "end_date": null,
+    "address": "Račianska 69/B, Bratislava",
+    "venue_name": "Poseidon Sports, Manhattan",
+    "source_url": "https://www.poseidonsports.sk/uk/pilates-ukrainskoiu/",
+    "link": "https://booqme.sk/uk/reservation/poseidon-sports-sro",
+    "tags": [
+      "sport"
+    ],
+    "lang": "uk",
+    "prices": [
+      [
+        "Занятие",
+        9
+      ]
+    ],
+    "organization": "Poseidon Sports",
+    "organizer": null
+  },
+  {
+    "key": "pilates",
+    "city": "bratislava",
+    "date": "2027-01-20 17:00",
+    "end_date": null,
+    "address": "Račianska 69/B, Bratislava",
+    "venue_name": "Poseidon Sports, Manhattan",
+    "source_url": "https://www.poseidonsports.sk/uk/pilates-ukrainskoiu/",
+    "link": "https://booqme.sk/uk/reservation/poseidon-sports-sro",
+    "tags": [
+      "sport"
+    ],
+    "lang": "uk",
+    "prices": [
+      [
+        "Занятие",
+        9
+      ]
+    ],
+    "organization": "Poseidon Sports",
+    "organizer": null
+  },
+  {
+    "key": "pilates",
+    "city": "bratislava",
+    "date": "2027-01-20 18:00",
+    "end_date": null,
+    "address": "Račianska 69/B, Bratislava",
+    "venue_name": "Poseidon Sports, Manhattan",
+    "source_url": "https://www.poseidonsports.sk/uk/pilates-ukrainskoiu/",
+    "link": "https://booqme.sk/uk/reservation/poseidon-sports-sro",
+    "tags": [
+      "sport"
+    ],
+    "lang": "uk",
+    "prices": [
+      [
+        "Занятие",
+        9
+      ]
+    ],
+    "organization": "Poseidon Sports",
+    "organizer": null
+  },
+  {
+    "key": "pilates",
+    "city": "bratislava",
+    "date": "2027-01-25 17:00",
+    "end_date": null,
+    "address": "Račianska 69/B, Bratislava",
+    "venue_name": "Poseidon Sports, Manhattan",
+    "source_url": "https://www.poseidonsports.sk/uk/pilates-ukrainskoiu/",
+    "link": "https://booqme.sk/uk/reservation/poseidon-sports-sro",
+    "tags": [
+      "sport"
+    ],
+    "lang": "uk",
+    "prices": [
+      [
+        "Занятие",
+        9
+      ]
+    ],
+    "organization": "Poseidon Sports",
+    "organizer": null
+  },
+  {
+    "key": "pilates",
+    "city": "bratislava",
+    "date": "2027-01-25 18:00",
+    "end_date": null,
+    "address": "Račianska 69/B, Bratislava",
+    "venue_name": "Poseidon Sports, Manhattan",
+    "source_url": "https://www.poseidonsports.sk/uk/pilates-ukrainskoiu/",
+    "link": "https://booqme.sk/uk/reservation/poseidon-sports-sro",
+    "tags": [
+      "sport"
+    ],
+    "lang": "uk",
+    "prices": [
+      [
+        "Занятие",
+        9
+      ]
+    ],
+    "organization": "Poseidon Sports",
+    "organizer": null
+  },
+  {
+    "key": "pilates",
+    "city": "bratislava",
+    "date": "2027-01-27 17:00",
+    "end_date": null,
+    "address": "Račianska 69/B, Bratislava",
+    "venue_name": "Poseidon Sports, Manhattan",
+    "source_url": "https://www.poseidonsports.sk/uk/pilates-ukrainskoiu/",
+    "link": "https://booqme.sk/uk/reservation/poseidon-sports-sro",
+    "tags": [
+      "sport"
+    ],
+    "lang": "uk",
+    "prices": [
+      [
+        "Занятие",
+        9
+      ]
+    ],
+    "organization": "Poseidon Sports",
+    "organizer": null
+  },
+  {
+    "key": "pilates",
+    "city": "bratislava",
+    "date": "2027-01-27 18:00",
+    "end_date": null,
+    "address": "Račianska 69/B, Bratislava",
+    "venue_name": "Poseidon Sports, Manhattan",
+    "source_url": "https://www.poseidonsports.sk/uk/pilates-ukrainskoiu/",
+    "link": "https://booqme.sk/uk/reservation/poseidon-sports-sro",
+    "tags": [
+      "sport"
+    ],
+    "lang": "uk",
+    "prices": [
+      [
+        "Занятие",
+        9
+      ]
+    ],
+    "organization": "Poseidon Sports",
+    "organizer": null
+  },
+  {
+    "key": "pilates",
+    "city": "bratislava",
+    "date": "2027-02-01 17:00",
+    "end_date": null,
+    "address": "Račianska 69/B, Bratislava",
+    "venue_name": "Poseidon Sports, Manhattan",
+    "source_url": "https://www.poseidonsports.sk/uk/pilates-ukrainskoiu/",
+    "link": "https://booqme.sk/uk/reservation/poseidon-sports-sro",
+    "tags": [
+      "sport"
+    ],
+    "lang": "uk",
+    "prices": [
+      [
+        "Занятие",
+        9
+      ]
+    ],
+    "organization": "Poseidon Sports",
+    "organizer": null
+  },
+  {
+    "key": "pilates",
+    "city": "bratislava",
+    "date": "2027-02-01 18:00",
+    "end_date": null,
+    "address": "Račianska 69/B, Bratislava",
+    "venue_name": "Poseidon Sports, Manhattan",
+    "source_url": "https://www.poseidonsports.sk/uk/pilates-ukrainskoiu/",
+    "link": "https://booqme.sk/uk/reservation/poseidon-sports-sro",
+    "tags": [
+      "sport"
+    ],
+    "lang": "uk",
+    "prices": [
+      [
+        "Занятие",
+        9
+      ]
+    ],
+    "organization": "Poseidon Sports",
+    "organizer": null
+  },
+  {
+    "key": "artizo-polymer",
+    "city": "bratislava",
+    "date": "2027-01-08 19:00",
+    "end_date": "2027-01-08 22:00",
+    "address": "Trenčianska 56B, Bratislava",
+    "venue_name": "ARTIZO, Rozadol",
+    "source_url": "https://artizo.sk/ua/tvorive-dielne-bratislava",
+    "link": "https://artizo.sk/ua/workshop-fimo#t-polymer-0108",
+    "tags": [
+      "workshop"
+    ],
+    "lang": "ru/uk",
+    "prices": [
+      [
+        "Участие с материалами",
+        36
+      ]
+    ],
+    "organization": "ARTIZO",
+    "organizer": null
+  },
+  {
+    "key": "artizo-head",
+    "city": "bratislava",
+    "date": "2027-01-09 14:00",
+    "end_date": "2027-01-09 16:00",
+    "address": "Trenčianska 56B, Bratislava",
+    "venue_name": "ARTIZO, Rozadol",
+    "source_url": "https://artizo.sk/ua/tvorive-dielne-bratislava",
+    "link": "https://artizo.sk/ua/workshop-sadrova-hlava#t-sadrova-0109",
+    "tags": [
+      "workshop"
+    ],
+    "lang": "ru/uk",
+    "prices": [
+      [
+        "Участие с материалами",
+        40
+      ]
+    ],
+    "organization": "ARTIZO",
+    "organizer": null
+  },
+  {
+    "key": "artizo-polymer",
+    "city": "bratislava",
+    "date": "2027-01-11 17:00",
+    "end_date": "2027-01-11 20:00",
+    "address": "Trenčianska 56B, Bratislava",
+    "venue_name": "ARTIZO, Rozadol",
+    "source_url": "https://artizo.sk/ua/tvorive-dielne-bratislava",
+    "link": "https://artizo.sk/ua/workshop-fimo#t-polymer-0111",
+    "tags": [
+      "workshop"
+    ],
+    "lang": "ru/uk",
+    "prices": [
+      [
+        "Участие с материалами",
+        36
+      ]
+    ],
+    "organization": "ARTIZO",
+    "organizer": null
+  },
+  {
+    "key": "artizo-polymer",
+    "city": "bratislava",
+    "date": "2027-01-12 17:00",
+    "end_date": "2027-01-12 20:00",
+    "address": "Trenčianska 56B, Bratislava",
+    "venue_name": "ARTIZO, Rozadol",
+    "source_url": "https://artizo.sk/ua/tvorive-dielne-bratislava",
+    "link": "https://artizo.sk/ua/workshop-fimo#t-polymer-0112",
+    "tags": [
+      "workshop"
+    ],
+    "lang": "ru/uk",
+    "prices": [
+      [
+        "Участие с материалами",
+        36
+      ]
+    ],
+    "organization": "ARTIZO",
+    "organizer": null
+  },
+  {
+    "key": "artizo-polymer",
+    "city": "bratislava",
+    "date": "2027-01-13 18:00",
+    "end_date": "2027-01-13 21:00",
+    "address": "Trenčianska 56B, Bratislava",
+    "venue_name": "ARTIZO, Rozadol",
+    "source_url": "https://artizo.sk/ua/tvorive-dielne-bratislava",
+    "link": "https://artizo.sk/ua/workshop-fimo#t-polymer-0113",
+    "tags": [
+      "workshop"
+    ],
+    "lang": "ru/uk",
+    "prices": [
+      [
+        "Участие с материалами",
+        36
+      ]
+    ],
+    "organization": "ARTIZO",
+    "organizer": null
+  },
+  {
+    "key": "artizo-polymer",
+    "city": "bratislava",
+    "date": "2027-01-15 19:00",
+    "end_date": "2027-01-15 22:00",
+    "address": "Trenčianska 56B, Bratislava",
+    "venue_name": "ARTIZO, Rozadol",
+    "source_url": "https://artizo.sk/ua/tvorive-dielne-bratislava",
+    "link": "https://artizo.sk/ua/workshop-fimo#t-polymer-0115",
+    "tags": [
+      "workshop"
+    ],
+    "lang": "ru/uk",
+    "prices": [
+      [
+        "Участие с материалами",
+        36
+      ]
+    ],
+    "organization": "ARTIZO",
+    "organizer": null
+  },
+  {
+    "key": "artizo-polymer",
+    "city": "bratislava",
+    "date": "2027-01-18 17:00",
+    "end_date": "2027-01-18 20:00",
+    "address": "Trenčianska 56B, Bratislava",
+    "venue_name": "ARTIZO, Rozadol",
+    "source_url": "https://artizo.sk/ua/tvorive-dielne-bratislava",
+    "link": "https://artizo.sk/ua/workshop-fimo#t-polymer-0118",
+    "tags": [
+      "workshop"
+    ],
+    "lang": "ru/uk",
+    "prices": [
+      [
+        "Участие с материалами",
+        36
+      ]
+    ],
+    "organization": "ARTIZO",
+    "organizer": null
+  },
+  {
+    "key": "artizo-polymer",
+    "city": "bratislava",
+    "date": "2027-01-19 17:00",
+    "end_date": "2027-01-19 20:00",
+    "address": "Trenčianska 56B, Bratislava",
+    "venue_name": "ARTIZO, Rozadol",
+    "source_url": "https://artizo.sk/ua/tvorive-dielne-bratislava",
+    "link": "https://artizo.sk/ua/workshop-fimo#t-polymer-0119",
+    "tags": [
+      "workshop"
+    ],
+    "lang": "ru/uk",
+    "prices": [
+      [
+        "Участие с материалами",
+        36
+      ]
+    ],
+    "organization": "ARTIZO",
+    "organizer": null
+  },
+  {
+    "key": "artizo-polymer",
+    "city": "bratislava",
+    "date": "2027-01-20 18:00",
+    "end_date": "2027-01-20 21:00",
+    "address": "Trenčianska 56B, Bratislava",
+    "venue_name": "ARTIZO, Rozadol",
+    "source_url": "https://artizo.sk/ua/tvorive-dielne-bratislava",
+    "link": "https://artizo.sk/ua/workshop-fimo#t-polymer-0120",
+    "tags": [
+      "workshop"
+    ],
+    "lang": "ru/uk",
+    "prices": [
+      [
+        "Участие с материалами",
+        36
+      ]
+    ],
+    "organization": "ARTIZO",
+    "organizer": null
+  },
+  {
+    "key": "artizo-polymer",
+    "city": "bratislava",
+    "date": "2027-01-22 19:00",
+    "end_date": "2027-01-22 22:00",
+    "address": "Trenčianska 56B, Bratislava",
+    "venue_name": "ARTIZO, Rozadol",
+    "source_url": "https://artizo.sk/ua/tvorive-dielne-bratislava",
+    "link": "https://artizo.sk/ua/workshop-fimo#t-polymer-0122",
+    "tags": [
+      "workshop"
+    ],
+    "lang": "ru/uk",
+    "prices": [
+      [
+        "Участие с материалами",
+        36
+      ]
+    ],
+    "organization": "ARTIZO",
+    "organizer": null
+  },
+  {
+    "key": "artizo-head",
+    "city": "bratislava",
+    "date": "2027-01-23 14:00",
+    "end_date": "2027-01-23 16:00",
+    "address": "Trenčianska 56B, Bratislava",
+    "venue_name": "ARTIZO, Rozadol",
+    "source_url": "https://artizo.sk/ua/tvorive-dielne-bratislava",
+    "link": "https://artizo.sk/ua/workshop-sadrova-hlava#t-sadrova-0123",
+    "tags": [
+      "workshop"
+    ],
+    "lang": "ru/uk",
+    "prices": [
+      [
+        "Участие с материалами",
+        40
+      ]
+    ],
+    "organization": "ARTIZO",
+    "organizer": null
+  },
+  {
+    "key": "artizo-polymer",
+    "city": "bratislava",
+    "date": "2027-01-25 17:00",
+    "end_date": "2027-01-25 20:00",
+    "address": "Trenčianska 56B, Bratislava",
+    "venue_name": "ARTIZO, Rozadol",
+    "source_url": "https://artizo.sk/ua/tvorive-dielne-bratislava",
+    "link": "https://artizo.sk/ua/workshop-fimo#t-polymer-0125",
+    "tags": [
+      "workshop"
+    ],
+    "lang": "ru/uk",
+    "prices": [
+      [
+        "Участие с материалами",
+        36
+      ]
+    ],
+    "organization": "ARTIZO",
+    "organizer": null
+  },
+  {
+    "key": "artizo-polymer",
+    "city": "bratislava",
+    "date": "2027-01-26 17:00",
+    "end_date": "2027-01-26 20:00",
+    "address": "Trenčianska 56B, Bratislava",
+    "venue_name": "ARTIZO, Rozadol",
+    "source_url": "https://artizo.sk/ua/tvorive-dielne-bratislava",
+    "link": "https://artizo.sk/ua/workshop-fimo#t-polymer-0126",
+    "tags": [
+      "workshop"
+    ],
+    "lang": "ru/uk",
+    "prices": [
+      [
+        "Участие с материалами",
+        36
+      ]
+    ],
+    "organization": "ARTIZO",
+    "organizer": null
+  },
+  {
+    "key": "artizo-polymer",
+    "city": "bratislava",
+    "date": "2027-01-27 18:00",
+    "end_date": "2027-01-27 21:00",
+    "address": "Trenčianska 56B, Bratislava",
+    "venue_name": "ARTIZO, Rozadol",
+    "source_url": "https://artizo.sk/ua/tvorive-dielne-bratislava",
+    "link": "https://artizo.sk/ua/workshop-fimo#t-polymer-0127",
+    "tags": [
+      "workshop"
+    ],
+    "lang": "ru/uk",
+    "prices": [
+      [
+        "Участие с материалами",
+        36
+      ]
+    ],
+    "organization": "ARTIZO",
+    "organizer": null
+  },
+  {
+    "key": "artizo-polymer",
+    "city": "bratislava",
+    "date": "2027-01-29 19:00",
+    "end_date": "2027-01-29 22:00",
+    "address": "Trenčianska 56B, Bratislava",
+    "venue_name": "ARTIZO, Rozadol",
+    "source_url": "https://artizo.sk/ua/tvorive-dielne-bratislava",
+    "link": "https://artizo.sk/ua/workshop-fimo#t-polymer-0129",
+    "tags": [
+      "workshop"
+    ],
+    "lang": "ru/uk",
+    "prices": [
+      [
+        "Участие с материалами",
+        36
+      ]
+    ],
+    "organization": "ARTIZO",
+    "organizer": null
+  },
+  {
+    "key": "artizo-kids",
+    "city": "bratislava",
+    "date": "2027-01-11 17:00",
+    "end_date": "2027-01-11 19:00",
+    "address": "Trenčianska 56B, Bratislava",
+    "venue_name": "ARTIZO Kids, Rozadol",
+    "source_url": "https://artizokids.sk/ua/tvorive-dielne-pre-deti",
+    "link": "https://artizokids.sk/ua/platba?e=ev-20270111-kcandles",
+    "tags": [
+      "workshop",
+      "děti"
+    ],
+    "lang": "ru/uk",
+    "prices": [
+      [
+        "Участие с материалами",
+        36
+      ]
+    ],
+    "organization": "ARTIZO",
+    "organizer": null
+  },
+  {
+    "key": "artizo-kids",
+    "city": "bratislava",
+    "date": "2027-01-18 17:00",
+    "end_date": "2027-01-18 19:00",
+    "address": "Trenčianska 56B, Bratislava",
+    "venue_name": "ARTIZO Kids, Rozadol",
+    "source_url": "https://artizokids.sk/ua/tvorive-dielne-pre-deti",
+    "link": "https://artizokids.sk/ua/platba?e=ev-20270118-kcandles",
+    "tags": [
+      "workshop",
+      "děti"
+    ],
+    "lang": "ru/uk",
+    "prices": [
+      [
+        "Участие с материалами",
+        36
+      ]
+    ],
+    "organization": "ARTIZO",
+    "organizer": null
+  },
+  {
+    "key": "artizo-kids",
+    "city": "bratislava",
+    "date": "2027-01-25 17:00",
+    "end_date": "2027-01-25 19:00",
+    "address": "Trenčianska 56B, Bratislava",
+    "venue_name": "ARTIZO Kids, Rozadol",
+    "source_url": "https://artizokids.sk/ua/tvorive-dielne-pre-deti",
+    "link": "https://artizokids.sk/ua/platba?e=ev-20270125-kcandles",
+    "tags": [
+      "workshop",
+      "děti"
+    ],
+    "lang": "ru/uk",
+    "prices": [
+      [
+        "Участие с материалами",
+        36
+      ]
+    ],
+    "organization": "ARTIZO",
+    "organizer": null
+  },
+  {
+    "key": "standup",
+    "city": "warsaw",
+    "date": "2027-01-02 20:45",
+    "end_date": "2027-01-02 22:30",
+    "address": "Stanisława Noakowskiego 16, Warszawa",
+    "venue_name": "Stand Up Lokal",
+    "source_url": "https://fienta.com/pl/225520",
+    "link": "https://fienta.com/pl/225520",
+    "tags": [
+      "performance"
+    ],
+    "lang": "ru",
+    "prices": [
+      [
+        "Бронь места",
+        0
+      ]
+    ],
+    "organization": "Stand Up Lokal",
+    "organizer": null
+  },
+  {
+    "key": "alice",
+    "city": "warsaw",
+    "date": "2027-01-03 15:00",
+    "end_date": "2027-01-03 17:30",
+    "address": "Dworzec Wileński 05, Warszawa",
+    "venue_name": "Место сбора: остановка Dworzec Wileński 05",
+    "source_url": "https://fienta.com/uk/221254",
+    "link": "https://fienta.com/uk/221254",
+    "tags": [
+      "performance"
+    ],
+    "lang": "uk",
+    "prices": [
+      [
+        "Билет с НДС",
+        216
+      ]
+    ],
+    "organization": "TEATR RAZEM",
+    "organizer": null
+  },
+  {
+    "key": "carols",
+    "city": "warsaw",
+    "date": "2027-01-03 16:00",
+    "end_date": null,
+    "address": "Plac Zamkowy, Warszawa",
+    "venue_name": "Замковая площадь",
+    "source_url": "https://podii.naszwybir.pl/polsko-ukrayinske-kolyaduvannya-u-varshavi/",
+    "link": "https://podii.naszwybir.pl/polsko-ukrayinske-kolyaduvannya-u-varshavi/",
+    "tags": [
+      "music"
+    ],
+    "lang": "pl/uk",
+    "prices": [
+      [
+        "Вход",
+        0
+      ]
+    ],
+    "organization": "Euromaidan-Warszawa",
+    "organizer": null
+  },
+  {
+    "key": "avengers",
+    "city": "warsaw",
+    "date": "2027-01-03 11:50",
+    "end_date": null,
+    "address": "Aleje Jerozolimskie 179, Warszawa",
+    "venue_name": "Helios Blue City",
+    "source_url": "https://naseans.pl/movie/avengers-doomsday?day=2027-01-03&lang=dubbing+UK",
+    "link": "https://naseans.pl/go/27602776?z=film",
+    "tags": [
+      "film"
+    ],
+    "lang": "uk",
+    "prices": [],
+    "organization": null,
+    "organizer": null,
+    "film_source_key": "naseans:avengers-doomsday"
+  },
+  {
+    "key": "avengers",
+    "city": "warsaw",
+    "date": "2027-01-03 11:55",
+    "end_date": null,
+    "address": "Wołoska 12, Warszawa",
+    "venue_name": "Cinema City Mokotów",
+    "source_url": "https://naseans.pl/movie/avengers-doomsday?day=2027-01-03&lang=dubbing+UK",
+    "link": "https://naseans.pl/go/27699048?z=film",
+    "tags": [
+      "film"
+    ],
+    "lang": "uk",
+    "prices": [],
+    "organization": null,
+    "organizer": null,
+    "film_source_key": "naseans:avengers-doomsday"
+  },
+  {
+    "key": "avengers",
+    "city": "warsaw",
+    "date": "2027-01-03 22:00",
+    "end_date": null,
+    "address": "Wołoska 12, Warszawa",
+    "venue_name": "Cinema City Mokotów",
+    "source_url": "https://naseans.pl/movie/avengers-doomsday?day=2027-01-03&lang=dubbing+UK",
+    "link": "https://naseans.pl/go/27588703?z=film",
+    "tags": [
+      "film"
+    ],
+    "lang": "uk",
+    "prices": [],
+    "organization": null,
+    "organizer": null,
+    "film_source_key": "naseans:avengers-doomsday"
+  },
+  {
+    "key": "avengers",
+    "city": "warsaw",
+    "date": "2027-01-03 14:30",
+    "end_date": null,
+    "address": "al. Jana Pawła II 82, Warszawa",
+    "venue_name": "Cinema City Arkadia",
+    "source_url": "https://naseans.pl/movie/avengers-doomsday?day=2027-01-03&lang=dubbing+UK",
+    "link": "https://naseans.pl/go/27589077?z=film",
+    "tags": [
+      "film"
+    ],
+    "lang": "uk",
+    "prices": [],
+    "organization": null,
+    "organizer": null,
+    "film_source_key": "naseans:avengers-doomsday"
+  },
+  {
+    "key": "avengers",
+    "city": "warsaw",
+    "date": "2027-01-03 17:40",
+    "end_date": null,
+    "address": "al. Jana Pawła II 82, Warszawa",
+    "venue_name": "Cinema City Arkadia",
+    "source_url": "https://naseans.pl/movie/avengers-doomsday?day=2027-01-03&lang=dubbing+UK",
+    "link": "https://naseans.pl/go/27589078?z=film",
+    "tags": [
+      "film"
+    ],
+    "lang": "uk",
+    "prices": [],
+    "organization": null,
+    "organizer": null,
+    "film_source_key": "naseans:avengers-doomsday"
+  },
+  {
+    "key": "avengers",
+    "city": "warsaw",
+    "date": "2027-01-03 21:00",
+    "end_date": null,
+    "address": "al. Jana Pawła II 82, Warszawa",
+    "venue_name": "Cinema City Arkadia",
+    "source_url": "https://naseans.pl/movie/avengers-doomsday?day=2027-01-03&lang=dubbing+UK",
+    "link": "https://naseans.pl/go/27589079?z=film",
+    "tags": [
+      "film"
+    ],
+    "lang": "uk",
+    "prices": [],
+    "organization": null,
+    "organizer": null,
+    "film_source_key": "naseans:avengers-doomsday"
+  },
+  {
+    "key": "avengers",
+    "city": "warsaw",
+    "date": "2027-01-03 18:10",
+    "end_date": null,
+    "address": "Światowida 17, Warszawa",
+    "venue_name": "Cinema City Białołęka Galeria Północna",
+    "source_url": "https://naseans.pl/movie/avengers-doomsday?day=2027-01-03&lang=dubbing+UK",
+    "link": "https://naseans.pl/go/27594980?z=film",
+    "tags": [
+      "film"
+    ],
+    "lang": "uk",
+    "prices": [],
+    "organization": null,
+    "organizer": null,
+    "film_source_key": "naseans:avengers-doomsday"
+  },
+  {
+    "key": "avengers",
+    "city": "warsaw",
+    "date": "2027-01-03 21:30",
+    "end_date": null,
+    "address": "Światowida 17, Warszawa",
+    "venue_name": "Cinema City Białołęka Galeria Północna",
+    "source_url": "https://naseans.pl/movie/avengers-doomsday?day=2027-01-03&lang=dubbing+UK",
+    "link": "https://naseans.pl/go/27594981?z=film",
+    "tags": [
+      "film"
+    ],
+    "lang": "uk",
+    "prices": [],
+    "organization": null,
+    "organizer": null,
+    "film_source_key": "naseans:avengers-doomsday"
+  },
+  {
+    "key": "minds",
+    "city": "warsaw",
+    "date": "2027-01-11 19:00",
+    "end_date": "2027-01-11 21:00",
+    "address": "Stanisława Noakowskiego 16, Warszawa",
+    "venue_name": "Stand Up Lokal",
+    "source_url": "https://potalonu.com/events/628540f1-2aea-45c7-b25a-97b66b230a41",
+    "link": "https://potalonu.com/events/628540f1-2aea-45c7-b25a-97b66b230a41",
+    "tags": [
+      "performance"
+    ],
+    "lang": "ru",
+    "prices": [
+      [
+        "Билет от",
+        110
+      ]
+    ],
+    "organization": "Stand Up Lokal",
+    "organizer": null
+  },
+  {
+    "key": "brunch",
+    "city": "warsaw",
+    "date": "2027-01-15 10:00",
+    "end_date": null,
+    "address": "ul. A. Mickiewicza 24/102, Warszawa",
+    "venue_name": null,
+    "source_url": "https://www.renew-polska.pl/wydarzenia/",
+    "link": "https://www.renew-polska.pl/wydarzenia/",
+    "tags": [
+      "workshop"
+    ],
+    "lang": "ru",
+    "prices": [],
+    "organization": "Renew Polska",
+    "organizer": null
+  }
+]
